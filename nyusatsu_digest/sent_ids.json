@@ -1,40 +1,4 @@
 {
-  "tokyometro_3539791939297311": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539791939297311",
-    "project_name": "都立武蔵丘高等学校(８)解体工事",
-    "org_name": "財務局経理部契約第一課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-07-31",
-    "procedure_type": "一般競争入札(技術実績評価型総合評価方式)",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都中野区上鷺宮二丁目14番１号",
-    "bid_deadline": "",
-    "opening_date": "2026-10-01T09:15:00",
-    "application_deadline": "2026-08-20",
-    "fetched_date": "2026-11-01",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-01T03:43:17+00:00",
-      "planned_price": "事後公表",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から令和10年2月29日まで",
-      "application_deadline": "2026-08-20T16:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-10-01T09:15:00",
-      "summary": "都立武蔵丘高等学校の解体工事です。校舎棟、体育館、格技棟の解体およびその他工事一式が含まれます。本案件は技術実績評価型総合評価方式（試行）案件です。"
-    }
-  },
   "etokyo_2026:13:209:00501": {
     "source": "etokyo",
     "key": "etokyo_2026:13:209:00501",
@@ -4192,6 +4156,198 @@
       "bid_deadline": "2026-12-16T16:00:00",
       "opening_date": "2026-12-17T10:30:00",
       "summary": "本工事は、仙台市太白区東中田ほかにおいて国有建物の解体撤去その他工事を実施するものです。電子調達システムを利用した応札、入開札及び契約手続きにより実施されます。工事期間は契約締結日の翌日から2027年3月19日までです。"
+    }
+  },
+  "etokyo_2026:13:209:00546": {
+    "source": "etokyo",
+    "key": "etokyo_2026:13:209:00546",
+    "project_name": "旧消防器具置場第２分団第１部解体工事",
+    "org_name": "町田市",
+    "pref_name": "東京都",
+    "city_name": "町田市",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-11-30T08:30:00",
+    "procedure_type": "指名競争入札",
+    "doc_uri": "https://www.e-tokyo.lg.jp/choutatu_ppij/cmn/tmg/cmn/jsp/indexQ.jsp",
+    "attachments": [],
+    "location": "東京都町田市鶴間六丁目１３４３",
+    "bid_deadline": "2026-12-15T12:00:00",
+    "opening_date": "2026-12-15T13:00:00",
+    "application_deadline": "",
+    "fetched_date": "2026-12-01",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-01T13:34:02+00:00",
+      "planned_price": "7,224,800円",
+      "region_requirement": null,
+      "koki": "契約確定の日から2027年3月15日まで",
+      "application_deadline": null,
+      "bid_deadline": "2026-12-15T12:00:00",
+      "opening_date": "2026-12-15T13:00:00",
+      "summary": "旧消防器具置場第２分団第１部の解体工事です。消防器具置場（68.28m2）と、それに付随する鉄塔・防災無線支柱の解体が含まれます。"
+    }
+  },
+  "d2FrYXlhbWEvcG9saWNlLXdha2F5YW1hLzIwMjYvMjAyNjExMzBfMDM2NTkK": {
+    "source": "kkj",
+    "key": "d2FrYXlhbWEvcG9saWNlLXdha2F5YW1hLzIwMjYvMjAyNjExMzBfMDM2NTkK",
+    "project_name": "令和８年度 第66号 海南警察署管内連絡所解体工事",
+    "org_name": "国家公安委員会（警察庁）和歌山県警察",
+    "pref_name": "和歌山県",
+    "city_name": "和歌山市",
+    "pref_code": "30",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-11-30T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.police.pref.wakayama.lg.jp/nyusatu/si-261130-66.pdf",
+    "attachments": [],
+    "location": "工事概要海草振興局建設部管内に、主たる営業所を有する者であること",
+    "bid_deadline": "2026-12-16T13:35:00",
+    "opening_date": "2026-12-16T13:35:00",
+    "application_deadline": "",
+    "fetched_date": "2026-12-01",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-01T13:34:02+00:00",
+      "planned_price": "7,982,700 円（税抜き）",
+      "region_requirement": "海草振興局建設部管内に、主たる営業所を有する者であること。",
+      "koki": "90日間工期",
+      "application_deadline": null,
+      "bid_deadline": "2026-12-16T13:35:00",
+      "opening_date": "2026-12-16T13:35:00",
+      "summary": "本工事は、海南警察署管内連絡所2棟（付属建築物及び外構含む）の解体撤去及び跡地整地工事です。阪井連絡所は木造2階建て、大野中連絡所も木造2階建てです。工事場所は和歌山県海南市阪井698－３他です。"
+    }
+  },
+  "bWl5YWdpL2t1cmloYXJhX2NpdHkvMjAyNi8yMDI2MTEzMF8wMTAxMQo=": {
+    "source": "kkj",
+    "key": "bWl5YWdpL2t1cmloYXJhX2NpdHkvMjAyNi8yMDI2MTEzMF8wMTAxMQo=",
+    "project_name": "【入札公告】藤沢配水池解体工事（PDF：288KB）",
+    "org_name": "宮城県栗原市",
+    "pref_name": "宮城県",
+    "city_name": "栗原市",
+    "pref_code": "04",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-11-30T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.kuriharacity.jp/w004/030/010/200/2026koukou/1130/1130koukoku2.pdf?11271527",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "2026-12-16T10:20:00",
+    "opening_date": "2026-12-16T10:20:00",
+    "application_deadline": "2026-12-07T16:00:00",
+    "fetched_date": "2026-12-01",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-01T13:34:02+00:00",
+      "planned_price": null,
+      "region_requirement": "栗原市内に本社（本店）、支店・営業所等で登録していること。",
+      "koki": "契約締結日の翌日 から 2027年3月19日 まで",
+      "application_deadline": "2026-12-07T16:00:00",
+      "bid_deadline": "2026-12-16T10:20:00",
+      "opening_date": "2026-12-16T10:20:00",
+      "summary": "本工事は、栗原市瀬峰藤沢瀬嶺地内における藤沢配水池の解体工事です。鉄筋コンクリート造平屋建、延床面積150㎡の建物と、地下水槽、舗装、門、敷地排水、植栽、フェンス等の附帯施設の解体を含みます。"
+    }
+  },
+  "Z292Ny9qcmEvMjAyNi8yMDI2MTEzMF8wNjM0Ngo=": {
+    "source": "kkj",
+    "key": "Z292Ny9qcmEvMjAyNi8yMDI2MTEzMF8wNjM0Ngo=",
+    "project_name": "新潟競馬場旧職員寮解体等により発生する有価物件(鉄屑類)の売却",
+    "org_name": "日本中央競馬会",
+    "pref_name": "",
+    "city_name": "",
+    "pref_code": "",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-11-30T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://company.jra.jp/0404/etc/etc02/chotatsu_g/ippan/0008/0811/ippan-niigata-1130.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "2027-01-07T00:00:00+09:00",
+    "application_deadline": "",
+    "fetched_date": "2026-12-01",
+    "notified": [],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-01T13:34:02+00:00"
+    }
+  },
+  "Z292MTMvbW9mX3RvaG9rdS8yMDI2LzIwMjYxMTMwXzAxMTIxCg==": {
+    "source": "kkj",
+    "key": "Z292MTMvbW9mX3RvaG9rdS8yMDI2LzIwMjYxMTMwXzAxMTIxCg==",
+    "project_name": "(R08)国有建物解体撤去その他工事（仙台市太白区東中田ほか）",
+    "org_name": "財務省東北財務局",
+    "pref_name": "宮城県",
+    "city_name": "仙台市",
+    "pref_code": "04",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-11-30T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://lfb.mof.go.jp/tohoku/content/css/kaikei20261130.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "2026-12-16T16:00:00",
+    "opening_date": "令和9年3月19日",
+    "application_deadline": "2026-12-15T16:00:00",
+    "fetched_date": "2026-12-01",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-01T13:34:02+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "契約締結日の翌日から 2027年3月19日 まで",
+      "application_deadline": "2026-12-15T16:00:00",
+      "bid_deadline": "2026-12-16T16:00:00",
+      "opening_date": "2026-12-17T10:30:00",
+      "summary": "本調達は「電子調達システム」を利用した応札、入開札及び契約手続きにより実施される。(R08)国有建物解体撤去その他工事（仙台市太白区東中田ほか）として、宮城県仙台市太白区東中田三丁目381番外1筆、宮城県仙台市青葉区新坂町81-8のうちの建物等解体撤去工事ほかを行う。"
+    }
+  },
+  "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTEvMjAyNjExMjVfODI1NTYK": {
+    "source": "kkj",
+    "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTEvMjAyNjExMjVfODI1NTYK",
+    "project_name": "【第四管区海上保安本部_経理工25】国有財産（船舶・四日市地区）解体処分",
+    "org_name": "国土交通省",
+    "pref_name": "愛知県",
+    "city_name": "",
+    "pref_code": "23",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-11-25T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-01",
+    "notified": [],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-01T13:34:02+00:00"
     }
   }
 }
