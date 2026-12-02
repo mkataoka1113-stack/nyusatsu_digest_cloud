@@ -1,40 +1,4 @@
 {
-  "etokyo_2026:13:209:00501": {
-    "source": "etokyo",
-    "key": "etokyo_2026:13:209:00501",
-    "project_name": "金森市民農園圃場解体整備工事",
-    "org_name": "町田市",
-    "pref_name": "東京都",
-    "city_name": "町田市",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-02T08:30:00",
-    "procedure_type": "指名競争入札",
-    "doc_uri": "https://www.e-tokyo.lg.jp/choutatu_ppij/cmn/tmg/cmn/jsp/indexQ.jsp",
-    "attachments": [],
-    "location": "東京都町田市金森東二丁目１０１７番地ほか",
-    "bid_deadline": "2026-11-19T12:00:00",
-    "opening_date": "2026-11-19T14:00:00",
-    "application_deadline": "",
-    "fetched_date": "2026-11-02",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-02T03:49:20+00:00",
-      "planned_price": "7,065,300円",
-      "region_requirement": null,
-      "koki": "契約確定の日から2027年3月5日まで",
-      "application_deadline": null,
-      "bid_deadline": "2026-11-19T12:00:00",
-      "opening_date": "2026-11-19T14:00:00",
-      "summary": "金森市民農園圃場解体整備工事は、既存建物の解体と敷地内の整地を行うものです。履行場所は東京都町田市金森東二丁目１０１７番地ほかです。"
-    }
-  },
   "bWl5YWdpL2t1cmloYXJhX2NpdHkvMjAyNi8yMDI2MTEwMl8wMTAwMQo=": {
     "source": "kkj",
     "key": "bWl5YWdpL2t1cmloYXJhX2NpdHkvMjAyNi8yMDI2MTEwMl8wMTAwMQo=",
@@ -4348,6 +4312,122 @@
       "status": "no_text",
       "provider": "",
       "enriched_at": "2026-12-01T13:34:02+00:00"
+    }
+  },
+  "tokyometro_3539791939297311": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539791939297311",
+    "project_name": "都立武蔵丘高等学校(８)解体工事",
+    "org_name": "財務局経理部契約第一課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-07-31",
+    "procedure_type": "一般競争入札(技術実績評価型総合評価方式)",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "東京都中野区上鷺宮二丁目14番１号",
+    "bid_deadline": "",
+    "opening_date": "2026-10-01T09:15:00",
+    "application_deadline": "2026-08-20",
+    "fetched_date": "2026-12-02",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-02T19:35:38+00:00",
+      "planned_price": "事後公表",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和10年2月29日まで",
+      "application_deadline": "2026-08-20T16:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-10-01T09:15:00",
+      "summary": "都立武蔵丘高等学校の解体工事を実施するもので、校舎棟（RC造地上4階建て・延床面積11,050.98㎡）、体育館（SRC造地上2階建て・延床面積2,405.45㎡）、格技棟（S造地上1階建て・延床面積915.20㎡）およびその他工事一式を行う。"
+    }
+  },
+  "pportal_647361": {
+    "source": "pportal",
+    "key": "pportal_647361",
+    "project_name": "【東京航空局】東京国際空港東西地下連絡通路D階段外1件解体実施設計（再公告）",
+    "org_name": "国土交通省",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-02",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [
+      {
+        "name": "調達資料１ダウンロードURL",
+        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=%2FT3Gm%2F%2FMM4K2hSPmhDTepbqmixm1ORtNttaT4FkEuQg%3D"
+      }
+    ],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-02",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-02T19:35:38+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": null,
+      "application_deadline": null,
+      "bid_deadline": null,
+      "opening_date": null,
+      "summary": "国土交通省東京航空局による東京国際空港東西地下連絡通路D階段外1件解体実施設計（再公告）に関する一般競争入札の入札公告です。調達種別は簡易工事であり、詳細な公告内容は指定されたURLにて掲載されています。"
+    }
+  },
+  "aGlyb3NoaW1hL21paGFyYV9jaXR5LzIwMjYvMjAyNjEyMDFfMDM5NjEK": {
+    "source": "kkj",
+    "key": "aGlyb3NoaW1hL21paGFyYV9jaXR5LzIwMjYvMjAyNjEyMDFfMDM5NjEK",
+    "project_name": "市営中野住宅南棟解体工事",
+    "org_name": "広島県三原市",
+    "pref_name": "広島県",
+    "city_name": "三原市",
+    "pref_code": "34",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-01T00:00:00+09:00",
+    "procedure_type": "条件付き一般競争入札",
+    "doc_uri": "https://www.city.mihara.hiroshima.jp/uploaded/attachment/168325.pdf",
+    "attachments": [
+      {
+        "name": "仕様書等",
+        "uri": "https://www.city.mihara.hiroshima.jp/uploaded/attachment/168375.pdf"
+      }
+    ],
+    "location": "三原市久井町山中野工事内容 市営中野住宅南棟における、解体工事を行う",
+    "bid_deadline": "2026-12-16T16:00:00",
+    "opening_date": "2026-12-17T10:10:00",
+    "application_deadline": "2026-12-08T17:00:00",
+    "fetched_date": "2026-12-02",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-02T19:35:38+00:00",
+      "planned_price": "29,812,000円（消費税及び地方消費税相当額を除く。）",
+      "region_requirement": "三原市内に本店を有する者（ただし、久井地域に本店を有する者に限る。）",
+      "koki": "契約日の翌日から令和9年3月29日まで",
+      "application_deadline": "2026-12-08T17:00:00",
+      "bid_deadline": "2026-12-16T16:00:00",
+      "opening_date": "2026-12-17T10:10:00",
+      "summary": "市営中野住宅南棟における解体工事を実施する。コンクリートブロック造平屋建ての建築物解体工事、付属棟解体工事、外構解体工事を行う。"
     }
   }
 }
