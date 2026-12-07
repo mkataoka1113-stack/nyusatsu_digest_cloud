@@ -1,227 +1,4 @@
 {
-  "etokyo_2026:13:212:00913": {
-    "source": "etokyo",
-    "key": "etokyo_2026:13:212:00913",
-    "project_name": "日野市立まんがんじ児童館解体工事",
-    "org_name": "日野市",
-    "pref_name": "東京都",
-    "city_name": "日野市",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-06T15:00:00",
-    "procedure_type": "一般競争入札",
-    "doc_uri": "https://www.e-tokyo.lg.jp/choutatu_ppij/cmn/tmg/cmn/jsp/indexQ.jsp",
-    "attachments": [],
-    "location": "東京都日野市万願寺四丁目20番地の12（万願寺中央公園内）",
-    "bid_deadline": "2026-12-02T16:00:00",
-    "opening_date": "2026-12-02T16:10:00",
-    "application_deadline": "2026-11-13T16:00:00",
-    "fetched_date": "2026-11-07",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-07T04:01:49+00:00",
-      "planned_price": "19,833,000円",
-      "region_requirement": null,
-      "koki": "契約確定の翌日から2027年3月18日まで",
-      "application_deadline": "2026-11-13T16:00:00",
-      "bid_deadline": "2026-12-02T16:00:00",
-      "opening_date": "2026-12-02T16:10:00",
-      "summary": "日野市立まんがんじ児童館の解体工事一式。建物はS造1階建て、延床面積330.30㎡。工事には建物解体、外構解体、樹木伐採伐根、電気機械設備解体が含まれる。"
-    }
-  },
-  "eWFtYWd1Y2hpL2hpa2FyaV9jaXR5LzIwMjYvMjAyNjExMDZfMDAzNTgK": {
-    "source": "kkj",
-    "key": "eWFtYWd1Y2hpL2hpa2FyaV9jaXR5LzIwMjYvMjAyNjExMDZfMDAzNTgK",
-    "project_name": "旧みたらい保育園解体工事",
-    "org_name": "山口県光市",
-    "pref_name": "山口県",
-    "city_name": "光市",
-    "pref_code": "35",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-06T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.hikari.lg.jp/material/files/group/22/01koukoku_kyumitaraihoiikuenkaitaikouji.pdf",
-    "attachments": [
-      {
-        "name": "積算内容確認の手引き (PDFファイル: 95.1KB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/02sekisannaiyounotetuzuki_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "現場説明書 (PDFファイル: 793.6KB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/07genbasetumeisyo_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "位置図 (PDFファイル: 3.6MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/08itizu_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "設計書 (PDFファイル: 2.4MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/09sekkeisyo_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面1 (PDFファイル: 16.8MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen1_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面2 (PDFファイル: 18.8MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen2_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面3 (PDFファイル: 16.2MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen3_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面4 (PDFファイル: 13.3MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen4_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面5 (PDFファイル: 17.1MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen5_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面6 (PDFファイル: 12.2MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen6_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面7 (PDFファイル: 11.8MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen7_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面8 (PDFファイル: 13.4MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen8_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面9 (PDFファイル: 10.6MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen9_kyumitaraihoiikuenkaitaikouji.pdf"
-      },
-      {
-        "name": "図面10 (PDFファイル: 8.4MB)",
-        "uri": "https://www.city.hikari.lg.jp/material/files/group/22/10zumen10_kyumitaraihoiikuenkaitaikouji.pdf"
-      }
-    ],
-    "location": "光市室積東ノ庄２２１４番２工事内容園舎解体 ＲＣ造２階建 延床面積５７６．７㎡倉庫車庫、その他工作物解体 一式石綿含有仕",
-    "bid_deadline": "2026-12-01T09:00:00",
-    "opening_date": "2026-12-01T09:00:00",
-    "application_deadline": "2026-11-19T17:15:00",
-    "fetched_date": "2026-11-07",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-07T04:01:49+00:00",
-      "planned_price": "事後公表",
-      "region_requirement": "市内業者",
-      "koki": "契約締結の日の翌日から令和9年6月30日まで",
-      "application_deadline": "2026-11-19T17:15:00",
-      "bid_deadline": "2026-12-01T09:00:00",
-      "opening_date": "2026-12-01T09:00:00",
-      "summary": "旧みたらい保育園の解体工事です。RC造2階建の園舎、倉庫車庫、その他工作物の解体、石綿含有仕上塗材除去、杭撤去、整地が含まれます。工期は契約締結の翌日から2027年6月30日までです。"
-    }
-  },
-  "c2FpdGFtYS9rYXN1a2FiZV9jaXR5LzIwMjYvMjAyNjExMDZfMDAzMTEK": {
-    "source": "kkj",
-    "key": "c2FpdGFtYS9rYXN1a2FiZV9jaXR5LzIwMjYvMjAyNjExMDZfMDAzMTEK",
-    "project_name": "水道事業：【第844号】西部浄水場浄水池解体等設計業務委託",
-    "org_name": "埼玉県春日部市",
-    "pref_name": "埼玉県",
-    "city_name": "春日部市",
-    "pref_code": "11",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-06T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.kasukabe.lg.jp/jigyoshamuke/nyusatsu_keiyaku/nyusatsukokokuichiran/14/38820.html",
-    "attachments": [
-      {
-        "name": "［水道事業］電子契約利用届出書(Wordファイル:11.1KB)",
-        "uri": "https://www.city.kasukabe.lg.jp/material/files/group/58/mouside-densikeiyaku-suido.docx"
-      },
-      {
-        "name": "仕様書［水道事業公告第844号］(PDFファイル:831.3KB)",
-        "uri": "https://www.city.kasukabe.lg.jp/material/files/group/58/844shiyosho1.pdf"
-      },
-      {
-        "name": "「電子入札共同システムにおける電子ファイルの制限について」(PDFファイル:18.4KB)",
-        "uri": "https://www.city.kasukabe.lg.jp/material/files/group/17/fileseigen.pdf"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
-    "fetched_date": "2026-11-07",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-07T04:01:49+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": "令和9年11月30日",
-      "application_deadline": null,
-      "bid_deadline": null,
-      "opening_date": null,
-      "summary": "本業務は、西部浄水場浄水池解体等設計業務委託であり、春日部市一ノ割外１地内が対象です。浄水池解体詳細設計、配水管新設設計（推進工法）、県水流量計等更新基本設計、測量業務、地質調査業務、解析等調査業務が含まれます。"
-    }
-  },
-  "ZnVrdXNoaW1hL3BvbGljZV9mdWt1c2hpbWEvMjAyNi8yMDI2MTEwNl8wMTI2Nwo=": {
-    "source": "kkj",
-    "key": "ZnVrdXNoaW1hL3BvbGljZV9mdWt1c2hpbWEvMjAyNi8yMDI2MTEwNl8wMTI2Nwo=",
-    "project_name": "第２６−８００６０−００６７号 須賀川警察署 北上町待機宿舎解体工事",
-    "org_name": "国家公安委員会（警察庁）福島県警察",
-    "pref_name": "福島県",
-    "city_name": "福島市",
-    "pref_code": "07",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-06T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0067koukoku.pdf",
-    "attachments": [
-      {
-        "name": "金抜き（PDF）",
-        "uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0067kinnuki.pdf"
-      },
-      {
-        "name": "金抜き（Excel）",
-        "uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0067kinnuki.xlsx"
-      },
-      {
-        "name": "図面（PDF）",
-        "uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0067zumen.pdf"
-      }
-    ],
-    "location": ",須賀川市北上町地内,【工事概要】,１．工事種別：解体工事,２．用途 ：職員公舎,３．構造 ：公舎",
-    "bid_deadline": "2026-12-09T15:00:00",
-    "opening_date": "令和8年12月10日",
-    "application_deadline": "令和8年11月30日",
-    "fetched_date": "2026-11-07",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-07T04:01:49+00:00",
-      "planned_price": "契約締結後に公表する。",
-      "region_requirement": "福島県内に本店を有する者であること。",
-      "koki": "工期１８０日間",
-      "application_deadline": "2026-11-30T00:00:00",
-      "bid_deadline": "2026-12-09T15:00:00",
-      "opening_date": "2026-12-10T10:00:00",
-      "summary": "須賀川市北上町地内において、須賀川警察署北上町待機宿舎の解体工事が行われます。公舎（鉄筋コンクリート造地上3階建て563㎡）、物置（コンクリートブロック造平屋建て50㎡）、ポンプ庫その他一式が解体対象です。本工事は、建設工事に係る資材の再資源化等に関する法律に基づき、分別解体等及び特定建設資材廃棄物の再資源化等の実施が義務付けられています。"
-    }
-  },
   "tokyometro_3539841029191611": {
     "source": "tokyometro",
     "key": "tokyometro_3539841029191611",
@@ -3945,6 +3722,194 @@
       "bid_deadline": "2026-12-21T16:00:00",
       "opening_date": "2026-12-22T09:15:00",
       "summary": "府中市協和北コミュニティホームの解体工事を行う。木造及び鉄骨造平屋建ての解体工事一式で、構造は木造（一部鉄骨造）、延べ面積は109.5m2である。"
+    }
+  },
+  "chiba_a5bce0f79c1a60d7": {
+    "source": "chiba",
+    "key": "chiba_a5bce0f79c1a60d7",
+    "project_name": "令和８年８月千葉豪雨による被災家屋解体業務委託（その３）",
+    "org_name": "千葉市  都市局  都市総務課",
+    "pref_name": "千葉県",
+    "city_name": "千葉市",
+    "pref_code": "12",
+    "gyoshu_codes": [
+      "0010290"
+    ],
+    "cft_issue_date": "2026-12-07",
+    "procedure_type": "一般競争 ・ 価格競争 （方法：電子入札 ）",
+    "doc_uri": "https://www.chiba-ep-bis.supercals.jp/ebidPPIPublish/EjPPIj",
+    "attachments": [],
+    "location": "千葉市花見川区長作町６２５",
+    "bid_deadline": "2026-12-22T12:00:00",
+    "opening_date": "2026-12-22T13:00:00",
+    "application_deadline": "2026-12-11T17:00:00",
+    "fetched_date": "2026-12-07",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-07T05:40:51+00:00",
+      "planned_price": "事後公開",
+      "region_requirement": null,
+      "koki": "令和 9年 2月28日限り",
+      "application_deadline": "2026-12-11T17:00:00",
+      "bid_deadline": "2026-12-22T12:00:00",
+      "opening_date": "2026-12-22T13:00:00",
+      "summary": "令和８年８月千葉豪雨による被災家屋解体業務委託（その３）を実施する。工事場所は千葉市花見川区長作町６２５である。"
+    }
+  },
+  "chiba_8cde1bdd59e98493": {
+    "source": "chiba",
+    "key": "chiba_8cde1bdd59e98493",
+    "project_name": "令和８年８月千葉豪雨による被災家屋解体業務委託（その４）",
+    "org_name": "千葉市  都市局  都市総務課",
+    "pref_name": "千葉県",
+    "city_name": "千葉市",
+    "pref_code": "12",
+    "gyoshu_codes": [
+      "0010290"
+    ],
+    "cft_issue_date": "2026-12-07",
+    "procedure_type": "一般競争 ・ 価格競争 （方法：電子入札 ）",
+    "doc_uri": "https://www.chiba-ep-bis.supercals.jp/ebidPPIPublish/EjPPIj",
+    "attachments": [],
+    "location": "千葉市中央区椿森５丁目２番６号",
+    "bid_deadline": "2026-12-22T12:00:00",
+    "opening_date": "2026-12-22T13:00:00",
+    "application_deadline": "2026-12-11T17:00:00",
+    "fetched_date": "2026-12-07",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-07T05:40:51+00:00",
+      "planned_price": "事後公開",
+      "region_requirement": null,
+      "koki": "令和 9年 2月28日限り",
+      "application_deadline": "2026-12-11T17:00:00",
+      "bid_deadline": "2026-12-22T12:00:00",
+      "opening_date": "2026-12-22T13:00:00",
+      "summary": "令和8年8月千葉豪雨による被災家屋の解体業務委託（その4）を実施するものである。千葉市中央区椿森5丁目2番6号を履行場所とし、一般競争入札（価格競争）により行われる。"
+    }
+  },
+  "chiba_c0167bd6b2df40b9": {
+    "source": "chiba",
+    "key": "chiba_c0167bd6b2df40b9",
+    "project_name": "令和８年８月千葉豪雨による被災家屋解体業務委託（その５）",
+    "org_name": "千葉市  都市局  都市総務課",
+    "pref_name": "千葉県",
+    "city_name": "千葉市",
+    "pref_code": "12",
+    "gyoshu_codes": [
+      "0010290"
+    ],
+    "cft_issue_date": "2026-12-07",
+    "procedure_type": "一般競争 ・ 価格競争 （方法：電子入札 ）",
+    "doc_uri": "https://www.chiba-ep-bis.supercals.jp/ebidPPIPublish/EjPPIj",
+    "attachments": [],
+    "location": "千葉市緑区越智町１６１４",
+    "bid_deadline": "2026-12-22T12:00:00",
+    "opening_date": "2026-12-22T13:00:00",
+    "application_deadline": "2026-12-11T17:00:00",
+    "fetched_date": "2026-12-07",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-07T05:40:51+00:00",
+      "planned_price": "事後公開",
+      "region_requirement": null,
+      "koki": "令和 9年 2月28日限り",
+      "application_deadline": "2026-12-11T17:00:00",
+      "bid_deadline": "2026-12-22T12:00:00",
+      "opening_date": "2026-12-22T13:00:00",
+      "summary": "千葉市緑区越智町1614を対象とした、令和8年8月千葉豪雨による被災家屋解体業務委託（その5）を実施する。一般競争入札（価格競争・電子入札）により行うものとする。"
+    }
+  },
+  "chiba_19af929d83333387": {
+    "source": "chiba",
+    "key": "chiba_19af929d83333387",
+    "project_name": "銚子市余山町青年館解体工事",
+    "org_name": "銚子市  市長部局  財政課管財室",
+    "pref_name": "千葉県",
+    "city_name": "銚子市",
+    "pref_code": "12",
+    "gyoshu_codes": [
+      "0010290"
+    ],
+    "cft_issue_date": "2026-12-07",
+    "procedure_type": "事後審査）市町村 ・ 価格競争 （方法：電子入札 ）",
+    "doc_uri": "https://www.chiba-ep-bis.supercals.jp/ebidPPIPublish/EjPPIj",
+    "attachments": [
+      {
+        "name": "01公告（銚子市余山町青年館解体工事）（PDF）",
+        "uri": "https://mkataoka1113-stack.github.io/nyusatsu_digest_cloud/files/chiba_19af929d83333387_1.pdf"
+      }
+    ],
+    "location": "銚子市余山町２１７番地の１",
+    "bid_deadline": "2026-12-21T16:00:00",
+    "opening_date": "2026-12-22T11:00:00",
+    "application_deadline": "",
+    "fetched_date": "2026-12-07",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-07T05:40:51+00:00",
+      "planned_price": "3,872,000円（税込）",
+      "region_requirement": "市内本・支店",
+      "koki": "契約締結日の翌日から７５日間",
+      "application_deadline": null,
+      "bid_deadline": "2026-12-21T16:00:00",
+      "opening_date": "2026-12-22T11:00:00",
+      "summary": "銚子市余山町青年館の解体工事を実施する。工事箇所は銚子市余山町２１７番地の１で、木造平家建て延べ面積６９．５６ｍ２の建物等の解体を行う。"
+    }
+  },
+  "pportal_647862": {
+    "source": "pportal",
+    "key": "pportal_647862",
+    "project_name": "（R8）下関市長崎新町所在国有建物解体撤去工事設計委託",
+    "org_name": "財務省",
+    "pref_name": "山口県",
+    "city_name": "",
+    "pref_code": "35",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-07",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [
+      {
+        "name": "調達資料１ダウンロードURL",
+        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=HNwNV8wUsnDcrbhGU7VdBSmfZVwBCReGvtBPu2Cumik%3D"
+      }
+    ],
+    "location": "",
+    "bid_deadline": "2026-12-23T17:00:00",
+    "opening_date": "2026-12-24T10:30:00",
+    "application_deadline": "2026-12-22T17:00:00",
+    "fetched_date": "2026-12-07",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-07T05:40:51+00:00",
+      "planned_price": null,
+      "region_requirement": "中国地域の資格を有する者",
+      "koki": "契約締結日の翌日から令和９年３月３１日まで",
+      "application_deadline": "2026-12-22T17:00:00",
+      "bid_deadline": "2026-12-23T17:00:00",
+      "opening_date": "2026-12-24T10:30:00",
+      "summary": "下関市長崎新町に所在する国有建物の解体撤去工事に関する設計委託を実施する。一般競争入札（WTO対象外）により調達が行われる。"
     }
   }
 }
