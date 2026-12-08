@@ -1,74 +1,4 @@
 {
-  "tokyometro_3539841029191611": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539841029191611",
-    "project_name": "練馬城址公園既存建物解体工事",
-    "org_name": "東部公園緑地事務所庶務課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-09-07",
-    "procedure_type": "希望制指名競争入札",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都練馬区向山三丁目地内",
-    "bid_deadline": "",
-    "opening_date": "2026-10-22T09:30:00",
-    "application_deadline": "2026-09-14",
-    "fetched_date": "2026-11-08",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-08T03:48:10+00:00",
-      "planned_price": "40,453,600円（消費税率10％）",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から令和9年2月26日まで",
-      "application_deadline": "2026-09-14T15:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-10-22T09:30:00",
-      "summary": "練馬城址公園の既存建物の解体工事一式です。本工事は電子契約対象案件であり、建設リサイクル法対象工事です。また、「HTT ゼロエミッションアドバンス工事」および「週休２日制促進工事」の試行対象案件です。"
-    }
-  },
-  "b2theWFtYS9va2F5YW1hX2NpdHkvMjAyNi8yMDI2MTEwNl8xMzEyOQo=": {
-    "source": "kkj",
-    "key": "b2theWFtYS9va2F5YW1hX2NpdHkvMjAyNi8yMDI2MTEwNl8xMzEyOQo=",
-    "project_name": "岡山市旧本庁舎解体撤去工事",
-    "org_name": "岡山県岡山市",
-    "pref_name": "岡山県",
-    "city_name": "岡山市",
-    "pref_code": "33",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-06T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://keiyaku.city.okayama.jp/webftp/exe/2026041966.pdf",
-    "attachments": [],
-    "location": "4 工種5 工期6 許容価格7 最低制限価格設定案件等10 契約不適合責任期間12建設リサイクル法対象工事2 技術資料質",
-    "bid_deadline": "2026-12-09T16:00:00",
-    "opening_date": "令和11年4月27日",
-    "application_deadline": "",
-    "fetched_date": "2026-11-08",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-08T03:48:10+00:00",
-      "planned_price": "落札決定後に公表",
-      "region_requirement": null,
-      "koki": "契約確定の翌日から令和11年4月27日まで",
-      "application_deadline": null,
-      "bid_deadline": "2026-12-09T16:00:00",
-      "opening_date": "2026-12-11T09:00:00",
-      "summary": "本工事は岡山市旧本庁舎の解体撤去工事です。対象は地下2階、地上9階、塔屋3階建の鉄骨鉄筋コンクリート造（一部鉄筋コンクリート造）で、延べ面積は27,747㎡です。外構解体、電気設備解体、機械設備解体、外構整備工事も含まれます。"
-    }
-  },
   "etokyo_2026:13:111:00803": {
     "source": "etokyo",
     "key": "etokyo_2026:13:111:00803",
@@ -3910,6 +3840,173 @@
       "bid_deadline": "2026-12-23T17:00:00",
       "opening_date": "2026-12-24T10:30:00",
       "summary": "下関市長崎新町に所在する国有建物の解体撤去工事に関する設計委託を実施する。一般競争入札（WTO対象外）により調達が行われる。"
+    }
+  },
+  "chiba_a4766ae433ee8ca0": {
+    "source": "chiba",
+    "key": "chiba_a4766ae433ee8ca0",
+    "project_name": "館山野鳥の森　屋外トイレ解体工事",
+    "org_name": "千葉県  農林水産部  南部林業事務所",
+    "pref_name": "千葉県",
+    "city_name": "館山市",
+    "pref_code": "12",
+    "gyoshu_codes": [
+      "0010290"
+    ],
+    "cft_issue_date": "2026-12-07",
+    "procedure_type": "随意契約 ・ 価格競争 （方法：電子入札 ）",
+    "doc_uri": "https://www.chiba-ep-bis.supercals.jp/ebidPPIPublish/EjPPIj",
+    "attachments": [],
+    "location": "館山市大神宮地内",
+    "bid_deadline": "2026-12-17T17:00:00",
+    "opening_date": "2026-12-21T10:05:00",
+    "application_deadline": "2026-12-16T09:00:00",
+    "fetched_date": "2026-12-08",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-08T09:21:06+00:00",
+      "planned_price": "事後公開",
+      "region_requirement": null,
+      "koki": "令和 9年 3月18日限り",
+      "application_deadline": "2026-12-16T09:00:00",
+      "bid_deadline": "2026-12-17T17:00:00",
+      "opening_date": "2026-12-21T10:05:00",
+      "summary": "館山市大神宮地内において、館山野鳥の森の屋外トイレ解体工事を実施します。入札方式は随意契約・価格競争（電子入札）です。"
+    }
+  },
+  "bmFyYS9zaGltb2ljaGlfdG93bi8yMDI2LzIwMjYxMjA3XzAwMDk1Cg==": {
+    "source": "kkj",
+    "key": "bmFyYS9zaGltb2ljaGlfdG93bi8yMDI2LzIwMjYxMjA3XzAwMDk1Cg==",
+    "project_name": "令和8年度 下生環（委）第15号 下市町火葬場整備事業に係る旧火葬場解体撤去等設計業務",
+    "org_name": "奈良県下市町",
+    "pref_name": "奈良県",
+    "city_name": "下市町",
+    "pref_code": "29",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-07T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.town.shimoichi.lg.jp/cmsfiles/contents/0000001/1979/koukoku_R8shimoseikan_i15.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "令和８年１２月２３日",
+    "opening_date": "2026-12-24T13:30:00",
+    "application_deadline": "2026-12-22T00:00:00",
+    "fetched_date": "2026-12-08",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-08T09:21:06+00:00",
+      "planned_price": "7,997,000円 (消費税及び地方消費税を含む。)",
+      "region_requirement": "奈良県内に本社（本店）、支店又は営業所を有すること",
+      "koki": "契約締結の翌日 ～ 令和９年８月３１日まで",
+      "application_deadline": "2026-12-22T00:00:00",
+      "bid_deadline": "2026-12-23T00:00:00",
+      "opening_date": "2026-12-24T13:30:00",
+      "summary": "旧火葬場解体撤去工事実施設計業務および第2期工事設計修正業務を実施する。郵便入札による事後審査型条件付一般競争入札で行われる。"
+    }
+  },
+  "ZnVrdW9rYS90YWdhd2FfY2l0eS8yMDI2LzIwMjYxMjA3XzAwMDc0Cg==": {
+    "source": "kkj",
+    "key": "ZnVrdW9rYS90YWdhd2FfY2l0eS8yMDI2LzIwMjYxMjA3XzAwMDc0Cg==",
+    "project_name": "旧第１６分団消防格納庫解体工事",
+    "org_name": "福岡県田川市",
+    "pref_name": "福岡県",
+    "city_name": "田川市",
+    "pref_code": "40",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-07T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.joho.tagawa.fukuoka.jp/kiji00312116/3_12116_up_qa77jh0w.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "2027-01-06T09:00:00",
+    "opening_date": "令和９年１月６日",
+    "application_deadline": "2026-12-11T17:00:00",
+    "fetched_date": "2026-12-08",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-08T09:21:06+00:00",
+      "planned_price": "２，１９０，０００円（消費税及び地方消費税を除く。）",
+      "region_requirement": "田川市内に主たる営業所を有していること",
+      "koki": "令和９年１月１８日から令和９年３月３１日まで",
+      "application_deadline": "2026-12-11T17:00:00",
+      "bid_deadline": "2027-01-06T09:00:00",
+      "opening_date": "2027-01-06T10:20:00",
+      "summary": "旧第16分団消防格納庫の解体工事を行うもので、木造平屋建ての解体、電気・機械設備や便槽・警鐘台等の付帯設備等撤去、および石綿含有成形板の除去・処分を実施する。工事場所は田川市大字伊加利である。"
+    }
+  },
+  "ZnVrdW9rYS90YWdhd2FfY2l0eS8yMDI2LzIwMjYxMjA3XzAwMDczCg==": {
+    "source": "kkj",
+    "key": "ZnVrdW9rYS90YWdhd2FfY2l0eS8yMDI2LzIwMjYxMjA3XzAwMDczCg==",
+    "project_name": "旧第９分団消防格納庫解体工事",
+    "org_name": "福岡県田川市",
+    "pref_name": "福岡県",
+    "city_name": "田川市",
+    "pref_code": "40",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-07T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.joho.tagawa.fukuoka.jp/kiji00312116/3_12116_up_v8i61uch.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "2027-01-06T09:00:00",
+    "opening_date": "令和９年１月６日",
+    "application_deadline": "2026-12-11T17:00:00",
+    "fetched_date": "2026-12-08",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-08T09:21:06+00:00",
+      "planned_price": "２，９００，０００円（消費税及び地方消費税を除く。）",
+      "region_requirement": "田川市内に主たる営業所を有していること。",
+      "koki": "令和９年１月１８日から令和９年３月３１日まで",
+      "application_deadline": "2026-12-11T17:00:00",
+      "bid_deadline": "2027-01-06T09:00:00",
+      "opening_date": "2027-01-06T10:10:00",
+      "summary": "旧第9分団消防格納庫の解体工事を行うもので、鉄骨造2階建て、延床面積56.4平米の建物の解体および電気・機械設備、便槽、警鐘台等の付帯設備等撤去、石綿含有成形板の除去・処分を実施する。工期は令和9年1月18日から令和9年3月31日までとする。"
+    }
+  },
+  "Y2hpYmEvY2hpYmFfY2l0eS8yMDI2LzIwMjYxMjA3XzAzNDg3Cg==": {
+    "source": "kkj",
+    "key": "Y2hpYmEvY2hpYmFfY2l0eS8yMDI2LzIwMjYxMjA3XzAzNDg3Cg==",
+    "project_name": "令和8年8月千葉豪雨による被災家屋解体業務委託（その3）、令和8年8月千葉豪雨による被災家屋解体業務委託（その4）、令和8年8月千葉豪雨による被災家屋解体業務委託（その5）",
+    "org_name": "千葉県千葉市",
+    "pref_name": "千葉県",
+    "city_name": "千葉市",
+    "pref_code": "12",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-07T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.chiba.jp/somu/somu/somu/kojibunsyo/documents/08kk0892.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "令和８年１２月２２日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-08",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "llm_failed",
+      "provider": "",
+      "enriched_at": "2026-12-08T09:21:06+00:00"
     }
   }
 }
