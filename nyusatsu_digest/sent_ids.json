@@ -1,185 +1,4 @@
 {
-  "etokyo_2026:13:111:00803": {
-    "source": "etokyo",
-    "key": "etokyo_2026:13:111:00803",
-    "project_name": "旧尾崎邸取壊し工事",
-    "org_name": "大田区",
-    "pref_name": "東京都",
-    "city_name": "大田区",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-09T09:00:00",
-    "procedure_type": "一般競争入札",
-    "doc_uri": "https://www.e-tokyo.lg.jp/choutatu_ppij/cmn/tmg/cmn/jsp/indexQ.jsp",
-    "attachments": [],
-    "location": "東京都大田区山王一丁目36番26号",
-    "bid_deadline": "2026-11-30T16:00:00",
-    "opening_date": "2026-12-01T09:00:00",
-    "application_deadline": "2026-11-13T16:00:00",
-    "fetched_date": "2026-11-09",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-09T04:01:27+00:00",
-      "planned_price": null,
-      "region_requirement": "区内・準区内業者に限る。",
-      "koki": "2026年12月2日～2027年2月26日まで",
-      "application_deadline": "2026-11-13T16:00:00",
-      "bid_deadline": "2026-11-30T16:00:00",
-      "opening_date": "2026-12-01T09:00:00",
-      "summary": "本案件は大田区が発注する旧尾崎邸取壊し工事です。履行場所は東京都大田区山王一丁目36番26号です。本工事は前払金・中間前払金対象工事です。"
-    }
-  },
-  "tokyometro_3539791939298014": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539791939298014",
-    "project_name": "東京都小山児童学園(８)管理棟ほか解体工事",
-    "org_name": "財務局経理部契約第一課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-11-09",
-    "procedure_type": "希望制指名競争入札",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都東久留米市野火止二丁目22番26号",
-    "bid_deadline": "",
-    "opening_date": "2027-01-18T09:15:00",
-    "application_deadline": "2026-11-20",
-    "fetched_date": "2026-11-09",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-09T04:01:27+00:00",
-      "planned_price": "164,406,000円（消費税率10％）",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から2027年8月30日まで",
-      "application_deadline": "2026-11-20T16:00:00",
-      "bid_deadline": null,
-      "opening_date": "2027-01-18T09:15:00",
-      "summary": "東京都小山児童学園の管理棟（鉄筋コンクリート造、地上2階建て、延床面積446.37㎡）、児童棟(桜)（鉄筋コンクリート造、地上3階建て、延床面積676.79㎡）を含む合計7棟（延床面積2,081.64㎡）の解体工事です。外構及び電気機械設備の撤去も含まれます。"
-    }
-  },
-  "tokyometro_3539021069797413": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539021069797413",
-    "project_name": "令和８年度城南島海浜公園炊事場解体工事",
-    "org_name": "東京港管理事務所港務課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-11-09",
-    "procedure_type": "希望制指名競争入札",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都大田区城南島四丁目地内",
-    "bid_deadline": "",
-    "opening_date": "2026-12-10T09:30:00",
-    "application_deadline": "2026-11-13",
-    "fetched_date": "2026-11-09",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-09T04:01:27+00:00",
-      "planned_price": "16,611,100円（消費税率10％）",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から令和9年2月26日まで",
-      "application_deadline": "2026-11-09T08:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-12-10T09:30:00",
-      "summary": "令和8年度城南島海浜公園炊事場解体工事は、東京都大田区城南島四丁目地内で行われます。鉄筋コンクリート造平屋建ての炊事場建物2棟（合計120.12㎡）の解体、および電気設備・給排水設備の一式解体が含まれます。"
-    }
-  },
-  "pportal_643493": {
-    "source": "pportal",
-    "key": "pportal_643493",
-    "project_name": "旧庁舎解体撤去等工事に係る家屋事後調査",
-    "org_name": "厚生労働省",
-    "pref_name": "神奈川県",
-    "city_name": "",
-    "pref_code": "14",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-09",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "2026-11-30T15:00:00",
-    "opening_date": "2026-12-01T11:00:00",
-    "application_deadline": "2026-11-30T15:00:00",
-    "fetched_date": "2026-11-09",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-09T04:01:27+00:00",
-      "planned_price": null,
-      "region_requirement": "関東・甲信越地域の競争参加資格を有すること",
-      "koki": "令和９年３月31日（水）",
-      "application_deadline": "2026-11-30T15:00:00",
-      "bid_deadline": "2026-11-30T15:00:00",
-      "opening_date": "2026-12-01T11:00:00",
-      "summary": "本件は、旧庁舎解体撤去等工事に係る家屋事後調査の一般競争入札です。履行期限は2027年3月31日までとされています。入札は電子調達システムで行われますが、紙による入札も認められています。"
-    }
-  },
-  "pportal_644037": {
-    "source": "pportal",
-    "key": "pportal_644037",
-    "project_name": "旧庁舎解体撤去等工事に係る家屋事後調査",
-    "org_name": "厚生労働省",
-    "pref_name": "神奈川県",
-    "city_name": "",
-    "pref_code": "14",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-09",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=gaqsMAt0isGB6%2BpJRVVZV69xX9ZpSBl8jm%2BXhqBokFA%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-11-30T15:00:00",
-    "opening_date": "2026-12-01T11:00:00",
-    "application_deadline": "2026-11-30T15:00:00",
-    "fetched_date": "2026-11-09",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-09T04:01:27+00:00",
-      "planned_price": null,
-      "region_requirement": "関東・甲信越地域の競争参加資格を有すること",
-      "koki": "令和９年３月31日（水）",
-      "application_deadline": "2026-11-30T15:00:00",
-      "bid_deadline": "2026-11-30T15:00:00",
-      "opening_date": "2026-12-01T11:00:00",
-      "summary": "本件は、旧庁舎解体撤去等工事に係る家屋事後調査の一般競争入札です。履行期限は2027年3月31日で、国立医薬品食品衛生研究所が指定する場所で実施されます。入札は電子調達システムで行われますが、紙による入札も認められています。"
-    }
-  },
   "pportal_644184": {
     "source": "pportal",
     "key": "pportal_644184",
@@ -4007,6 +3826,83 @@
       "status": "llm_failed",
       "provider": "",
       "enriched_at": "2026-12-08T09:21:06+00:00"
+    }
+  },
+  "etokyo_2026:13:109:01287": {
+    "source": "etokyo",
+    "key": "etokyo_2026:13:109:01287",
+    "project_name": "大井第一小学校プール一部解体工事",
+    "org_name": "品川区",
+    "pref_name": "東京都",
+    "city_name": "品川区",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-09T09:00:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://www.e-tokyo.lg.jp/choutatu_ppij/cmn/tmg/cmn/jsp/indexQ.jsp",
+    "attachments": [
+      {
+        "name": "公告文（PDF）",
+        "uri": "https://mkataoka1113-stack.github.io/nyusatsu_digest_cloud/files/etokyo_2026_13_109_01287_1.pdf"
+      }
+    ],
+    "location": "東京都品川区品川区大井６－１－３２",
+    "bid_deadline": "2027-01-19T14:30:00",
+    "opening_date": "2027-01-19T14:30:00",
+    "application_deadline": "2026-12-18T17:00:00",
+    "fetched_date": "2026-12-09",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-09T08:58:56+00:00",
+      "planned_price": "13,541,110円（消費税および地方消費税10％を含む。）",
+      "region_requirement": "品川区に本店・支店・営業所として事業所があること",
+      "koki": "令和9年3月12日まで",
+      "application_deadline": "2026-12-18T17:00:00",
+      "bid_deadline": "2027-01-19T14:30:00",
+      "opening_date": "2027-01-19T14:30:00",
+      "summary": "大井第一小学校のプール一部解体工事を実施するものであり、プールサイド撤去（3辺）や手摺撤去（3辺）、撤去取り合い部補修、ならびにこれらに伴う解体電気設備工事および解体機械設備工事を行う。"
+    }
+  },
+  "tokyometro_3539841029191611": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539841029191611",
+    "project_name": "練馬城址公園既存建物解体工事",
+    "org_name": "東部公園緑地事務所庶務課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-09-07",
+    "procedure_type": "希望制指名競争入札",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "東京都練馬区向山三丁目地内",
+    "bid_deadline": "",
+    "opening_date": "2026-10-22T09:30:00",
+    "application_deadline": "2026-09-14",
+    "fetched_date": "2026-12-09",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-09T08:58:56+00:00",
+      "planned_price": "40,453,600円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和9年2月26日まで",
+      "application_deadline": "2026-09-14T15:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-10-22T09:30:00",
+      "summary": "東京都練馬区向山三丁目地内において、練馬城址公園既存建物解体工事を実施する。工事内容は解体工事一式であり、建設リサイクル法の対象工事となっている。"
     }
   }
 }
