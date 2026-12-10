@@ -988,6 +988,9 @@ def main() -> None:
         pass
 
     # ── クライアント別メール送信 ──
+    # 送信に失敗した宛先を数える。失敗しても他の宛先への送信・記録の保存・ダッシュボード生成は続け、
+    # 最後に report_send_failures() で「失敗」として知らせる（GitHub Actions の失敗通知が届くように）。
+    send_failures: list[str] = []
     for client in active_clients:
         client_id = client["id"]
         filters   = client.get("filters", {})
@@ -1014,6 +1017,7 @@ def main() -> None:
                 entry["notified"].append(client_id)
         except Exception as e:
             print(f"  → メール送信エラー: {e}")
+            send_failures.append(f"クライアント「{client.get('name', client_id)}」: {e}")
 
     # ── スクレイパーエラー通知（管理者宛） ──
     if scraper_errors:
@@ -1026,8 +1030,10 @@ def main() -> None:
                 print(f"\nエラー通知メール送信完了（{len(scraper_errors)} 件）")
             except Exception as e:
                 print(f"\nエラー通知メール送信に失敗: {e}")
+                send_failures.append(f"取得エラー通知（管理者宛）: {e}")
         else:
             print("\n[警告] エラー通知の送信先（id=kataoka）が clients.json に見つかりません")
+            send_failures.append("取得エラー通知（管理者宛）: 送信先（id=kataoka）が clients.json に無い")
 
     # ── sent_ids 保存（30日経過した案件と、その保存PDFを削除） ──
     sent_ids = prune_sent_ids(sent_ids)
@@ -1049,6 +1055,29 @@ def main() -> None:
         f.write("User-agent: *\nDisallow: /\n")
     print(f"docs/index.html 生成完了（{len(dashboard_items)} 件）")
     print("完了")
+
+    report_send_failures(send_failures)
+
+
+def report_send_failures(send_failures: list[str]) -> None:
+    """メール送信の失敗を、記録の保存が済んだ後で外に知らせる。
+
+    GitHub Actions 上（GITHUB_OUTPUT がある）では件数をステップの出力に書くだけにし、
+    記録のコミットが済んだ後の「送信失敗の確認」ステップでジョブを失敗させる
+    （ここで止めると、成功した宛先の送信済み記録までコミットされず、翌日に再送されるため）。
+    手元で動かしたとき（GITHUB_OUTPUT が無い）は、終了コード1で終える。
+    """
+    if not send_failures:
+        return
+    print(f"\n[失敗] メール送信に失敗した宛先が {len(send_failures)} 件あります:")
+    for line in send_failures:
+        print(f"  - {line}")
+    gh_output = os.environ.get("GITHUB_OUTPUT")
+    if gh_output:
+        with open(gh_output, "a", encoding="utf-8") as f:
+            f.write(f"send_failures={len(send_failures)}\n")
+    else:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

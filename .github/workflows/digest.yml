@@ -1,17 +1,52 @@
 name: 入札公告ダイジェスト
 
+# GitHub の定時実行は、混み合う時刻（毎時0分）だと数時間遅れることがある
+# （2026-12 は予定の9時に対して14〜21時ごろに動いていた）。
+# そこで、毎時0分を避けて3回起動し、その日（日本時間）にすでに成功していれば
+# 2回目以降は何もしない。手動の実行（workflow_dispatch）は確認せずに必ず動かす。
 on:
   schedule:
-    - cron: '0 0 * * *'   # JST 09:00（毎日）
+    - cron: '7 23 * * *'   # JST 08:07（毎日）
+    - cron: '7 1 * * *'    # JST 10:07（予備）
+    - cron: '7 4 * * *'    # JST 13:07（予備）
   workflow_dispatch:
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
+
+# 同じ日の起動が重なっても、1つずつ順に動かす（2つ同時に送らない・pushを競合させないため）
+concurrency:
+  group: nyusatsu-digest
+  cancel-in-progress: false
 
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: その日にすでに成功したかを確かめる（日本時間）
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          today=$(TZ=Asia/Tokyo date +%F)
+          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow digest.yml --status success --limit 20 --json createdAt \
+            --jq "[.[] | select((.createdAt | fromdateiso8601 + 32400 | strftime(\"%Y-%m-%d\")) == \"$today\")] | length")
+          echo "today=$today success_runs=$n event=${{ github.event_name }}"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$n" -gt 0 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "今日はもう成功しているので、この起動では動かさない"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   digest:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -40,6 +75,7 @@ jobs:
           echo "リポジトリ容量: $((SIZE_KB / 1024)) MB"
 
       - name: Run digest
+        id: digest
         env:
           GMAIL_FROM: ${{ secrets.GMAIL_FROM }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -76,3 +112,11 @@ jobs:
               exit 1
             fi
           fi
+
+      # メール送信に失敗した宛先があれば、記録のコミットが済んだ後でジョブを失敗にする
+      # （GitHubの「実行が失敗した」通知メールで気づけるように。digest.py の report_send_failures）
+      - name: Check send failures
+        if: steps.digest.outputs.send_failures != ''
+        run: |
+          echo "::error::メール送信に失敗した宛先が ${{ steps.digest.outputs.send_failures }} 件あります。Run digest のログを確認してください（Gmailのアプリパスワードが無効になっている可能性）"
+          exit 1
