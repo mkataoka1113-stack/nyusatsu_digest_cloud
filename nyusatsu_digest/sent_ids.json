@@ -3462,5 +3462,44 @@
       "opening_date": null,
       "summary": "国土交通省による国有財産（船舶・四日市地区）の解体処分に関する一般競争入札の入札公告です。詳細な調達資料は第四管区海上保安本部ホームページ等で確認できます。"
     }
+  },
+  "bWl5YWdpL3NoaXJvaXNoaV9jaXR5LzIwMjYvMjAyNjEyMTFfMDAzNTAK": {
+    "source": "kkj",
+    "key": "bWl5YWdpL3NoaXJvaXNoaV9jaXR5LzIwMjYvMjAyNjEyMTFfMDAzNTAK",
+    "project_name": "入札公告（令和8年度 市営新館第2住宅3号棟解体工事)",
+    "org_name": "宮城県白石市",
+    "pref_name": "宮城県",
+    "city_name": "白石市",
+    "pref_code": "04",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-11T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31805.pdf",
+    "attachments": [
+      {
+        "name": "【仕様書】令和8年度 市営新館第2住宅3号棟解体工事 [PDFファイル／284KB]",
+        "uri": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31802.pdf"
+      }
+    ],
+    "location": "白石市新館町７番 地内",
+    "bid_deadline": "2026-12-23T10:00:00",
+    "opening_date": "2026-12-23T10:00:00",
+    "application_deadline": "2026-12-21T16:00:00",
+    "fetched_date": "2026-12-12",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-11T20:44:34+00:00",
+      "planned_price": null,
+      "region_requirement": "白石市内の本店・支店または営業所等を登録していること",
+      "koki": "契約日の翌日（土曜日、日曜日及び祝日を除く。）から令和9年3月17日まで",
+      "application_deadline": "2026-12-21T16:00:00",
+      "bid_deadline": "2026-12-23T10:00:00",
+      "opening_date": "2026-12-23T10:00:00",
+      "summary": "白石市新館町地内において、市営新館第2住宅3号棟の解体工事を実施する。構造はPC造2階建て、建築面積81.03平方メートル、延べ床面積162.06平方メートル、4戸の建物解体およびそれに伴う仮設工事、付帯工事、発生材処分・運搬、石綿含有調査を行う。"
+    }
   }
 }
