@@ -85,7 +85,13 @@ def prune_sent_ids(sent_ids: dict) -> dict:
     threshold = datetime.now(timezone.utc) - timedelta(days=SENT_ID_RETENTION_DAYS)
     pruned = {}
     for key, entry in sent_ids.items():
-        date_str = entry.get("fetched_date") or entry.get("cft_issue_date", "")
+        date_str = entry.get("fetched_date")
+        if not date_str:
+            # 検知日が無い記録は消さずに残す（公告日で判定すると、送信直後に消えて再送される。
+            # 2026-12-11 定期点検 N-5。今の記録にはすべて fetched_date がある）
+            print(f"[警告] sent_ids の {key} に fetched_date がありません（消さずに残します）")
+            pruned[key] = entry
+            continue
         try:
             dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
             if dt.tzinfo is None:
@@ -951,7 +957,7 @@ def main() -> None:
             entry["notified"] = list(all_active_ids)
 
     # 新規アイテムを sent_ids に追加（notified=[] で初期化）
-    fetched_date = datetime.now(timezone.utc).date().isoformat()
+    fetched_date = datetime.now(JST).date().isoformat()  # 検知日は日本時間の日付（前は世界標準時。2026-12-11）
     for item in all_items:
         key = item.key
         if key not in sent_ids:

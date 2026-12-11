@@ -16,7 +16,9 @@ scrapers/etokyo.py
 import io
 import re
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+
+JST = timezone(timedelta(hours=9))  # Actions上はUTCのため、検索範囲の日付は日本時間で決める
 
 from . import BidItem
 
@@ -227,7 +229,7 @@ def fetch(lookback_days: int = LOOKBACK_DAYS, headless: bool = True,
         return []
     known_keys = known_keys or set()
 
-    today     = datetime.now()
+    today     = datetime.now(JST)  # Actions上はUTCなので日本時間の今日を明示する（2026-12-11）
     since     = today - timedelta(days=lookback_days)
     date_to   = today.strftime("%Y%m%d")
     date_from = since.strftime("%Y%m%d")

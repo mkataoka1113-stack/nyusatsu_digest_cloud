@@ -24,7 +24,9 @@ PDFではなくHTMLとして直接掲載されており、締切・開札日時�
 """
 import re
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+
+JST = timezone(timedelta(hours=9))  # Actions上はUTCのため、検索範囲の日付は日本時間で決める
 
 from . import BidItem, PREF_NAME_TO_CODE
 
@@ -122,7 +124,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
         return []
     known_keys = known_keys or set()
 
-    since = (datetime.now() - timedelta(days=lookback_days)).strftime("%Y/%m/%d")
+    since = (datetime.now(JST) - timedelta(days=lookback_days)).strftime("%Y/%m/%d")
     seen: set[str] = set()
     items: list[BidItem] = []
 
