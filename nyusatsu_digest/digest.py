@@ -14,7 +14,7 @@ import os
 import re
 import smtplib
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 
@@ -27,6 +27,7 @@ BASE_DIR      = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH   = os.path.join(BASE_DIR, "config.json")
 CLIENTS_PATH  = os.path.join(BASE_DIR, "clients.json")
 SENT_IDS_PATH = os.path.join(BASE_DIR, "sent_ids.json")
+SOURCE_COUNTS_PATH = os.path.join(BASE_DIR, "source_counts.json")  # 情報源ごとの取得件数の記録（0件の続きを見る）
 DOCS_DIR      = os.path.join(os.path.dirname(BASE_DIR), "docs")
 
 SENT_ID_RETENTION_DAYS = 30
@@ -38,6 +39,14 @@ FILES_DIR  = os.path.join(DOCS_DIR, "files")
 PAGES_BASE = "https://mkataoka1113-stack.github.io/nyusatsu_digest_cloud/"
 # リポジトリ容量がこれを超えたら管理者へ通知（履歴の掃除＝定期メンテの合図）
 REPO_SIZE_WARN_MB = 700
+
+# 取得件数が0件の日がこの日数だけ続いたら、取得エラー通知に入れる（サイトの作りが変わって
+# 黙って0件を返すのに気づくため。2026-12-11 定期点検 N-2）。数える日は、その情報源が
+# エラーなく動いた日（日本時間）。遡り期間（LOOKBACK_DAYS）があるので、ふだんは毎日1件以上ある。
+# 日数は2026-11〜12の実績（新着の間隔）から決めた。JKK・防衛省は30日以上0件が普通なので見ない
+ZERO_ALERT_DAYS = {"kkj": 3, "pportal": 5, "tokyo_metro": 5, "chiba": 7, "etokyo": 7}
+ZERO_REALERT_EVERY = 7       # 0件が続いている間は、この日数ごとにもう一度知らせる
+SOURCE_COUNTS_KEEP_DAYS = 30
 
 
 # ---------------------------------------------------------------------------
@@ -75,6 +84,50 @@ def load_sent_ids() -> dict:
 def save_sent_ids(sent_ids: dict) -> None:
     with open(SENT_IDS_PATH, "w", encoding="utf-8") as f:
         json.dump(sent_ids, f, ensure_ascii=False, indent=2)
+
+
+def load_source_counts() -> dict:
+    if not os.path.exists(SOURCE_COUNTS_PATH):
+        return {}
+    with open(SOURCE_COUNTS_PATH, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_source_counts(counts: dict) -> None:
+    with open(SOURCE_COUNTS_PATH, "w", encoding="utf-8") as f:
+        json.dump(counts, f, ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def record_source_counts(counts: dict, today: str, fetched: dict[str, int]) -> dict:
+    """その日の情報源ごとの取得件数を記録し、古い日を消す。
+    counts は {情報源: {日付: 件数}}。同じ日に2回動いたら後の件数で上書きする。
+    エラーで止まった情報源は fetched に入れない（その日は数えない）"""
+    cutoff = (date.fromisoformat(today) - timedelta(days=SOURCE_COUNTS_KEEP_DAYS)).isoformat()
+    for name, n in fetched.items():
+        counts.setdefault(name, {})[today] = n
+    for name in list(counts):
+        counts[name] = {d: n for d, n in counts[name].items() if d >= cutoff}
+    return counts
+
+
+def zero_streak_alerts(counts: dict, labels: dict[str, str]) -> list[tuple[str, str]]:
+    """0件が ZERO_ALERT_DAYS 日続いた情報源を、取得エラー通知の形で返す。
+    続いた日数がちょうど閾値の日と、その後 ZERO_REALERT_EVERY 日ごとにだけ返す（毎日は送らない）"""
+    alerts = []
+    for name, limit in ZERO_ALERT_DAYS.items():
+        days = sorted(counts.get(name, {}).items(), reverse=True)
+        streak = 0
+        for _d, n in days:
+            if n != 0:
+                break
+            streak += 1
+        if streak >= limit and (streak - limit) % ZERO_REALERT_EVERY == 0:
+            alerts.append((
+                labels.get(name, name),
+                f"取得件数が{streak}日続けて0件です（エラーにはなっていません）。サイトの作りが変わって"
+                f"取りこぼしている可能性があります。サイトを開いて新着があるかを確かめてください。",
+            ))
+    return alerts
 
 
 def prune_sent_ids(sent_ids: dict) -> dict:
@@ -917,13 +970,26 @@ def main() -> None:
         ("chiba",       "ちば電子調達システム",                   "scrapers.chiba"),
         ("ippi",        "入札情報サービス（防衛省）",              "scrapers.ippi"),
     ]
+    fetched_counts: dict[str, int] = {}
     for name, label, module_path in SCRAPERS:
         try:
             module = __import__(module_path, fromlist=["fetch"])
-            all_items.extend(module.fetch(LOOKBACK_DAYS, known_keys=known_keys))
+            items = module.fetch(LOOKBACK_DAYS, known_keys=known_keys)
+            all_items.extend(items)
+            fetched_counts[name] = len(items)
         except Exception as e:
             print(f"[{name}] エラー: {e}")
             scraper_errors.append((label, str(e)))
+
+    # 情報源ごとの件数を記録し、0件が続いていれば取得エラー通知に入れる
+    try:
+        source_counts = record_source_counts(
+            load_source_counts(), datetime.now(JST).date().isoformat(), fetched_counts)
+        save_source_counts(source_counts)
+        scraper_errors.extend(zero_streak_alerts(source_counts, {n: l for n, l, _ in SCRAPERS}))
+        print("情報源ごとの件数: " + "、".join(f"{n} {c}件" for n, c in fetched_counts.items()))
+    except Exception as e:
+        print(f"[source_counts] 件数の記録でエラー（配信は継続します）: {e}")
 
     # 公告日以前を指す・時系列が矛盾している締切系フィールドを無効化
     for item in all_items:

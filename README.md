@@ -9,6 +9,7 @@
 - `nyusatsu_digest/digest.py`：取得 → 新着を `sent_ids.json` に記録 → 宛先ごとにメール → `docs/`（GitHub Pages のダッシュボード）を作る
 - 取得元は `nyusatsu_digest/scrapers/` の7本（kkj・pportal・etokyo・tokyo_metro・jkk・chiba・ippi）
 - メールが送れなかった宛先があると、記録をコミットした後で実行を「失敗」にする（GitHub の失敗通知で気づける）
+- 取得元ごとの件数を `nyusatsu_digest/source_counts.json` に30日分残す。0件の日が続いたら（kkj 3日、pportal・tokyo_metro 5日、chiba・etokyo 7日）、管理者への取得エラー通知に入れる。続いている間は7日ごとに知らせ直す。jkk・ippi は0件が普通なので見ない。日数は `digest.py` の `ZERO_ALERT_DAYS` で変えられる
 
 ## 守ること
 

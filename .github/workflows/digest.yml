@@ -34,8 +34,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           today=$(TZ=Asia/Tokyo date +%F)
-          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow digest.yml --status success --limit 20 --json createdAt \
-            --jq "[.[] | select((.createdAt | fromdateiso8601 + 32400 | strftime(\"%Y-%m-%d\")) == \"$today\")] | length")
+          # --status success で絞ると、成功した実行が一覧に出てこないことがある（GitHub側のずれ。2026-12-12 に1日2回動いた）。
+          # 絞らずに取り、結論（conclusion）を jq で見る
+          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow digest.yml --limit 20 --json createdAt,conclusion \
+            --jq "[.[] | select(.conclusion == \"success\") | select((.createdAt | fromdateiso8601 + 32400 | strftime(\"%Y-%m-%d\")) == \"$today\")] | length")
           echo "today=$today success_runs=$n event=${{ github.event_name }}"
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$n" -gt 0 ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
@@ -90,6 +92,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add nyusatsu_digest/sent_ids.json docs
+          # 情報源ごとの件数の記録（無ければ足さない。足せないと全体が止まるため）
+          if [ -f nyusatsu_digest/source_counts.json ]; then git add nyusatsu_digest/source_counts.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "chore: update digest $(date -u +%Y-%m-%d)"
             # 手動pushと自動実行がたまたま重なるとpushが競合するため、

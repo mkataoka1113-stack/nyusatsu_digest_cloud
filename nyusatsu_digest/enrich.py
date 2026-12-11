@@ -32,7 +32,7 @@ MAX_PROMPT_CHARS = 9000        # プロンプトに載せる公告テキスト�
 MIN_TEXT_CHARS = 120           # これ未満なら抽出素材不足として no_text 扱い
 LLM_INTERVAL_SEC = 10          # 無料枠のレート制限に収める件間の待ち
 
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODEL = "gemini-3.5-flash-lite"  # 2.5-flash は2026-12-01に提供終了（自動で振り替えられていた）。無料枠のキーで使う
 GROQ_MODEL = "llama-3.3-70b-versatile"
 
 USER_AGENT = "Mozilla/5.0 (compatible; nyusatsu-digest/1.0)"
