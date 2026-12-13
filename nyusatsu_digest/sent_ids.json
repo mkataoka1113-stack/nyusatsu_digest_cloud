@@ -1,222 +1,4 @@
 {
-  "tokyometro_3539791939290113": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539791939290113",
-    "project_name": "都立東大和高等学校(８)校舎棟ほか解体工事",
-    "org_name": "財務局経理部契約第一課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-10-13",
-    "procedure_type": "希望制指名競争入札",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都東大和市中央三丁目945番地",
-    "bid_deadline": "",
-    "opening_date": "2026-12-07T09:15:00",
-    "application_deadline": "2026-10-23",
-    "fetched_date": "2026-11-13",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-13T04:32:17+00:00",
-      "planned_price": "474,452,000円（消費税率10％）",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から令和9年11月30日まで",
-      "application_deadline": "2026-10-23T16:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-12-07T09:15:00",
-      "summary": "都立東大和高等学校の校舎棟、格技棟、渡り廊下、自転車置場、その他付属棟の解体工事です。これに伴う電気設備及び機械設備の撤去も含まれます。校舎棟は鉄筋コンクリート造地上3階建て、延床面積7,401.75㎡です。"
-    }
-  },
-  "pportal_644724": {
-    "source": "pportal",
-    "key": "pportal_644724",
-    "project_name": "国立療養所多磨全生園　病棟等解体工事",
-    "org_name": "厚生労働省",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-05",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=ScWin3D7lvAO0p%2BGfETxDF19VhmlsNSfSoq9x8C7kZ0%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-11-19T17:00:00",
-    "opening_date": "2026-11-20T13:00:00",
-    "application_deadline": "2026-11-13T17:00:00",
-    "fetched_date": "2026-11-13",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-13T04:32:17+00:00",
-      "planned_price": null,
-      "region_requirement": "関東甲信越地域内に本店、支店又は営業所が存在すること",
-      "koki": "契約締結日～2027年3月17日まで",
-      "application_deadline": "2026-11-13T17:00:00",
-      "bid_deadline": "2026-11-19T17:00:00",
-      "opening_date": "2026-11-20T13:00:00",
-      "summary": "本工事は国立療養所多磨全生園の病棟等解体工事であり、東京都東村山市青葉町に位置します。退室訓練棟ひまわり、新センター（1寮、管理棟、2寮、3寮、夫婦寮）などの建物および渡り廊下等の解体工事、アスベスト撤去工事、解体後の外構工事を含みます。本工事は総合評価落札方式が適用されます。"
-    }
-  },
-  "pportal_644786": {
-    "source": "pportal",
-    "key": "pportal_644786",
-    "project_name": "唐津市相知町所在国有建物解体工事",
-    "org_name": "財務省",
-    "pref_name": "佐賀県",
-    "city_name": "",
-    "pref_code": "41",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-13",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=SDjMs5G17N4M0RKpBRx0MOdxhXFH472mJeKtQOMwOIc%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-12-04T17:00:00",
-    "opening_date": "2026-12-07T10:00:00",
-    "application_deadline": "2026-12-01T17:00:00",
-    "fetched_date": "2026-11-13",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-13T04:32:17+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": "契約締結日の翌日から令和9年3月15日まで",
-      "application_deadline": "2026-12-01T17:00:00",
-      "bid_deadline": "2026-12-04T17:00:00",
-      "opening_date": "2026-12-07T10:00:00",
-      "summary": "本工事は、唐津市相知町所在の国有建物の解体・撤去及び廃材の搬出・処分を行うものです。電子調達システムを利用した応札及び入開札手続により実施されますが、紙による入札書等の提出も可能です。"
-    }
-  },
-  "aGlyb3NoaW1hL2t1cmVzaGkvMjAyNi8yMDI2MTExMl8wMzIyMAo=": {
-    "source": "kkj",
-    "key": "aGlyb3NoaW1hL2t1cmVzaGkvMjAyNi8yMDI2MTExMl8wMzIyMAo=",
-    "project_name": "大浜教員住宅解体撤去工事",
-    "org_name": "広島県呉市",
-    "pref_name": "広島県",
-    "city_name": "呉市",
-    "pref_code": "34",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-12T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.kure.lg.jp/~koji/files/000000000000042097.PDF",
-    "attachments": [],
-    "location": "呉市豊浜町大字大浜１１３１番地内建設工事の種類 解体工事建築解体撤去工事  一式，電気設備解体撤去工事  一式，機械設備",
-    "bid_deadline": "2026-11-25T16:00:00",
-    "opening_date": "2026-11-26T14:00:00",
-    "application_deadline": "",
-    "fetched_date": "2026-11-13",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-13T04:32:17+00:00",
-      "planned_price": "24,860,000円（消費税抜き）",
-      "region_requirement": "市内業者（建設業許可に係る主たる営業所を呉市内に有する者）であること",
-      "koki": "令和9年3月30日",
-      "application_deadline": null,
-      "bid_deadline": "2026-11-25T16:00:00",
-      "opening_date": "2026-11-26T14:00:00",
-      "summary": "大浜教員住宅の解体撤去工事です。建築、電気設備、機械設備の解体撤去工事一式が含まれます。本件は電子入札システムを利用した電子入札案件です。"
-    }
-  },
-  "aGlyb3NoaW1hL2t1cmVzaGkvMjAyNi8yMDI2MTExMl8wMzIxOQo=": {
-    "source": "kkj",
-    "key": "aGlyb3NoaW1hL2t1cmVzaGkvMjAyNi8yMDI2MTExMl8wMzIxOQo=",
-    "project_name": "川尻分団（東３）解体撤去工事",
-    "org_name": "広島県呉市",
-    "pref_name": "広島県",
-    "city_name": "呉市",
-    "pref_code": "34",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-12T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.kure.lg.jp/~koji/files/000000000000042096.PDF",
-    "attachments": [],
-    "location": "呉市川尻町東３丁目８番３３号外建設工事の種類 解体工事建築解体撤去工事  一式，電気設備解体撤去工事  一式，機械設備解",
-    "bid_deadline": "2026-11-25T16:00:00",
-    "opening_date": "2026-11-26T13:40:00",
-    "application_deadline": "",
-    "fetched_date": "2026-11-13",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-13T04:32:17+00:00",
-      "planned_price": "7,370,000円（消費税抜き）",
-      "region_requirement": "市内業者（建設業許可に係る主たる営業所を呉市内に有する者）であること",
-      "koki": "2027年3月17日",
-      "application_deadline": null,
-      "bid_deadline": "2026-11-25T16:00:00",
-      "opening_date": "2026-11-26T13:40:00",
-      "summary": "呉市川尻町東３丁目８番３３号外にて川尻分団（東３）の解体撤去工事が行われます。工事内容は建築解体撤去工事、電気設備解体撤去工事、機械設備解体撤去工事の一式です。本件は電子入札システムを利用した電子入札案件です。"
-    }
-  },
-  "Z2lmdS9naWZ1X3ByZWYvMjAyNi8yMDI2MTExMl8xNjMxNQo=": {
-    "source": "kkj",
-    "key": "Z2lmdS9naWZ1X3ByZWYvMjAyNi8yMDI2MTExMl8xNjMxNQo=",
-    "project_name": "【建設工事】装工第8-30号 笠置警察官駐在所解体工事に関する一般競争入札公告",
-    "org_name": "岐阜県",
-    "pref_name": "岐阜県",
-    "city_name": "",
-    "pref_code": "21",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-12T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.pref.gifu.lg.jp/uploaded/life/526606_3020221_misc.pdf",
-    "attachments": [],
-    "location": "恵那市笠置町姫栗地内",
-    "bid_deadline": "2026-12-02T16:00:00",
-    "opening_date": "2026-12-03T11:00:00",
-    "application_deadline": "2026-11-19T16:00:00",
-    "fetched_date": "2026-11-13",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-13T04:32:17+00:00",
-      "planned_price": "１０，８７３，５００ 円（消費税及び地方消費税（10％）を含む）",
-      "region_requirement": "東濃圏域内に、岐阜県建設工事入札参加資格者名簿に登載されている本店が所在すること",
-      "koki": "契約の日から令和９年３月26日",
-      "application_deadline": "2026-11-19T16:00:00",
-      "bid_deadline": "2026-12-02T16:00:00",
-      "opening_date": "2026-12-03T11:00:00",
-      "summary": "本工事は、恵那市笠置町姫栗地内にある笠置警察官駐在所の解体工事一式（付帯設備、外構含む）です。庁舎、倉庫、車庫の解体が含まれます。本工事は電子入札システムにより執行され、完全週休2日制（土日）工事（現場閉所型）です。"
-    }
-  },
   "etokyo_2026:13:112:01258": {
     "source": "etokyo",
     "key": "etokyo_2026:13:112:01258",
@@ -3423,6 +3205,60 @@
       "bid_deadline": "2026-12-23T10:00:00",
       "opening_date": "2026-12-23T10:00:00",
       "summary": "白石市新館町地内において、市営新館第2住宅3号棟の解体工事を実施する。構造はPC造2階建て、建築面積81.03平方メートル、延べ床面積162.06平方メートル、4戸の建物解体およびそれに伴う仮設工事、付帯工事、発生材処分・運搬、石綿含有調査を行う。"
+    }
+  },
+  "pportal_648437": {
+    "source": "pportal",
+    "key": "pportal_648437",
+    "project_name": "武豊住宅解体撤去工事設計図書等作成業務",
+    "org_name": "財務省",
+    "pref_name": "愛知県",
+    "city_name": "",
+    "pref_code": "23",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-14",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "2027-01-12T10:00:00",
+    "application_deadline": "",
+    "fetched_date": "2026-12-14",
+    "notified": [],
+    "enrich": {
+      "status": "llm_failed",
+      "provider": "",
+      "enriched_at": "2026-12-13T19:00:25+00:00"
+    }
+  },
+  "pportal_648560": {
+    "source": "pportal",
+    "key": "pportal_648560",
+    "project_name": "汽船りんくす引取解体処分",
+    "org_name": "国土交通省",
+    "pref_name": "福岡県",
+    "city_name": "",
+    "pref_code": "40",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-14",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-14",
+    "notified": [],
+    "enrich": {
+      "status": "llm_failed",
+      "provider": "",
+      "enriched_at": "2026-12-13T19:00:25+00:00"
     }
   }
 }
