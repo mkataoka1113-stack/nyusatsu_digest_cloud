@@ -1,40 +1,4 @@
 {
-  "tokyometro_3539841029192411": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539841029192411",
-    "project_name": "恩賜上野動物園輸送施設整備に伴う準備工事",
-    "org_name": "東部公園緑地事務所庶務課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-09-14",
-    "procedure_type": "希望制指名競争入札",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都台東区上野公園地内",
-    "bid_deadline": "",
-    "opening_date": "2026-10-29T09:30:00",
-    "application_deadline": "2026-09-18",
-    "fetched_date": "2026-11-15",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-15T04:13:47+00:00",
-      "planned_price": "15,970,900円（消費税率10％）",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から令和9年2月26日まで",
-      "application_deadline": "2026-09-18T15:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-10-29T09:30:00",
-      "summary": "恩賜上野動物園輸送施設整備に伴う準備工事一式です。履行場所は東京都台東区上野公園地内です。本案件は電子契約対象であり、建設リサイクル法対象工事です。"
-    }
-  },
   "tokyometro_3539021069797713": {
     "source": "tokyometro",
     "key": "tokyometro_3539021069797713",
@@ -3213,6 +3177,120 @@
       "status": "llm_failed",
       "provider": "",
       "enriched_at": "2026-12-14T15:32:29+00:00"
+    }
+  },
+  "pportal_649572": {
+    "source": "pportal",
+    "key": "pportal_649572",
+    "project_name": "シールドルーム及び装置一式の解体、運搬、設置及び校正業務",
+    "org_name": "財務省",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-16",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [
+      {
+        "name": "調達資料１ダウンロードURL",
+        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=i2dMMvZahj%2BHEpslK32tv%2FYh5UI4%2B7n24VxjiJJS2x0%3D"
+      }
+    ],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "2027-01-15T16:00:00",
+    "application_deadline": "",
+    "fetched_date": "2026-12-16",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "llm_failed",
+      "provider": "",
+      "enriched_at": "2026-12-15T16:43:51+00:00"
+    }
+  },
+  "Z2lmdS90YWtheWFtYV9jaXR5LzIwMjYvMjAyNjEyMTRfMDAxMzUK": {
+    "source": "kkj",
+    "key": "Z2lmdS90YWtheWFtYV9jaXR5LzIwMjYvMjAyNjEyMTRfMDAxMzUK",
+    "project_name": "08森生第124号高山市久々野クリーンセンターごみ焼却施設解体撤去工事",
+    "org_name": "岐阜県高山市",
+    "pref_name": "岐阜県",
+    "city_name": "高山市",
+    "pref_code": "21",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-14T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124.pdf",
+    "attachments": [
+      {
+        "name": "08sinsei124_01 （zip 5.6MB）",
+        "uri": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124_01.zip"
+      },
+      {
+        "name": "08sinsei124_02 （zip 9.1MB）",
+        "uri": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124_02.zip"
+      },
+      {
+        "name": "申請書類 （zip 138.1KB）",
+        "uri": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/sinseisyorui_08sinsei124.zip"
+      }
+    ],
+    "location": "高山市久々野町久々野地内⑶ 工期高山市議会における議決の日から令和１１年３月３０日まで⑷ 工事概要高山市久々野クリーンセ",
+    "bid_deadline": "",
+    "opening_date": "令和９年１月２２日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-16",
+    "notified": [],
+    "enrich": {
+      "status": "llm_failed",
+      "provider": "",
+      "enriched_at": "2026-12-15T16:43:51+00:00"
+    }
+  },
+  "Z2lmdS90YWtheWFtYV9jaXR5LzIwMjYvMjAyNjEyMTRfMDAxMzQK": {
+    "source": "kkj",
+    "key": "Z2lmdS90YWtheWFtYV9jaXR5LzIwMjYvMjAyNjEyMTRfMDAxMzQK",
+    "project_name": "08森生第123号高山市資源リサイクルセンター旧ごみ焼却施設解体撤去工事",
+    "org_name": "岐阜県高山市",
+    "pref_name": "岐阜県",
+    "city_name": "高山市",
+    "pref_code": "21",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-14T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123.pdf",
+    "attachments": [
+      {
+        "name": "08sinsei123_01 （zip 9.1MB）",
+        "uri": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123_01.zip"
+      },
+      {
+        "name": "08sinsei123_02 （zip 8.8MB）",
+        "uri": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123_02.zip"
+      },
+      {
+        "name": "申請書類 （zip 138.1KB）",
+        "uri": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/sinseisyorui_08sinsei123.zip"
+      }
+    ],
+    "location": "高山市三福寺町地内⑶ 工期高山市議会における議決の日から令和１１年３月３０日まで⑷ 工事概要高山市資源リサイクルセンター",
+    "bid_deadline": "",
+    "opening_date": "令和９年１月２２日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-16",
+    "notified": [],
+    "enrich": {
+      "status": "llm_failed",
+      "provider": "",
+      "enriched_at": "2026-12-15T16:43:51+00:00"
     }
   }
 }
