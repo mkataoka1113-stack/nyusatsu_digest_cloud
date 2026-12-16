@@ -1,158 +1,4 @@
 {
-  "tokyometro_3539021069797713": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539021069797713",
-    "project_name": "令和８年度夢の島マリーナストラドルキャリア解体撤去工事",
-    "org_name": "東京港管理事務所港務課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-11-16",
-    "procedure_type": "希望制指名競争入札",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都江東区夢の島三丁目２番１号（夢の島マリーナ）",
-    "bid_deadline": "",
-    "opening_date": "2026-12-17T10:30:00",
-    "application_deadline": "2026-11-20",
-    "fetched_date": "2026-11-16",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-16T04:13:16+00:00",
-      "planned_price": "8,442,500円（消費税率10％）",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から令和9年3月26日まで",
-      "application_deadline": "2026-11-20T15:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-12-17T10:30:00",
-      "summary": "東京都江東区夢の島三丁目2番1号（夢の島マリーナ）にて、ストラドルキャリア解体撤去工事一式が行われます。本工事は希望制指名競争入札で、電子契約対象案件です。"
-    }
-  },
-  "tokyometro_3539791939298413": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539791939298413",
-    "project_name": "東京都八王子福祉園(８)解体工事",
-    "org_name": "財務局経理部契約第一課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-10-16",
-    "procedure_type": "一般競争入札(技術実績評価型総合評価方式)",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都八王子市西寺方町76番地",
-    "bid_deadline": "",
-    "opening_date": "2026-12-07T09:15:00",
-    "application_deadline": "2026-10-29",
-    "fetched_date": "2026-11-16",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-16T04:13:16+00:00",
-      "planned_price": "事後公表",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から2028年8月22日まで",
-      "application_deadline": "2026-10-29T16:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-12-07T09:15:00",
-      "summary": "本工事は、東京都八王子福祉園の解体工事です。生活棟（鉄筋コンクリート造、地上1階建て、延床面積862.72㎡）ほか4棟、職員宿舎（鉄筋コンクリート造、地上4階建て、延床面積1,548.84㎡）ほか5棟の解体およびその他工事一式が含まれます。"
-    }
-  },
-  "pportal_645026": {
-    "source": "pportal",
-    "key": "pportal_645026",
-    "project_name": "【国土地理院】位置情報インフラの強靱化（「Ｐ伊東」ほか２点の建屋解体撤去等業務）",
-    "org_name": "国土交通省",
-    "pref_name": "茨城県",
-    "city_name": "",
-    "pref_code": "08",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-16",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=GY0iaoJtV3BnbBp5iARvTCW6HRBXDtnNevxpp90vQVI%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
-    "fetched_date": "2026-11-16",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-16T04:13:16+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": null,
-      "application_deadline": null,
-      "bid_deadline": null,
-      "opening_date": null,
-      "summary": "本案件は、国土地理院による位置情報インフラの強靱化を目的とした「Ｐ伊東」ほか２点の建屋解体撤去等業務に関する一般競争入札の入札公告です。調達機関は国土交通省で、茨城県に所在します。"
-    }
-  },
-  "pportal_645027": {
-    "source": "pportal",
-    "key": "pportal_645027",
-    "project_name": "【国土地理院】位置情報インフラの強靱化（「Ｐ田後」建屋解体撤去等業務）",
-    "org_name": "国土交通省",
-    "pref_name": "茨城県",
-    "city_name": "",
-    "pref_code": "08",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-16",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=8s1T1KuDHpE%2BjHquWnh6jjQW1sNdPgOKnw9H%2FyVWdaE%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
-    "fetched_date": "2026-11-16",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-16T04:13:16+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": null,
-      "application_deadline": null,
-      "bid_deadline": null,
-      "opening_date": null,
-      "summary": "本公告は、国土地理院による位置情報インフラの強靱化に関する「Ｐ田後」建屋解体撤去等業務の一般競争入札（WTO対象外）です。調達機関は国土交通省で、茨城県に所在します。"
-    }
-  },
   "bmFyYS9zaGltb2tpdGF5YW1hX3ZpbGxhZ2UvMjAyNi8yMDI2MTExNl8wMDAzMwo=": {
     "source": "kkj",
     "key": "bmFyYS9zaGltb2tpdGF5YW1hX3ZpbGxhZ2UvMjAyNi8yMDI2MTExNl8wMDAzMwo=",
@@ -3291,6 +3137,89 @@
       "status": "llm_failed",
       "provider": "",
       "enriched_at": "2026-12-15T16:43:51+00:00"
+    }
+  },
+  "tokyometro_3539841029192411": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539841029192411",
+    "project_name": "恩賜上野動物園輸送施設整備に伴う準備工事",
+    "org_name": "東部公園緑地事務所庶務課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-09-14",
+    "procedure_type": "希望制指名競争入札",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "東京都台東区上野公園地内",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "2026-09-18",
+    "fetched_date": "2026-12-17",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "llm_failed",
+      "provider": "",
+      "enriched_at": "2026-12-16T15:18:14+00:00"
+    }
+  },
+  "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTIK": {
+    "source": "kkj",
+    "key": "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTIK",
+    "project_name": "輪島市門前健民体育館解体工事実施設計業務[ZIP：1.8MB]",
+    "org_name": "石川県輪島市",
+    "pref_name": "石川県",
+    "city_name": "輪島市",
+    "pref_code": "17",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-15T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090115_08.zip",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-17",
+    "notified": [],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-16T15:18:14+00:00"
+    }
+  },
+  "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTEK": {
+    "source": "kkj",
+    "key": "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTEK",
+    "project_name": "旧深見小学校解体工事実施設計業務[ZIP：11.6MB]",
+    "org_name": "石川県輪島市",
+    "pref_name": "石川県",
+    "city_name": "輪島市",
+    "pref_code": "17",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-15T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090115_07.zip",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-17",
+    "notified": [],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-16T15:18:14+00:00"
     }
   }
 }
