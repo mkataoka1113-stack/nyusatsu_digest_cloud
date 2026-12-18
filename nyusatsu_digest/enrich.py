@@ -33,7 +33,12 @@ MIN_TEXT_CHARS = 120           # これ未満なら抽出素材不足として n
 LLM_INTERVAL_SEC = 10          # 無料枠のレート制限に収める件間の待ち
 
 GEMINI_MODEL = "gemini-3.5-flash-lite"  # 2.5-flash は2026-12-01に提供終了（自動で振り替えられていた）。無料枠のキーで使う
-GROQ_MODEL = "llama-3.3-70b-versatile"
+# llama-3.3-70b-versatile は2026-08-16に提供終了（12-15以降の404の原因）。Groqの後継の推奨に替える
+GROQ_MODEL = "openai/gpt-oss-120b"
+# gpt-oss-120b の無料枠は1分あたり8千トークン。日本語の公告は字数に近いトークン数になるため、
+# Groqに送るときだけプロンプト全体をこの字数に詰める（先頭の指示文は残り、公告の末尾が切れる）
+GROQ_MAX_PROMPT_CHARS = 5500
+ERROR_BODY_CHARS = 300         # 失敗時にログへ出すエラー本文の上限（原因を追えるように）
 
 USER_AGENT = "Mozilla/5.0 (compatible; nyusatsu-digest/1.0)"
 
@@ -183,13 +188,19 @@ def _call_gemini(prompt: str, pdf_data: bytes | None = None) -> str:
         "generationConfig": {
             "response_mime_type": "application/json",
             "temperature": 0.1,
-            # 定型抽出に思考は不要。オフにすると応答が数十秒→2秒になり無料枠の浪費も防げる
-            "thinkingConfig": {"thinkingBudget": 0},
+            # 3系のモデルは thinkingBudget ではなく thinkingLevel で思考を指定する
+            # （thinkingBudget: 0 を送っていた2026-12-13以降、全件400で失敗した）。
+            # 定型抽出に思考は要らないので、いちばん軽い minimal にする（3.5-flash-lite の既定値と同じ）
+            "thinkingConfig": {"thinkingLevel": "minimal"},
         },
     }).encode("utf-8")
+    # キーはURLに載せずヘッダーで渡す（エラーの文面やログにURLが出てもキーが漏れないように）
     url = (f"https://generativelanguage.googleapis.com/v1beta/models/"
-           f"{GEMINI_MODEL}:generateContent?key={api_key}")
-    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+           f"{GEMINI_MODEL}:generateContent")
+    req = urllib.request.Request(url, data=body, headers={
+        "Content-Type": "application/json",
+        "x-goog-api-key": api_key,
+    })
     try:
         with urllib.request.urlopen(req, timeout=90) as resp:
             data = json.loads(resp.read().decode("utf-8"))
@@ -202,7 +213,7 @@ def _call_gemini(prompt: str, pdf_data: bytes | None = None) -> str:
         if e.code == 429 and "free_tier_requests" in detail:
             _gemini_daily_exhausted = True
             raise ValueError("Gemini日次無料枠(20回/日)に到達、以降はGroqを使用")
-        raise
+        raise RuntimeError(f"HTTP {e.code}: {' '.join(detail.split())[:ERROR_BODY_CHARS]}") from None
     return data["candidates"][0]["content"]["parts"][0]["text"]
 
 
@@ -219,14 +230,17 @@ def _call_groq(prompt: str, pdf_data: bytes | None = None) -> str:
         headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
         json={
             "model": GROQ_MODEL,
-            "messages": [{"role": "user", "content": prompt}],
+            "messages": [{"role": "user", "content": prompt[:GROQ_MAX_PROMPT_CHARS]}],
             "temperature": 0.1,
-            "max_tokens": 1500,
+            # gpt-oss は答えの前に考える分もこの上限に含まれるため、考える量を low にして余裕を持たせる
+            "max_tokens": 2000,
+            "reasoning_effort": "low",
             "response_format": {"type": "json_object"},
         },
         timeout=90,
     )
-    resp.raise_for_status()
+    if resp.status_code >= 400:
+        raise RuntimeError(f"HTTP {resp.status_code}: {' '.join(resp.text.split())[:ERROR_BODY_CHARS]}")
     return resp.json()["choices"][0]["message"]["content"]
 
 

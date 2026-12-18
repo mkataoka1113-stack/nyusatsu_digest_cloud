@@ -2846,12 +2846,7 @@
     "opening_date": "2027-01-12T10:00:00",
     "application_deadline": "",
     "fetched_date": "2026-12-14",
-    "notified": [],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-13T19:00:25+00:00"
-    }
+    "notified": []
   },
   "pportal_648560": {
     "source": "pportal",
@@ -2873,12 +2868,7 @@
     "opening_date": "",
     "application_deadline": "",
     "fetched_date": "2026-12-14",
-    "notified": [],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-13T19:00:25+00:00"
-    }
+    "notified": []
   },
   "tokyometro_3539791939290415": {
     "source": "tokyometro",
@@ -2902,12 +2892,7 @@
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-14T15:32:29+00:00"
-    }
+    ]
   },
   "tokyometro_3539791939290815": {
     "source": "tokyometro",
@@ -2931,12 +2916,7 @@
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-14T15:32:29+00:00"
-    }
+    ]
   },
   "tokyometro_3539791939291116": {
     "source": "tokyometro",
@@ -2960,12 +2940,7 @@
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-14T15:32:29+00:00"
-    }
+    ]
   },
   "tokyometro_3539001229892510": {
     "source": "tokyometro",
@@ -2989,12 +2964,7 @@
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-14T15:32:29+00:00"
-    }
+    ]
   },
   "tokyometro_3539791939290113": {
     "source": "tokyometro",
@@ -3018,12 +2988,7 @@
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-14T15:32:29+00:00"
-    }
+    ]
   },
   "pportal_649572": {
     "source": "pportal",
@@ -3052,12 +3017,7 @@
     "fetched_date": "2026-12-16",
     "notified": [
       "kataoka"
-    ],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-15T16:43:51+00:00"
-    }
+    ]
   },
   "Z2lmdS90YWtheWFtYV9jaXR5LzIwMjYvMjAyNjEyMTRfMDAxMzUK": {
     "source": "kkj",
@@ -3092,12 +3052,7 @@
     "opening_date": "令和９年１月２２日",
     "application_deadline": "",
     "fetched_date": "2026-12-16",
-    "notified": [],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-15T16:43:51+00:00"
-    }
+    "notified": []
   },
   "Z2lmdS90YWtheWFtYV9jaXR5LzIwMjYvMjAyNjEyMTRfMDAxMzQK": {
     "source": "kkj",
@@ -3132,12 +3087,7 @@
     "opening_date": "令和９年１月２２日",
     "application_deadline": "",
     "fetched_date": "2026-12-16",
-    "notified": [],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-15T16:43:51+00:00"
-    }
+    "notified": []
   },
   "tokyometro_3539841029192411": {
     "source": "tokyometro",
@@ -3161,12 +3111,7 @@
     "fetched_date": "2026-12-17",
     "notified": [
       "kataoka"
-    ],
-    "enrich": {
-      "status": "llm_failed",
-      "provider": "",
-      "enriched_at": "2026-12-16T15:18:14+00:00"
-    }
+    ]
   },
   "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTIK": {
     "source": "kkj",
