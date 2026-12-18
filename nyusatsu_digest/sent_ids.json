@@ -1,255 +1,4 @@
 {
-  "bmFyYS9zaGltb2tpdGF5YW1hX3ZpbGxhZ2UvMjAyNi8yMDI2MTExNl8wMDAzMwo=": {
-    "source": "kkj",
-    "key": "bmFyYS9zaGltb2tpdGF5YW1hX3ZpbGxhZ2UvMjAyNi8yMDI2MTExNl8wMDAzMwo=",
-    "project_name": "【入札公告】下教第委８−１号 上桑原旧教員住宅解体工事設計監理委託業務",
-    "org_name": "奈良県下北山村",
-    "pref_name": "奈良県",
-    "city_name": "下北山村",
-    "pref_code": "29",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-16T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.vill.shimokitayama.nara.jp/oshirase/file/c1fbbd91128c8796681f5d4363b531d80a88dc55.pdf",
-    "attachments": [
-      {
-        "name": "02 入札説明書.pdf",
-        "uri": "https://www.vill.shimokitayama.nara.jp/oshirase/file/ac9f73e20abb136892c844c2a960a07ca17d7dcd.pdf"
-      },
-      {
-        "name": "03 特記仕様書.pdf",
-        "uri": "https://www.vill.shimokitayama.nara.jp/oshirase/file/91eb57bbd322750fadc6e2ff68370483d11b98cc.pdf"
-      },
-      {
-        "name": "04 位置図.pdf",
-        "uri": "https://www.vill.shimokitayama.nara.jp/oshirase/file/f131263e72c496ba02118e229c253f18c138979d.pdf"
-      },
-      {
-        "name": "06 入札心得.pdf",
-        "uri": "https://www.vill.shimokitayama.nara.jp/oshirase/file/da2b1ce3dcdba30fd78158a2720ab54c5a29f857.pdf"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "令和８年１１月２４日",
-    "opening_date": "令和８年１２月８日",
-    "application_deadline": "2026-11-24T17:00:00",
-    "fetched_date": "2026-11-17",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-17T06:01:01+00:00",
-      "planned_price": null,
-      "region_requirement": "奈良県及び三重県熊野市に本社または本店を有すること",
-      "koki": null,
-      "application_deadline": "2026-11-24T17:00:00",
-      "bid_deadline": "2026-12-07T17:00:00",
-      "opening_date": "2026-12-08T09:00:00",
-      "summary": "本業務は、上桑原旧教員住宅解体工事の設計監理委託業務です。入札参加資格として、一級建築士事務所の登録や、奈良県及び三重県熊野市に本社または本店を有することなどが求められます。入札は郵便入札で行われ、予定価格の制限内で最低価格の入札者が落札者となります。"
-    }
-  },
-  "YW9tb3JpL3Rvd2FkYV9jaXR5LzIwMjYvMjAyNjExMTZfMDE0ODEK": {
-    "source": "kkj",
-    "key": "YW9tb3JpL3Rvd2FkYV9jaXR5LzIwMjYvMjAyNjExMTZfMDE0ODEK",
-    "project_name": "十和田市立小学校教員住宅解体工事(313KB)",
-    "org_name": "青森県十和田市",
-    "pref_name": "青森県",
-    "city_name": "十和田市",
-    "pref_code": "02",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-16T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.towada.lg.jp/sangyo/nyusatsu/nyusatsu/files/kyousou08011.pdf",
-    "attachments": [],
-    "location": "・南小学校旧教員住宅解体工事 工事の種別・",
-    "bid_deadline": "2026-12-02T00:00:00",
-    "opening_date": "令和9年3月19日",
-    "application_deadline": "2026-11-24T12:00:00",
-    "fetched_date": "2026-11-17",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-17T06:01:01+00:00",
-      "planned_price": "11,550,000円（消費税及び地方消費税の額を含む。）",
-      "region_requirement": "十和田市建設工事請負業者指名選定規則（平成17年十和田市規則第76号）第５条の規定に基づく令和８年度の有資格者名簿の市内業者に登載されており、かつ解体の格付がＡ級であること。",
-      "koki": "契約締結の翌日から 令和9年3月19日",
-      "application_deadline": "2026-11-24T12:00:00",
-      "bid_deadline": "2026-12-02T00:00:00",
-      "opening_date": "2026-12-04T10:00:00",
-      "summary": "本工事は、十和田市西十五番町371番ほか地内における十和田市立小学校教員住宅解体工事です。南小学校旧教員住宅と（旧）松陽小学校旧教員住宅の解体工事一式が含まれます。本件は最低制限価格制度の対象となる入札です。"
-    }
-  },
-  "dG9rdXNoaW1hL2FuYW5zaGkvMjAyNi8yMDI2MTExNl8wMTI4NQo=": {
-    "source": "kkj",
-    "key": "dG9rdXNoaW1hL2FuYW5zaGkvMjAyNi8yMDI2MTExNl8wMTI4NQo=",
-    "project_name": "旧羽ノ浦すみれ保育所除却に伴う道路整備工事",
-    "org_name": "徳島県阿南市",
-    "pref_name": "徳島県",
-    "city_name": "阿南市",
-    "pref_code": "36",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-16T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.anan.tokushima.jp/docs/2026111300011/file_contents/261116-1.pdf",
-    "attachments": [
-      {
-        "name": "旧羽ノ浦すみれ保育所除却に伴う道路整備工事 3.特記仕様書[PDF：212KB]",
-        "uri": "https://www.city.anan.tokushima.jp/docs/2026111300011/file_contents/261116-1-3.pdf"
-      },
-      {
-        "name": "旧羽ノ浦すみれ保育所除却に伴う道路整備工事 4.設計書[PDF：408KB]",
-        "uri": "https://www.city.anan.tokushima.jp/docs/2026111300011/file_contents/261116-1-4.pdf"
-      },
-      {
-        "name": "旧羽ノ浦すみれ保育所除却に伴う道路整備工事 6.位置図[PDF：376KB]",
-        "uri": "https://www.city.anan.tokushima.jp/docs/2026111300011/file_contents/261116-1-6.pdf"
-      },
-      {
-        "name": "旧羽ノ浦すみれ保育所除却に伴う道路整備工事 7.図面[PDF：1.11MB]",
-        "uri": "https://www.city.anan.tokushima.jp/docs/2026111300011/file_contents/261116-1-7.pdf"
-      },
-      {
-        "name": "旧羽ノ浦すみれ保育所除却に伴う道路整備工事 8.閲覧補足説明書[PDF：64.6KB]",
-        "uri": "https://www.city.anan.tokushima.jp/docs/2026111300011/file_contents/261116-1-8.pdf"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-12-02T00:00:00",
-    "opening_date": "令和8年11月24日",
-    "application_deadline": "",
-    "fetched_date": "2026-11-17",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-17T06:01:01+00:00",
-      "planned_price": "17,783,000円（税抜）",
-      "region_requirement": null,
-      "koki": "契約締結の翌日から令和9年3月31日まで",
-      "application_deadline": null,
-      "bid_deadline": "2026-12-02T00:00:00",
-      "opening_date": "2026-12-03T09:00:00",
-      "summary": "本工事は、旧羽ノ浦すみれ保育所除却に伴う道路整備工事です。阿南市羽ノ浦町岩脇姥ケ原にて実施され、契約締結の翌日から2027年3月31日までの工期で、集水桝、排水管、現場打側溝、横断水路等の施工を行います。"
-    }
-  },
-  "tokyometro_3539791939291612": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539791939291612",
-    "project_name": "旧東京都労働資料センター(８)解体工事",
-    "org_name": "財務局経理部契約第一課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-08-17",
-    "procedure_type": "一般競争入札(技術実績評価型総合評価方式)",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都中野区弥生町二丁目41番17号",
-    "bid_deadline": "",
-    "opening_date": "2026-10-15T09:15:00",
-    "application_deadline": "2026-08-28",
-    "fetched_date": "2026-11-18",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-18T05:30:07+00:00",
-      "planned_price": "541,827,000円（消費税率10％）",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から令和10年9月29日まで",
-      "application_deadline": "2026-08-28T16:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-10-15T09:15:00",
-      "summary": "本案件は、東京都中野区弥生町二丁目41番17号に位置する旧東京都労働資料センターの解体工事です。鉄筋コンクリート造 地下1階地上4階建て（延床面積3,365.9㎡）の建物を解体します。基礎、杭、土壌汚染対策、外構、石綿、機械設備、電気設備を含む一式工事です。"
-    }
-  },
-  "pportal_644870": {
-    "source": "pportal",
-    "key": "pportal_644870",
-    "project_name": "国有建物解体撤去等工事（北九州市八幡東区西台良町）",
-    "org_name": "財務省",
-    "pref_name": "福岡県",
-    "city_name": "",
-    "pref_code": "40",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-18",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=L0VHnwO7sB3EzU6OIjqZGnqAGfykmm2Vs%2FmOCes%2BJyE%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-12-08T17:00:00",
-    "opening_date": "2026-12-09T14:00:00",
-    "application_deadline": "2026-12-04T17:00:00",
-    "fetched_date": "2026-11-18",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-18T05:30:07+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": "契約締結日の翌日から2027年2月26日まで",
-      "application_deadline": "2026-12-04T17:00:00",
-      "bid_deadline": "2026-12-08T17:00:00",
-      "opening_date": "2026-12-09T14:00:00",
-      "summary": "本工事は、福岡県北九州市八幡東区西台良町に所在する国有建物の解体撤去及び工作物の新設を行うものです。政府電子調達システムを利用した応札及び入開札手続により実施されます。"
-    }
-  },
-  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTExNl8wNTc5NQo=": {
-    "source": "kkj",
-    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTExNl8wNTc5NQo=",
-    "project_name": "【電子入札】【電子契約】高線量設備解体撤去に関する概念検討",
-    "org_name": "国立研究開発法人日本原子力研究開発機構本部",
-    "pref_name": "茨城県",
-    "city_name": "東海村",
-    "pref_code": "08",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-16T00:00:00+09:00",
-    "procedure_type": "一般競争入札",
-    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04618.pdf",
-    "attachments": [],
-    "location": ".. 1４．納 期.. 1５．作業内容.. 1６．業務に必要な資格等.. 2７．支給品及び貸与品.. 2８．提出図書..",
-    "bid_deadline": "令和9年1月12日",
-    "opening_date": "令和9年2月26日",
-    "application_deadline": "",
-    "fetched_date": "2026-11-18",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-18T05:30:07+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": "令和9年2月26日",
-      "application_deadline": null,
-      "bid_deadline": "2027-01-12T14:00:00",
-      "opening_date": "2027-01-12T14:00:00",
-      "summary": "本件は高線量設備解体撤去に関する概念検討の一般競争入札公告です。入札は電子入札システムを通じて行われ、総価で行われます。契約期間は令和9年2月26日までです。"
-    }
-  },
   "tokyometro_3539992030294369": {
     "source": "tokyometro",
     "key": "tokyometro_3539992030294369",
@@ -2842,11 +2591,23 @@
     "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
     "attachments": [],
     "location": "",
-    "bid_deadline": "",
+    "bid_deadline": "2027-01-08T17:00:00",
     "opening_date": "2027-01-12T10:00:00",
-    "application_deadline": "",
+    "application_deadline": "2027-01-04T17:00:00",
     "fetched_date": "2026-12-14",
-    "notified": []
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "契約締結の日から 令和9年3月31日 まで",
+      "application_deadline": "2027-01-04T17:00:00",
+      "bid_deadline": "2027-01-08T17:00:00",
+      "opening_date": "2027-01-12T10:00:00",
+      "summary": "武豊住宅にかかる解体撤去工事設計図書等作成、積算等業務(ＰＣＢ調査含む)を実施する。"
+    }
   },
   "pportal_648560": {
     "source": "pportal",
@@ -2868,7 +2629,19 @@
     "opening_date": "",
     "application_deadline": "",
     "fetched_date": "2026-12-14",
-    "notified": []
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": null,
+      "application_deadline": null,
+      "bid_deadline": null,
+      "opening_date": null,
+      "summary": "汽船りんくすの引取解体処分に関する一般競争入札（WTO対象外）の公告情報です。調達機関は国土交通省（第七管区海上保安本部）です。詳細は第七管区海上保安本部ホームページに掲載されています。"
+    }
   },
   "tokyometro_3539791939290415": {
     "source": "tokyometro",
@@ -2887,12 +2660,24 @@
     "attachments": [],
     "location": "東京都江戸川区春江町三丁目26番１号",
     "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
+    "opening_date": "2027-02-22T09:15:00",
+    "application_deadline": "2027-01-08T16:00:00",
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ]
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "事後公表",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和10年3月17日まで",
+      "application_deadline": "2027-01-08T16:00:00",
+      "bid_deadline": null,
+      "opening_date": "2027-02-22T09:15:00",
+      "summary": "東京都瑞江葬儀所の解体工事を実施するものであり、葬儀所、残灰庫、屋外トイレなどの建築工事、電気設備工事、機械設備工事を一式で行う。本案件は、建設リサイクル法対象、低入札価格調査制度対象、週休2日促進工事などとして試行・実施される。"
+    }
   },
   "tokyometro_3539791939290815": {
     "source": "tokyometro",
@@ -2911,12 +2696,24 @@
     "attachments": [],
     "location": "東京都多摩市山王下一丁目18番地１",
     "bid_deadline": "",
-    "opening_date": "",
+    "opening_date": "2027-02-08T09:15:00",
     "application_deadline": "2026-12-18",
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ]
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "146,773,000円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和9年10月12日まで",
+      "application_deadline": "2026-12-18T16:00:00",
+      "bid_deadline": null,
+      "opening_date": "2027-02-08T09:15:00",
+      "summary": "都立南多摩看護専門学校の寄宿舎（鉄筋コンクリート造地上4階建て、延床面積1,709.192平方メートル）の解体工事を行う。外構及び電気機械設備の撤去一式が含まれる。"
+    }
   },
   "tokyometro_3539791939291116": {
     "source": "tokyometro",
@@ -2935,12 +2732,24 @@
     "attachments": [],
     "location": "東京都江東区木場三丁目42番４号",
     "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
+    "opening_date": "2027-02-22T09:15:00",
+    "application_deadline": "2027-01-08T16:00:00",
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ]
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "276,881,000円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から2027年9月17日まで",
+      "application_deadline": "2027-01-08T16:00:00",
+      "bid_deadline": null,
+      "opening_date": "2027-02-22T09:15:00",
+      "summary": "東京消防庁深川消防署旧庁舎の解体工事を行うもので、鉄筋コンクリート造の旧庁舎、駐輪場、少量危険物貯蔵取扱所の本体解体工事のほか、電気設備、機械設備、外構その他の解体工事を一式で実施する。敷地面積は3,989.00平方メートルである。"
+    }
   },
   "tokyometro_3539001229892510": {
     "source": "tokyometro",
@@ -2959,12 +2768,24 @@
     "attachments": [],
     "location": "東京都足立区六町三丁目４番36号他",
     "bid_deadline": "",
-    "opening_date": "",
+    "opening_date": "2027-02-04T09:40:00",
     "application_deadline": "2026-12-18",
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ]
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "67,769,900円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和9年9月30日まで",
+      "application_deadline": "2026-12-18T15:00:00",
+      "bid_deadline": null,
+      "opening_date": "2027-02-04T09:40:00",
+      "summary": "六町地区整備事務所(平成27年度新築物件)の上屋解体(基礎含む)を行う工事である。建築工事としての解体工事一式及び外構工事一式に加え、建物解体工事に伴う電気設備・機械設備の撤去を行う。"
+    }
   },
   "tokyometro_3539791939290113": {
     "source": "tokyometro",
@@ -2983,12 +2804,24 @@
     "attachments": [],
     "location": "東京都東大和市中央三丁目945番地",
     "bid_deadline": "",
-    "opening_date": "",
+    "opening_date": "2026-12-07T09:15:00",
     "application_deadline": "2026-10-23",
     "fetched_date": "2026-12-15",
     "notified": [
       "kataoka"
-    ]
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "474,452,000円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和9年11月30日まで",
+      "application_deadline": "2026-10-23T16:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-12-07T09:15:00",
+      "summary": "都立東大和高等学校の校舎棟、格技棟、渡り廊下、自転車置場、その他付属棟の解体工事を行う。上記に伴う電気設備及び機械設備撤去一式を実施する。"
+    }
   },
   "pportal_649572": {
     "source": "pportal",
@@ -3011,13 +2844,25 @@
       }
     ],
     "location": "",
-    "bid_deadline": "",
+    "bid_deadline": "2027-01-15T12:00:00",
     "opening_date": "2027-01-15T16:00:00",
-    "application_deadline": "",
+    "application_deadline": "2027-01-12T12:00:00",
     "fetched_date": "2026-12-16",
     "notified": [
       "kataoka"
-    ]
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": null,
+      "region_requirement": "関東・甲信越地域の資格を有する者",
+      "koki": "契約締結日～令和9年3月31日（水）",
+      "application_deadline": "2027-01-12T12:00:00",
+      "bid_deadline": "2027-01-15T12:00:00",
+      "opening_date": "2027-01-15T16:00:00",
+      "summary": "シールドルーム及び装置一式の解体、運搬、設置及び校正業務を実施する一般競争入札です。調達ポータルまたは紙による応札・入札手続きを行います。"
+    }
   },
   "Z2lmdS90YWtheWFtYV9jaXR5LzIwMjYvMjAyNjEyMTRfMDAxMzUK": {
     "source": "kkj",
@@ -3048,11 +2893,23 @@
       }
     ],
     "location": "高山市久々野町久々野地内⑶ 工期高山市議会における議決の日から令和１１年３月３０日まで⑷ 工事概要高山市久々野クリーンセ",
-    "bid_deadline": "",
+    "bid_deadline": "2027-02-02T16:00:00",
     "opening_date": "令和９年１月２２日",
-    "application_deadline": "",
+    "application_deadline": "2027-01-18T16:00:00",
     "fetched_date": "2026-12-16",
-    "notified": []
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "４７２，５６０，０００円（消費税及び地方消費税を含む。）",
+      "region_requirement": "解体及び建築一式 の両方において市内に本店で登録されていること",
+      "koki": "高山市議会における議決の日から令和１１年３月３０日まで",
+      "application_deadline": "2027-01-18T16:00:00",
+      "bid_deadline": "2027-02-02T16:00:00",
+      "opening_date": "2027-02-03T09:00:00",
+      "summary": "高山市久々野クリーンセンターごみ焼却施設の解体撤去工事を行うものである。施設概要は、工場棟（RC造地上3階地下1階、延床面積532.98平方メートル）や煙突（RC造高さ30m）のほか、洗車場、ごみ計量器、倉庫、燃料貯留槽等の付帯施設を含む。"
+    }
   },
   "Z2lmdS90YWtheWFtYV9jaXR5LzIwMjYvMjAyNjEyMTRfMDAxMzQK": {
     "source": "kkj",
@@ -3083,11 +2940,23 @@
       }
     ],
     "location": "高山市三福寺町地内⑶ 工期高山市議会における議決の日から令和１１年３月３０日まで⑷ 工事概要高山市資源リサイクルセンター",
-    "bid_deadline": "",
+    "bid_deadline": "2027-02-02T16:00:00",
     "opening_date": "令和９年１月２２日",
-    "application_deadline": "",
+    "application_deadline": "2027-01-18T16:00:00",
     "fetched_date": "2026-12-16",
-    "notified": []
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "１，１５３，９００，０００円（消費税及び地方消費税を含む。）",
+      "region_requirement": "市内に本店で登録されている者",
+      "koki": "高山市議会における議決の日から令和１１年３月３０日まで",
+      "application_deadline": "2027-01-18T16:00:00",
+      "bid_deadline": "2027-02-02T16:00:00",
+      "opening_date": "2027-02-03T09:00:00",
+      "summary": "高山市資源リサイクルセンター旧ごみ焼却施設の解体撤去工事を行うものである。工場棟や管理棟、灰固化棟などの解体および付帯施設の撤去が含まれる。特定建設工事共同企業体による一般競争入札で実施される。"
+    }
   },
   "tokyometro_3539841029192411": {
     "source": "tokyometro",
@@ -3106,12 +2975,24 @@
     "attachments": [],
     "location": "東京都台東区上野公園地内",
     "bid_deadline": "",
-    "opening_date": "",
+    "opening_date": "2026-10-29T09:30:00",
     "application_deadline": "2026-09-18",
     "fetched_date": "2026-12-17",
     "notified": [
       "kataoka"
-    ]
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "15,970,900円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和9年2月26日まで",
+      "application_deadline": "2026-09-18T15:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-10-29T09:30:00",
+      "summary": "恩賜上野動物園輸送施設整備に伴う準備工事を実施する。準備工事一式を行うものであり、建設リサイクル法対象工事となっている。"
+    }
   },
   "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTIK": {
     "source": "kkj",
@@ -3165,6 +3046,278 @@
       "status": "no_text",
       "provider": "",
       "enriched_at": "2026-12-16T15:18:14+00:00"
+    }
+  },
+  "tokyometro_3539021069797713": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539021069797713",
+    "project_name": "令和８年度夢の島マリーナストラドルキャリア解体撤去工事",
+    "org_name": "東京港管理事務所港務課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-11-16",
+    "procedure_type": "希望制指名競争入札",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "東京都江東区夢の島三丁目２番１号（夢の島マリーナ）",
+    "bid_deadline": "",
+    "opening_date": "2026-12-17T10:30:00",
+    "application_deadline": "2026-11-20",
+    "fetched_date": "2026-12-18",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "8,442,500円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和9年3月26日まで",
+      "application_deadline": "2026-11-20T15:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-12-17T10:30:00",
+      "summary": "東京都江東区夢の島マリーナにて、ストラドルキャリアの解体撤去工事一式を実施する。建設リサイクル法の対象工事である。"
+    }
+  },
+  "tokyometro_3539791939298413": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539791939298413",
+    "project_name": "東京都八王子福祉園(８)解体工事",
+    "org_name": "財務局経理部契約第一課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-10-16",
+    "procedure_type": "一般競争入札(技術実績評価型総合評価方式)",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "東京都八王子市西寺方町76番地",
+    "bid_deadline": "",
+    "opening_date": "2026-12-07T09:15:00",
+    "application_deadline": "2026-10-29",
+    "fetched_date": "2026-12-18",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": "事後公表",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から2028年8月22日まで",
+      "application_deadline": "2026-10-29T16:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-12-07T09:15:00",
+      "summary": "東京都八王子福祉園の解体工事を行う案件である。生活棟（鉄筋コンクリート造地上1階建て、延床面積862.72㎡ほか4棟）や職員宿舎（鉄筋コンクリート造地上4階建て、延床面積1,548.84㎡ほか5棟）などの解体およびその他工事一式を実施する。"
+    }
+  },
+  "pportal_649500": {
+    "source": "pportal",
+    "key": "pportal_649500",
+    "project_name": "監視艇「はごろも」の解体条件付売払い",
+    "org_name": "財務省",
+    "pref_name": "愛知県",
+    "city_name": "",
+    "pref_code": "23",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-18",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [
+      {
+        "name": "調達資料１ダウンロードURL",
+        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=qPZgz8Z0klg5A0svxFUFMHCqnNNEMhYajUx9vjUmGdU%3D"
+      }
+    ],
+    "location": "",
+    "bid_deadline": "2027-01-29T17:15:00",
+    "opening_date": "2027-02-01T10:00:00",
+    "application_deadline": "2027-01-28T17:15:00",
+    "fetched_date": "2026-12-18",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": null,
+      "region_requirement": "東海・北陸地域競争参加資格を有する者",
+      "koki": "契約締結日から売買物件解体の完了を確認した日",
+      "application_deadline": "2027-01-28T17:15:00",
+      "bid_deadline": "2027-01-29T17:15:00",
+      "opening_date": "2027-02-01T10:00:00",
+      "summary": "監視艇「はごろも」の解体条件付売払いに関する一般競争入札を実施する。調達ポータルの利用または紙による入札等により行う。"
+    }
+  },
+  "pportal_649761": {
+    "source": "pportal",
+    "key": "pportal_649761",
+    "project_name": "新津区検察庁解体撤去工事に伴い発生する有価材の売払契約",
+    "org_name": "法務省",
+    "pref_name": "新潟県",
+    "city_name": "",
+    "pref_code": "15",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-18",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [
+      {
+        "name": "調達資料１ダウンロードURL",
+        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=g%2F3iKqed5lApHzs6z6xRn%2B1%2FSO2JApBAhAuDiVDUJKs%3D"
+      }
+    ],
+    "location": "",
+    "bid_deadline": "2027-01-07T17:00:00",
+    "opening_date": "2027-01-08T10:00:00",
+    "application_deadline": "2026-12-25T17:00:00",
+    "fetched_date": "2026-12-18",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": null,
+      "region_requirement": "関東・甲信越地域の競争参加資格を有する者",
+      "koki": "令和9年1月8日から令和9年3月31日まで",
+      "application_deadline": "2026-12-25T17:00:00",
+      "bid_deadline": "2027-01-07T17:00:00",
+      "opening_date": "2027-01-08T10:00:00",
+      "summary": "新津区検察庁解体撤去工事に伴い発生する有価材の売払契約に関する一般競争入札です。契約期間は令和9年1月8日から令和9年3月31日までとなります。"
+    }
+  },
+  "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTdfMDA5NTQK": {
+    "source": "kkj",
+    "key": "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTdfMDA5NTQK",
+    "project_name": "旧門前西小学校解体工事[ZIP：68.2MB]",
+    "org_name": "石川県輪島市",
+    "pref_name": "石川県",
+    "city_name": "輪島市",
+    "pref_code": "17",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-17T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090204_01.zip",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-18",
+    "notified": [],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-18T02:10:26+00:00"
+    }
+  },
+  "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTIvMjAyNjEyMTZfODM5ODcK": {
+    "source": "kkj",
+    "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTIvMjAyNjEyMTZfODM5ODcK",
+    "project_name": "シールドルーム及び装置一式の解体",
+    "org_name": "財務省",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-16T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-18",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-18T02:10:26+00:00"
+    }
+  },
+  "bWl5YWdpL3RvbWl5YV9jaXR5LzIwMjYvMjAyNjEyMTZfMDA2NDEK": {
+    "source": "kkj",
+    "key": "bWl5YWdpL3RvbWl5YV9jaXR5LzIwMjYvMjAyNjEyMTZfMDA2NDEK",
+    "project_name": "令和８年度 有害獣解体処理施設整備工事",
+    "org_name": "宮城県富谷市",
+    "pref_name": "宮城県",
+    "city_name": "富谷市",
+    "pref_code": "04",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-16T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.tomiya-city.miyagi.jp/uploads/pdf/1577aa2e7795f7e634357bb0c6ec2d702e687c18.pdf",
+    "attachments": [
+      {
+        "name": "仕様書",
+        "uri": "https://www.tomiya-city.miyagi.jp/uploads/pdf/942a851f4f72e2b143e06f79090a6f45b45ab280.pdf"
+      }
+    ],
+    "location": "富谷市 三ノ関坂ノ下 地内⑶ 履行期間 契約締結日の翌日から令和９年３月２５日まで⑷ 業務概要 本市所有の資材用倉庫の一",
+    "bid_deadline": "2027-01-19T12:00:00",
+    "opening_date": "2027-01-21T00:00:00",
+    "application_deadline": "2026-12-25T00:00:00",
+    "fetched_date": "2026-12-18",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-18T02:10:26+00:00",
+      "planned_price": null,
+      "region_requirement": "宮城県内に本店又は支店・営業所を有すること",
+      "koki": "契約締結日の翌日から令和９年３月２５日まで",
+      "application_deadline": "2026-12-25T00:00:00",
+      "bid_deadline": "2027-01-19T12:00:00",
+      "opening_date": "2027-01-21T00:00:00",
+      "summary": "本市所有の資材用倉庫の一部を改修し、有害獣解体処理施設を整備するもの。主な工事内容として仮設工事、改修工事、衛生器具工事、給排水設備工事、電気工事、外構工事を行う。"
+    }
+  },
+  "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTIvMjAyNjEyMTFfODM3MjAK": {
+    "source": "kkj",
+    "key": "c2VhcmNoL3BfcG9ydGFsLzIwMjYvMTIvMjAyNjEyMTFfODM3MjAK",
+    "project_name": "【第四管区海上保安本部_経理工26】国有財産（船舶・四日市地区）解体処分",
+    "org_name": "国土交通省",
+    "pref_name": "愛知県",
+    "city_name": "",
+    "pref_code": "23",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-11T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-18",
+    "notified": [],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-18T02:10:26+00:00"
     }
   }
 }
