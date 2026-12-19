@@ -1,167 +1,4 @@
 {
-  "tokyometro_3539992030294369": {
-    "source": "tokyometro",
-    "key": "tokyometro_3539992030294369",
-    "project_name": "東京辰巳アイスアリーナ（８）屋外デッキ撤去工事",
-    "org_name": "スポーツ推進本部スポーツ企画部企画調整課",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3101"
-    ],
-    "cft_issue_date": "2026-08-17",
-    "procedure_type": "希望制指名競争入札",
-    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
-    "attachments": [],
-    "location": "東京都江東区辰巳二丁目８番１０号",
-    "bid_deadline": "",
-    "opening_date": "2026-09-17T09:00:00",
-    "application_deadline": "2026-08-21",
-    "fetched_date": "2026-11-19",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-19T05:26:53+00:00",
-      "planned_price": "5,580,300円（消費税率10％）",
-      "region_requirement": null,
-      "koki": "契約確定の日の翌日から令和9年1月8日まで",
-      "application_deadline": "2026-08-21T17:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-09-17T09:00:00",
-      "summary": "東京都江東区辰巳二丁目にある東京辰巳アイスアリーナの屋外デッキ撤去工事一式です。本工事は希望制指名競争入札で行われます。"
-    }
-  },
-  "pportal_645731": {
-    "source": "pportal",
-    "key": "pportal_645731",
-    "project_name": "【防衛装備庁】無響水槽の一部解体分別処理作業",
-    "org_name": "防衛省",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-18",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=xhoaqvJGtROyeWfl9rubPDfDvDZi2fyZ9tgqQODDw0o%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-12-18T17:00:00",
-    "opening_date": "2026-12-21T14:00:00",
-    "application_deadline": "2026-12-16T17:00:00",
-    "fetched_date": "2026-11-19",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-19T05:26:53+00:00",
-      "planned_price": null,
-      "region_requirement": "関東・甲信越地域の競争参加資格を有すること",
-      "koki": "令和9年3月19日",
-      "application_deadline": "2026-12-16T17:00:00",
-      "bid_deadline": "2026-12-18T17:00:00",
-      "opening_date": "2026-12-21T14:00:00",
-      "summary": "防衛装備庁艦艇装備研究所（目黒地区）にて、無響水槽の一部解体分別処理作業が行われます。本件は一般競争入札で、政府電子調達（ＧＥＰＳ）を利用する案件です。入札参加者は、フロン類の使用の合理化及び管理の適正化に関する法律に基づく登録が必要です。"
-    }
-  },
-  "ZnVrdXNoaW1hL3BvbGljZV9mdWt1c2hpbWEvMjAyNi8yMDI2MTExOF8wMTI3NQo=": {
-    "source": "kkj",
-    "key": "ZnVrdXNoaW1hL3BvbGljZV9mdWt1c2hpbWEvMjAyNi8yMDI2MTExOF8wMTI3NQo=",
-    "project_name": "第２６−８００６０−００７９号 入江町待機宿舎 解体２期工事",
-    "org_name": "国家公安委員会（警察庁）福島県警察",
-    "pref_name": "福島県",
-    "city_name": "福島市",
-    "pref_code": "07",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-18T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0079koukoku.pdf",
-    "attachments": [
-      {
-        "name": "金抜き（PDF）",
-        "uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0079kinnuki.pdf"
-      },
-      {
-        "name": "金抜き（Excel）",
-        "uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0079kinnuki.xlsx"
-      },
-      {
-        "name": "図面",
-        "uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0079zumen.pdf"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-12-04T15:00:00",
-    "opening_date": "2026-12-08T10:00:00",
-    "application_deadline": "2026-12-02T00:00:00",
-    "fetched_date": "2026-11-19",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-19T05:26:53+00:00",
-      "planned_price": "契約締結後に公表する。",
-      "region_requirement": "県北建設事務所管内に本店又は支店・営業所を有する者であること。",
-      "koki": "90日間",
-      "application_deadline": "2026-12-02T00:00:00",
-      "bid_deadline": "2026-12-04T15:00:00",
-      "opening_date": "2026-12-08T10:00:00",
-      "summary": "本工事は、福島市入江町地内で行われる入江町待機宿舎解体2期工事です。ポンプ室、物置基礎、浄化槽、ハンドホール、木杭等の撤去が含まれます。工期は90日間です。"
-    }
-  },
-  "YW9tb3JpL2dvc2hvZ2F3YXJhX2NpdHkvMjAyNi8yMDI2MTExOF8wMDU2OAo=": {
-    "source": "kkj",
-    "key": "YW9tb3JpL2dvc2hvZ2F3YXJhX2NpdHkvMjAyNi8yMDI2MTExOF8wMDU2OAo=",
-    "project_name": "特定空家等解体等委託業務",
-    "org_name": "青森県五所川原市",
-    "pref_name": "青森県",
-    "city_name": "五所川原市",
-    "pref_code": "02",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-18T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8hi.k106.pdf",
-    "attachments": [
-      {
-        "name": "縦覧資料",
-        "uri": "https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8hi.j106.zip"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "",
-    "opening_date": "令和８年12月２日",
-    "application_deadline": "2026-11-25T12:00:00",
-    "fetched_date": "2026-11-19",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-19T05:26:53+00:00",
-      "planned_price": "公表しない。",
-      "region_requirement": "五所川原市内に本店を有すること。",
-      "koki": "契約を締結した翌日から令和9年2月28日まで",
-      "application_deadline": "2026-11-25T12:00:00",
-      "bid_deadline": null,
-      "opening_date": "2026-12-02T10:00:00",
-      "summary": "本業務は、五所川原市字下平井町201番地6地内において、特定空家等の解体撤去等一式を行うものです。空家法に基づき特定空家等と判断された建築物またはこれに附属する工作物の除却を通じて、近隣住民の生命、身体、財産を保護することを目的としています。"
-    }
-  },
   "b2tpbmF3YS9uYWdvX2NpdHkvMjAyNi8yMDI2MTExOV8wMDU4Nwo=": {
     "source": "kkj",
     "key": "b2tpbmF3YS9uYWdvX2NpdHkvMjAyNi8yMDI2MTExOV8wMDU4Nwo=",
@@ -3318,6 +3155,103 @@
       "status": "no_text",
       "provider": "",
       "enriched_at": "2026-12-18T02:10:26+00:00"
+    }
+  },
+  "tokyometro_3539791939291612": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539791939291612",
+    "project_name": "旧東京都労働資料センター(８)解体工事",
+    "org_name": "財務局経理部契約第一課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-08-17",
+    "procedure_type": "一般競争入札(技術実績評価型総合評価方式)",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "東京都中野区弥生町二丁目41番17号",
+    "bid_deadline": "",
+    "opening_date": "2026-10-15T09:15:00",
+    "application_deadline": "2026-08-28",
+    "fetched_date": "2026-12-19",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-19T02:01:27+00:00",
+      "planned_price": "541,827,000円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から令和10年9月29日まで",
+      "application_deadline": "2026-08-28T16:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-10-15T09:15:00",
+      "summary": "鉄筋コンクリート造地下1階地上4階建て（延床面積3,365.9㎡）の旧東京都労働資料センター(8)解体工事一式を行う。基礎、杭、土壌汚染対策、外構、石綿、機械設備、電気設備等を含む。"
+    }
+  },
+  "a2Fnb3NoaW1hL3dhZG9tYXJpX3Rvd24vMjAyNi8yMDI2MTIxOF8wMDg3Ngo=": {
+    "source": "kkj",
+    "key": "a2Fnb3NoaW1hL3dhZG9tYXJpX3Rvd24vMjAyNi8yMDI2MTIxOF8wMDg3Ngo=",
+    "project_name": "風力発電施設解体工事",
+    "org_name": "鹿児島県和泊町",
+    "pref_name": "鹿児島県",
+    "city_name": "和泊町",
+    "pref_code": "46",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-18T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.town.wadomari.lg.jp/kikaku/furyoku_kaitai.html",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "2027-01-08T00:00:00+09:00",
+    "opening_date": "令和9年7月30日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-19",
+    "notified": [],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-19T02:01:27+00:00"
+    }
+  },
+  "YWljaGkyL2N1c3RvbXNfbmFnb3lhLzIwMjYvMjAyNjEyMThfMDAxMTYK": {
+    "source": "kkj",
+    "key": "YWljaGkyL2N1c3RvbXNfbmFnb3lhLzIwMjYvMjAyNjEyMThfMDAxMTYK",
+    "project_name": "監視艇「はごろも」の解体条件付売払い（PDF：95KB）",
+    "org_name": "財務省名古屋税関",
+    "pref_name": "愛知県",
+    "city_name": "名古屋市",
+    "pref_code": "23",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-18T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.customs.go.jp/kyotsu/chotatsu/nyusatsu/n_nagoya/20261218_nyusatsu.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "2027-01-29T17:15:00",
+    "opening_date": "令和９年１月２８日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-19",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "groq",
+      "enriched_at": "2026-12-19T02:01:27+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "契約締結日から売買物件解体の完了を確認した日",
+      "application_deadline": null,
+      "bid_deadline": "2027-01-29T17:15:00",
+      "opening_date": "2027-02-01T10:00:00",
+      "summary": "監視艇「はごろも」の解体を条件付売払いで行う事業です。契約は締結日から解体完了の確認日までとされ、入札は電子・紙の両方式で受け付けられます。"
     }
   }
 }
