@@ -1,220 +1,4 @@
 {
-  "b2tpbmF3YS9uYWdvX2NpdHkvMjAyNi8yMDI2MTExOV8wMDU4Nwo=": {
-    "source": "kkj",
-    "key": "b2tpbmF3YS9uYWdvX2NpdHkvMjAyNi8yMDI2MTExOV8wMDU4Nwo=",
-    "project_name": "21世紀の森相撲場解体撤去工事",
-    "org_name": "沖縄県名護市",
-    "pref_name": "沖縄県",
-    "city_name": "名護市",
-    "pref_code": "47",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-19T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.nago.okinawa.jp/kurashi/2021081000053/file_contents/1cc.pdf",
-    "attachments": [
-      {
-        "name": "6.特記仕様書[PDF：150KB]",
-        "uri": "https://www.city.nago.okinawa.jp/kurashi/2021081000053/file_contents/6cc.pdf"
-      },
-      {
-        "name": "7.案内図[PDF：228KB]",
-        "uri": "https://www.city.nago.okinawa.jp/kurashi/2021081000053/file_contents/7-1cc.pdf"
-      },
-      {
-        "name": "7-2 図面[PDF：2.79MB]",
-        "uri": "https://www.city.nago.okinawa.jp/kurashi/2021081000053/file_contents/7-2cc.pdf"
-      },
-      {
-        "name": "８.数量調書[PDF：585KB]",
-        "uri": "https://www.city.nago.okinawa.jp/kurashi/2021081000053/file_contents/8cc.pdf"
-      }
-    ],
-    "location": "工事年度 工事名称株式会社 興設計具志堅 興亨 第333823号名護市大中1丁目20番11号Ａ-00第152-2461号",
-    "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
-    "fetched_date": "2026-11-20",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-20T05:13:24+00:00",
-      "planned_price": null,
-      "region_requirement": "下請けについては、市内業者（主たる営業所を名護市内に有するもの）から選定するよう努めなければならない。ただし、これにより難いときは、市内企業に代わり北部地域企業、県内企業の順に優先し選定するよう努めなければならない。",
-      "koki": "契約締結日の翌日から 2027年3月18日",
-      "application_deadline": null,
-      "bid_deadline": null,
-      "opening_date": null,
-      "summary": "本工事は、名護市港地内にある21世紀の森相撲場（鉄骨造平屋建て、延床面積203.11㎡）の解体撤去工事一式です。工事期間は契約締結日の翌日から2027年3月18日までとされています。建設リサイクル法等の関連法規を遵守し、公害防止や安全対策に万全を期す必要があります。"
-    }
-  },
-  "bWllL293YXNlX2NpdHkvMjAyNi8yMDI2MTExOV8wMDA4Mgo=": {
-    "source": "kkj",
-    "key": "bWllL293YXNlX2NpdHkvMjAyNi8yMDI2MTExOV8wMDA4Mgo=",
-    "project_name": "旧飛鳥幼稚園教員住宅解体工事",
-    "org_name": "三重県尾鷲市",
-    "pref_name": "三重県",
-    "city_name": "尾鷲市",
-    "pref_code": "24",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-19T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/01-koukoku-asukakaitai.pdf",
-    "attachments": [
-      {
-        "name": "仕様書",
-        "uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/03-shiyousho-asukakaitai.pdf"
-      },
-      {
-        "name": "図面",
-        "uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/05-zumen-asukakaitai.pdf"
-      }
-    ],
-    "location": "尾鷲市 曽根町 地内３ 工事概要 木造平屋建59.93㎡ 解体工事一式４ 工 期 60日間５ 予定価格 2,211,00",
-    "bid_deadline": "令和8年11月25日",
-    "opening_date": "2026-12-03T09:30:00",
-    "application_deadline": "2026-11-27T11:00:00",
-    "fetched_date": "2026-11-20",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-20T05:13:24+00:00",
-      "planned_price": "2,211,000円（消費税込）",
-      "region_requirement": "尾鷲市入札参加資格者名簿に業種「解体工事」で登録のある市内業者",
-      "koki": "60日間",
-      "application_deadline": "2026-11-27T11:00:00",
-      "bid_deadline": "2026-12-03T09:30:00",
-      "opening_date": "2026-12-03T09:30:00",
-      "summary": "本工事は、尾鷲市曽根町地内における旧飛鳥幼稚園教員住宅の解体工事一式です。木造平屋建59.93㎡の解体を行います。本工事は一抜け方式の競争入札です。"
-    }
-  },
-  "bWllL293YXNlX2NpdHkvMjAyNi8yMDI2MTExOV8wMDA4MQo=": {
-    "source": "kkj",
-    "key": "bWllL293YXNlX2NpdHkvMjAyNi8yMDI2MTExOV8wMDA4MQo=",
-    "project_name": "旧北輪内中学校教員住宅解体工事",
-    "org_name": "三重県尾鷲市",
-    "pref_name": "三重県",
-    "city_name": "尾鷲市",
-    "pref_code": "24",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-19T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/01-koukoku-kitawauchikaitai.pdf",
-    "attachments": [
-      {
-        "name": "仕様書",
-        "uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/03-shiyousho-kitawauchikaitai.pdf"
-      },
-      {
-        "name": "図面",
-        "uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/05-zumen-kitawauchikaitai.pdf"
-      }
-    ],
-    "location": "尾鷲市 三木里町 地内３ 工事概要 木造平屋建77.76㎡ 解体工事一式４ 工 期 60日間５ 予定価格 2,310,0",
-    "bid_deadline": "令和8年11月25日",
-    "opening_date": "2026-12-03T09:15:00",
-    "application_deadline": "2026-11-27T11:00:00",
-    "fetched_date": "2026-11-20",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-20T05:13:24+00:00",
-      "planned_price": "2,310,000円（消費税込）",
-      "region_requirement": "尾鷲市入札参加資格者名簿に業種「解体工事」で登録のある市内業者",
-      "koki": "60日間",
-      "application_deadline": "2026-11-27T11:00:00",
-      "bid_deadline": "2026-12-03T09:15:00",
-      "opening_date": "2026-12-03T09:15:00",
-      "summary": "本工事は、尾鷲市三木里町地内における旧北輪内中学校教員住宅の解体工事一式です。木造平屋建77.76㎡の解体を行います。本工事は一抜け方式の競争入札です。"
-    }
-  },
-  "bWllL293YXNlX2NpdHkvMjAyNi8yMDI2MTExOV8wMDA4MAo=": {
-    "source": "kkj",
-    "key": "bWllL293YXNlX2NpdHkvMjAyNi8yMDI2MTExOV8wMDA4MAo=",
-    "project_name": "旧賀田小学校教員住宅解体工事",
-    "org_name": "三重県尾鷲市",
-    "pref_name": "三重県",
-    "city_name": "尾鷲市",
-    "pref_code": "24",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-19T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/01-koukoku-katakaitai.pdf",
-    "attachments": [
-      {
-        "name": "仕様書",
-        "uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/03-shiyousho-katakaitai.pdf"
-      },
-      {
-        "name": "図面",
-        "uri": "https://www.city.owase.lg.jp/cmsfiles/contents/0000025/25144/05-zumen-katakaitai.pdf"
-      }
-    ],
-    "location": "尾鷲市 賀田町 地内３ 工事概要 CB造平屋建65㎡ 解体工事一式４ 工 期 90日間５ 予定価格 4,136,000円",
-    "bid_deadline": "令和8年11月25日",
-    "opening_date": "2026-12-03T09:00:00",
-    "application_deadline": "2026-11-27T11:00:00",
-    "fetched_date": "2026-11-20",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-20T05:13:24+00:00",
-      "planned_price": "4,136,000円（消費税込）",
-      "region_requirement": "尾鷲市入札参加資格者名簿に業種「解体工事」で登録のある市内業者",
-      "koki": "90日間",
-      "application_deadline": "2026-11-27T11:00:00",
-      "bid_deadline": "2026-12-03T09:00:00",
-      "opening_date": "2026-12-03T09:00:00",
-      "summary": "本工事は、尾鷲市賀田町地内における旧賀田小学校教員住宅の解体工事一式です。CB造平屋建65㎡の解体を行います。本工事は一抜け方式の競争入札です。"
-    }
-  },
-  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTExOV8wNTg4NQo=": {
-    "source": "kkj",
-    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTExOV8wNTg4NQo=",
-    "project_name": "【電子入札】【電子契約】原子炉領域の解体に係る濁水浄化系統の概念検討",
-    "org_name": "国立研究開発法人日本原子力研究開発機構敦賀",
-    "pref_name": "茨城県",
-    "city_name": "東海村",
-    "pref_code": "08",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-19T00:00:00+09:00",
-    "procedure_type": "一般競争入札",
-    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00789.pdf",
-    "attachments": [],
-    "location": "及び納入条件",
-    "bid_deadline": "令和9年1月12日",
-    "opening_date": "令和9年3月26日",
-    "application_deadline": "",
-    "fetched_date": "2026-11-20",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-20T05:13:24+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": "令和9年3月26日",
-      "application_deadline": null,
-      "bid_deadline": "2027-01-12T15:00:00",
-      "opening_date": "2027-01-12T15:00:00",
-      "summary": "本件は、原子炉領域の解体に係る濁水浄化系統の概念検討に関する一般競争入札です。入札は電子入札システムを通じて行われ、総価で行われます。契約管理番号は0804C00789です。"
-    }
-  },
   "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjExMjBfMDA5MzAK": {
     "source": "kkj",
     "key": "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjExMjBfMDA5MzAK",
@@ -3252,6 +3036,42 @@
       "bid_deadline": "2027-01-29T17:15:00",
       "opening_date": "2027-02-01T10:00:00",
       "summary": "監視艇「はごろも」の解体を条件付売払いで行う事業です。契約は締結日から解体完了の確認日までとされ、入札は電子・紙の両方式で受け付けられます。"
+    }
+  },
+  "tokyometro_3539992030294369": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539992030294369",
+    "project_name": "東京辰巳アイスアリーナ（８）屋外デッキ撤去工事",
+    "org_name": "スポーツ推進本部スポーツ企画部企画調整課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-08-17",
+    "procedure_type": "希望制指名競争入札",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "東京都江東区辰巳二丁目８番１０号",
+    "bid_deadline": "",
+    "opening_date": "2026-09-17T09:00:00",
+    "application_deadline": "2026-08-21",
+    "fetched_date": "2026-12-20",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "groq",
+      "enriched_at": "2026-12-20T01:51:11+00:00",
+      "planned_price": "5,580,300円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から2027年1月8日まで",
+      "application_deadline": "2026-08-21T17:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-09-17T09:00:00",
+      "summary": "東京辰巳アイスアリーナの屋外デッキを撤去する工事です。履行場所は東京都江東区辰巳二丁目8番10号で、契約確定日の翌日から2027年1月8日までに完了します。"
     }
   }
 }
