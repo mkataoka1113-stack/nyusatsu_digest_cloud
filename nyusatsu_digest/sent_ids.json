@@ -1,31 +1,4 @@
 {
-  "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjExMjBfMDA5MzAK": {
-    "source": "kkj",
-    "key": "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjExMjBfMDA5MzAK",
-    "project_name": "門前地区公民館災害復旧工事（本郷公民館解体工事）[ZIP：1.16MB]",
-    "org_name": "石川県輪島市",
-    "pref_name": "石川県",
-    "city_name": "輪島市",
-    "pref_code": "17",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-20T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/081210_06.zip",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
-    "fetched_date": "2026-11-21",
-    "notified": [],
-    "enrich": {
-      "status": "no_text",
-      "provider": "",
-      "enriched_at": "2026-11-21T05:05:29+00:00"
-    }
-  },
   "tokyometro_3539491779294313": {
     "source": "tokyometro",
     "key": "tokyometro_3539491779294313",
@@ -3072,6 +3045,74 @@
       "bid_deadline": null,
       "opening_date": "2026-09-17T09:00:00",
       "summary": "東京辰巳アイスアリーナの屋外デッキを撤去する工事です。履行場所は東京都江東区辰巳二丁目8番10号で、契約確定日の翌日から2027年1月8日までに完了します。"
+    }
+  },
+  "tokyometro_3539592029294710": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539592029294710",
+    "project_name": "旧北区桐ヶ丘二丁目アパート（R8）基礎解体工事",
+    "org_name": "福祉局総務部総務課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-12-21",
+    "procedure_type": "希望制指名競争入札",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "2026-12-25",
+    "fetched_date": "2026-12-21",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "no_text",
+      "provider": "",
+      "enriched_at": "2026-12-21T02:02:06+00:00"
+    }
+  },
+  "pportal_649912": {
+    "source": "pportal",
+    "key": "pportal_649912",
+    "project_name": "令和8年度田川郡香春町所在建物解体撤去工事",
+    "org_name": "財務省",
+    "pref_name": "福岡県",
+    "city_name": "",
+    "pref_code": "40",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-21",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [
+      {
+        "name": "調達資料１ダウンロードURL",
+        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=QNOcHvKK3LrGJN29qiEl5WBhbOmvI4v4NwRPOQyXlWE%3D"
+      }
+    ],
+    "location": "",
+    "bid_deadline": "2027-01-15T17:00:00",
+    "opening_date": "2027-01-18T10:00:00",
+    "application_deadline": "",
+    "fetched_date": "2026-12-21",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "groq",
+      "enriched_at": "2026-12-21T02:02:06+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "契約締結日の翌日から令和9年3月30日まで",
+      "application_deadline": null,
+      "bid_deadline": "2027-01-15T17:00:00",
+      "opening_date": "2027-01-18T10:00:00",
+      "summary": "福岡県田川郡香春町大字鏡山字南﨑153番1外1筆に所在する建物及び工作物等の解体撤去工事です。工事は契約締結日の翌日から令和9年3月30日までに実施されます。"
     }
   }
 }
