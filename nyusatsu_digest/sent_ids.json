@@ -3114,5 +3114,217 @@
       "opening_date": "2027-01-18T10:00:00",
       "summary": "福岡県田川郡香春町大字鏡山字南﨑153番1外1筆に所在する建物及び工作物等の解体撤去工事です。工事は契約締結日の翌日から令和9年3月30日までに実施されます。"
     }
+  },
+  "chiba_8265f44210549251": {
+    "source": "chiba",
+    "key": "chiba_8265f44210549251",
+    "project_name": "元七区自治会集会所解体工事",
+    "org_name": "浦安市  市長部局  財務部契約課",
+    "pref_name": "千葉県",
+    "city_name": "浦安市",
+    "pref_code": "12",
+    "gyoshu_codes": [
+      "0010290"
+    ],
+    "cft_issue_date": "2026-12-22",
+    "procedure_type": "事後審査）千葉県 ・ 価格競争 （方法：電子入札 ）",
+    "doc_uri": "https://www.chiba-ep-bis.supercals.jp/ebidPPIPublish/EjPPIj",
+    "attachments": [],
+    "location": "浦安市猫実四丁目４番１７号",
+    "bid_deadline": "2027-01-22T09:00:00",
+    "opening_date": "2027-01-22T09:30:00",
+    "application_deadline": "2027-01-12T09:00:00",
+    "fetched_date": "2026-12-22",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-22T03:51:24+00:00",
+      "planned_price": "14,201,000円",
+      "region_requirement": null,
+      "koki": "令和 9年 3月31日限り",
+      "application_deadline": "2027-01-12T09:00:00",
+      "bid_deadline": "2027-01-22T09:00:00",
+      "opening_date": "2027-01-22T09:30:00",
+      "summary": "元七区自治会集会所の解体工事を行う案件です。浦安市猫実四丁目4番17号において実施されます。"
+    }
+  },
+  "pportal_650830": {
+    "source": "pportal",
+    "key": "pportal_650830",
+    "project_name": "於茂登岳レーダー山頂部受電線更新工事に伴う保管庫の解体工事",
+    "org_name": "国土交通省",
+    "pref_name": "沖縄県",
+    "city_name": "",
+    "pref_code": "47",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-22",
+    "procedure_type": "",
+    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-22",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-22T03:51:24+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": null,
+      "application_deadline": null,
+      "bid_deadline": null,
+      "opening_date": null,
+      "summary": "於茂登岳レーダー山頂部受電線更新工事に伴う保管庫の解体工事に関する一般競争入札（WTO対象外）です。公告内容は沖縄気象台のホームページに掲載されています。"
+    }
+  },
+  "bWl5YWdpL2t1cmloYXJhX2NpdHkvMjAyNi8yMDI2MTIyMV8wMTAxNgo=": {
+    "source": "kkj",
+    "key": "bWl5YWdpL2t1cmloYXJhX2NpdHkvMjAyNi8yMDI2MTIyMV8wMTAxNgo=",
+    "project_name": "【入札公告】旧大竹工場解体工事（PDF：281KB）",
+    "org_name": "宮城県栗原市",
+    "pref_name": "宮城県",
+    "city_name": "栗原市",
+    "pref_code": "04",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-21T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.kuriharacity.jp/w004/030/010/200/2026koukou/1221/1221koukoku2.pdf?1218956",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "2027-01-13T10:00:00",
+    "opening_date": "2027-01-13T10:00:00",
+    "application_deadline": "2026-12-28T16:00:00",
+    "fetched_date": "2026-12-22",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-22T03:51:24+00:00",
+      "planned_price": null,
+      "region_requirement": "栗原市内に本社（本店）、支店・営業所等で登録していること",
+      "koki": "契約締結日の翌日から令和9年3月25日まで",
+      "application_deadline": "2026-12-28T16:00:00",
+      "bid_deadline": "2027-01-13T10:00:00",
+      "opening_date": "2027-01-13T10:00:00",
+      "summary": "旧大竹工場の解体工事を実施する。木造平屋建（一部鉄骨造）、延床面積602㎡の建物に関する解体工事一式を行う。"
+    }
+  },
+  "bWl5YWdpL2t1cmloYXJhX2NpdHkvMjAyNi8yMDI2MTIyMV8wMTAxNQo=": {
+    "source": "kkj",
+    "key": "bWl5YWdpL2t1cmloYXJhX2NpdHkvMjAyNi8yMDI2MTIyMV8wMTAxNQo=",
+    "project_name": "【入札公告】旧細倉小学校解体工事（PDF：286KB）",
+    "org_name": "宮城県栗原市",
+    "pref_name": "宮城県",
+    "city_name": "栗原市",
+    "pref_code": "04",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-21T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.kuriharacity.jp/w004/030/010/200/2026koukou/1221/1221koukoku1.pdf?1218956",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "2027-01-20T10:00:00",
+    "opening_date": "2027-01-20T10:00:00",
+    "application_deadline": "2026-12-28T16:00:00",
+    "fetched_date": "2026-12-22",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-22T03:51:24+00:00",
+      "planned_price": null,
+      "region_requirement": "栗原市内に本社（本店）、支店・営業所等で登録していること",
+      "koki": "契約締結日の翌日から令和9年3月31日まで",
+      "application_deadline": "2026-12-28T16:00:00",
+      "bid_deadline": "2027-01-20T10:00:00",
+      "opening_date": "2027-01-20T10:00:00",
+      "summary": "旧細倉小学校の校舎棟（鉄筋コンクリート3階建、延床面積1,997.34平方メートル）および附属施設等の解体工事一式を行う。制限付一般競争入札により施工者を決定する。"
+    }
+  },
+  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyMV8wNjA5OAo=": {
+    "source": "kkj",
+    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyMV8wNjA5OAo=",
+    "project_name": "【電子入札】【電子契約】もんじゅ設備の施設の廃止・解体及び安全管理等に関する労働者派遣契約",
+    "org_name": "国立研究開発法人日本原子力研究開発機構敦賀",
+    "pref_name": "茨城県",
+    "city_name": "東海村",
+    "pref_code": "08",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-21T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0904C00031.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "令和9年2月25日",
+    "opening_date": "令和9年2月25日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-22",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-22T03:51:24+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "令和9年4月1日 ～ 令和10年3月31日",
+      "application_deadline": null,
+      "bid_deadline": "2027-02-25T10:00:00",
+      "opening_date": "2027-02-25T10:00:00",
+      "summary": "高速増殖原型炉もんじゅにおける設備の施設の廃止・解体及び安全管理等に関する労働者派遣契約である。入札方法は単価で行い、提出書類および入札は電子入札システムを通じて行う。契約期間は令和9年4月1日から令和10年3月31日までである。",
+      "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-02-25T10:00:00 の可能性があるため、公告原本で開札日を確認してください。"
+    }
+  },
+  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyMV8wNjA3Nwo=": {
+    "source": "kkj",
+    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyMV8wNjA3Nwo=",
+    "project_name": "廃止措置及び不稼働設備の解体・撤去 に係る労働者派遣契約",
+    "org_name": "国立研究開発法人日本原子力研究開発機構本部",
+    "pref_name": "茨城県",
+    "city_name": "東海村",
+    "pref_code": "08",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-21T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00254.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "令和9年2月25日",
+    "opening_date": "令和9年2月25日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-22",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-22T03:51:24+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "令和9年4月1日 ～ 令和11年3月31日",
+      "application_deadline": null,
+      "bid_deadline": "2027-02-25T15:00:00",
+      "opening_date": "2027-02-25T15:00:00",
+      "summary": "核燃料物質の残材処理、廃止措置及び不稼働設備の解体・撤去に係る労働者派遣契約の一般競争入札です。契約期間は令和9年4月1日から令和11年3月31日までとなります。",
+      "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-02-25T15:00:00 の可能性があるため、公告原本で開札日を確認してください。"
+    }
   }
 }
