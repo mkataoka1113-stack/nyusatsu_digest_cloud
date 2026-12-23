@@ -3326,5 +3326,287 @@
       "summary": "核燃料物質の残材処理、廃止措置及び不稼働設備の解体・撤去に係る労働者派遣契約の一般競争入札です。契約期間は令和9年4月1日から令和11年3月31日までとなります。",
       "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-02-25T15:00:00 の可能性があるため、公告原本で開札日を確認してください。"
     }
+  },
+  "d2FrYXlhbWEvcG9saWNlLXdha2F5YW1hLzIwMjYvMjAyNjEyMjJfMDM2NzUK": {
+    "source": "kkj",
+    "key": "d2FrYXlhbWEvcG9saWNlLXdha2F5YW1hLzIwMjYvMjAyNjEyMjJfMDM2NzUK",
+    "project_name": "令和８年度 第５５号 和歌山東警察署小倉連絡所解体工事",
+    "org_name": "国家公安委員会（警察庁）和歌山県警察",
+    "pref_name": "和歌山県",
+    "city_name": "和歌山市",
+    "pref_code": "30",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-22T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.police.pref.wakayama.lg.jp/nyusatu/si-261222-55.pdf",
+    "attachments": [],
+    "location": "別記第１号様式の２",
+    "bid_deadline": "2027-01-15T10:05:00",
+    "opening_date": "令和9年1月15日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-23",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-23T03:18:00+00:00",
+      "planned_price": "4,597,000 円",
+      "region_requirement": "海草振興局建設部管内に、主たる営業所を有する者であること。",
+      "koki": "60日間",
+      "application_deadline": null,
+      "bid_deadline": "2027-01-15T10:05:00",
+      "opening_date": "2027-01-15T10:05:00",
+      "summary": "和歌山東警察署小倉連絡所の解体工事を行うものである。庁舎（木造平屋建、延べ床面積88.76㎡）や付属建物の解体、解体後の砕石敷き、トラロープ張等を実施する。"
+    }
+  },
+  "dG90dG9yaS9pd2FtaV90b3duLzIwMjYvMjAyNjEyMjJfMDAwNTcK": {
+    "source": "kkj",
+    "key": "dG90dG9yaS9pd2FtaV90b3duLzIwMjYvMjAyNjEyMjJfMDAwNTcK",
+    "project_name": "網代地区社会体育施設解体工事",
+    "org_name": "鳥取県岩美町",
+    "pref_name": "鳥取県",
+    "city_name": "岩美町",
+    "pref_code": "31",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-22T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.iwami.gr.jp/secure/15495/%E5%85%AC%E5%91%8A.pdf",
+    "attachments": [
+      {
+        "name": "仕様書",
+        "uri": "https://www.iwami.gr.jp/secure/15495/%E4%BB%95%E6%A7%98%E6%9B%B8.pdf"
+      },
+      {
+        "name": "図面",
+        "uri": "https://www.iwami.gr.jp/secure/15495/%E5%9B%B3%E9%9D%A2.pdf"
+      }
+    ],
+    "location": "岩美町大字 網代 地内",
+    "bid_deadline": "2027-01-21T09:20:00",
+    "opening_date": "令和９年１月７日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-23",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-23T03:18:00+00:00",
+      "planned_price": "４４，１８７，０００円（消費税及び地方消費税の額を含む）",
+      "region_requirement": "本店所在地が岩美町内であること",
+      "koki": "令和９年６月３０日まで",
+      "application_deadline": null,
+      "bid_deadline": "2027-01-21T09:20:00",
+      "opening_date": "2027-01-21T09:20:00",
+      "summary": "網代地区社会体育施設の解体工事を実施するものであり、屋内運動場（鉄骨造瓦葺平屋建）や渡り廊下（木造鉄板葺平屋建）などの解体を行う。一部にアスベスト含有建材が含まれており、分別解体や再資源化施設への搬出等の処理を行う。"
+    }
+  },
+  "bmFnYW5vL3VlZGFfY2l0eS8yMDI2LzIwMjYxMjIyXzAyNTUwCg==": {
+    "source": "kkj",
+    "key": "bmFnYW5vL3VlZGFfY2l0eS8yMDI2LzIwMjYxMjIyXzAyNTUwCg==",
+    "project_name": "5 塩川小学校 教員住宅解体工事",
+    "org_name": "長野県上田市",
+    "pref_name": "長野県",
+    "city_name": "上田市",
+    "pref_code": "20",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-22T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.ueda.nagano.jp/uploaded/attachment/88150.pdf",
+    "attachments": [
+      {
+        "name": "設計書 [PDFファイル／126KB]",
+        "uri": "https://www.city.ueda.nagano.jp/uploaded/attachment/88153.pdf"
+      },
+      {
+        "name": "設計図 [PDFファイル／720KB]",
+        "uri": "https://www.city.ueda.nagano.jp/uploaded/attachment/88155.pdf"
+      }
+    ],
+    "location": "上田市塩川竣工期限塩川小学校教員住宅の解体工事 補強コンクリートブロック造 平屋建て 延べ床面積 66.2㎡ ・解体撤去",
+    "bid_deadline": "2027-01-21T15:00:00",
+    "opening_date": "令和９年１月２２日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-23",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-23T03:18:00+00:00",
+      "planned_price": null,
+      "region_requirement": "上田市内に本社を有すること。",
+      "koki": "令和9年3月29日",
+      "application_deadline": null,
+      "bid_deadline": "2027-01-21T15:00:00",
+      "opening_date": "2027-01-22T09:00:00",
+      "summary": "塩川小学校教員住宅の解体工事を行うものです。補強コンクリートブロック造平屋建て、延べ床面積66.2平方メートルの解体撤去一式、発生材処分費一式、石綿含有建材除去・処分一式を実施します。"
+    }
+  },
+  "bmFnYW5vL2luYV9jaXR5LzIwMjYvMjAyNjEyMjJfMDIwMDAK": {
+    "source": "kkj",
+    "key": "bmFnYW5vL2luYV9jaXR5LzIwMjYvMjAyNjEyMjJfMDIwMDAK",
+    "project_name": "令和8年度 塩供公衆トイレ 解体工事【解体工事Ａ・Ｂ級（市内本店）】",
+    "org_name": "長野県伊那市",
+    "pref_name": "長野県",
+    "city_name": "伊那市",
+    "pref_code": "20",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-22T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081222_1_koukoku.files/1_1_koukoku_sioku_toire_kaitai.pdf",
+    "attachments": [
+      {
+        "name": "図面（PDF：7,228KB）",
+        "uri": "https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081222_1_koukoku.files/1_4_zumen_sioku_toire_kaitai.pdf"
+      }
+    ],
+    "location": "伊那市高遠町長藤3768番地",
+    "bid_deadline": "2027-01-12T17:15:00",
+    "opening_date": "2027-01-14T09:00:00",
+    "application_deadline": "",
+    "fetched_date": "2026-12-23",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-23T03:18:00+00:00",
+      "planned_price": null,
+      "region_requirement": "伊那市内の本店であること。ただし、公告日において、市内本店設置後３年を経過していること。",
+      "koki": "着手日から約６５日間（令和９年３月２６日までを予定）",
+      "application_deadline": null,
+      "bid_deadline": "2027-01-12T17:15:00",
+      "opening_date": "2027-01-14T09:00:00",
+      "summary": "塩供公衆トイレの既存建築物（上屋、基礎）、建築設備等の解体・撤去・処分を行う工事です。工事場所は伊那市高遠町長藤3768番地です。"
+    }
+  },
+  "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMjJfMDA5NTYK": {
+    "source": "kkj",
+    "key": "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMjJfMDA5NTYK",
+    "project_name": "中止公告（輪島市門前健民体育館解体工事実施設計業務）[PDF：22.6KB]",
+    "org_name": "石川県輪島市",
+    "pref_name": "石川県",
+    "city_name": "輪島市",
+    "pref_code": "17",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-22T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090115_08-2.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-23",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-23T03:18:00+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": null,
+      "application_deadline": null,
+      "bid_deadline": null,
+      "opening_date": null,
+      "summary": null
+    }
+  },
+  "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMjJfMDA5NTUK": {
+    "source": "kkj",
+    "key": "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMjJfMDA5NTUK",
+    "project_name": "中止公告（旧深見小学校解体工事実施設計業務）[PDF：22.3KB]",
+    "org_name": "石川県輪島市",
+    "pref_name": "石川県",
+    "city_name": "輪島市",
+    "pref_code": "17",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-22T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090115_07-2.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "",
+    "opening_date": "",
+    "application_deadline": "",
+    "fetched_date": "2026-12-23",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-23T03:18:00+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": null,
+      "application_deadline": null,
+      "bid_deadline": null,
+      "opening_date": null,
+      "summary": null
+    }
+  },
+  "ZnVrdXNoaW1hL21vdG9taXlhX2NpdHkvMjAyNi8yMDI2MTIyMl8wMTAyOQo=": {
+    "source": "kkj",
+    "key": "ZnVrdXNoaW1hL21vdG9taXlhX2NpdHkvMjAyNi8yMDI2MTIyMl8wMTAyOQo=",
+    "project_name": "柳内教員住宅1号棟解体工事 [PDFファイル／163KB]",
+    "org_name": "福島県本宮市",
+    "pref_name": "福島県",
+    "city_name": "本宮市",
+    "pref_code": "07",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-22T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.city.motomiya.lg.jp/uploaded/attachment/31475.pdf",
+    "attachments": [
+      {
+        "name": "​",
+        "uri": "https://www.city.motomiya.lg.jp/uploaded/attachment/30809.pdf"
+      },
+      {
+        "name": "​",
+        "uri": "https://www.city.motomiya.lg.jp/uploaded/attachment/31005.pdf"
+      },
+      {
+        "name": "入札説明書（制限付・工事） [PDFファイル／288KB]",
+        "uri": "https://www.city.motomiya.lg.jp/uploaded/attachment/30378.pdf"
+      },
+      {
+        "name": "制限付・工事",
+        "uri": "https://www.city.motomiya.lg.jp#seigen-kouji"
+      },
+      {
+        "name": "【金抜設計書】柳内教員住宅1号棟解体工事 [zipファイル／13.83MB]",
+        "uri": "https://www.city.motomiya.lg.jp/uploaded/attachment/31557.zip"
+      }
+    ],
+    "location": "本宮市白岩字柳内 地内5 工事種別 解体工事6 工事概要仮設足場、メッシュシート 84.6㎡ ・建屋解体 41.8㎡・基",
+    "bid_deadline": "令和8年12月25日",
+    "opening_date": "2027-01-14T09:35:00",
+    "application_deadline": "令和8年12月25日",
+    "fetched_date": "2026-12-23",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-23T03:18:00+00:00",
+      "planned_price": "事後公表",
+      "region_requirement": "本宮市内に本店を置く者",
+      "koki": "契約締結日から６０日",
+      "application_deadline": "2026-12-25T00:00:00",
+      "bid_deadline": "2027-01-14T09:35:00",
+      "opening_date": "2027-01-14T09:35:00",
+      "summary": "本宮市白岩字柳内地内において、柳内教員住宅１号棟解体工事を実施する。工事内容は仮設足場、メッシュシート、建屋解体、基礎解体、給水管撤去工事等が含まれる。"
+    }
   }
 }
