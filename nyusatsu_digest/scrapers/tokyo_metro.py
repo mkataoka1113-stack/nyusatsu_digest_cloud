@@ -50,8 +50,11 @@ def _parse_application_deadline(period: str, base_iso_date: str) -> str:
     m = re.search(r"(\d+)月(\d+)日\s*[～~]\s*(\d+)月(\d+)日", period)
     if not m or not base_iso_date:
         return ""
-    base_year = int(base_iso_date[:4])
+    base_year, base_month = int(base_iso_date[:4]), int(base_iso_date[5:7])
     start_month = int(m.group(1))
+    # 12月公告・1月受付のように年をまたぐ案件は、受付の始まりを公告の翌年とみなす（2026-12-24）
+    if base_month - start_month >= 6:
+        base_year += 1
     end_month, end_day = int(m.group(3)), int(m.group(4))
     year = base_year + 1 if end_month < start_month else base_year
     return f"{year:04d}-{end_month:02d}-{end_day:02d}"

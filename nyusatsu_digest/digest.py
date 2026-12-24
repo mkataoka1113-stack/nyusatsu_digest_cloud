@@ -148,7 +148,9 @@ def prune_sent_ids(sent_ids: dict) -> dict:
     """重複送信を防ぐための保持期間は、案件の公告日ではなく「自分がいつ検知したか」
     （fetched_date）を基準にする。公告日基準だと、検知時点で既に公告日が古い案件
     （都庁本体の発注予定情報など）が送信直後にここで消えてしまい、次回また
-    「未送信の新着」として誤検知され再送されてしまう。"""
+    「未送信の新着」として誤検知され再送されてしまう。
+    都庁本体は案件が何か月も一覧に残るので、最後に一覧で見た日（last_seen）があれば、
+    そこから数える。検知日だけで消すと、約30日ごとに新着で届き直す（2026-12-24）"""
     threshold = datetime.now(timezone.utc) - timedelta(days=SENT_ID_RETENTION_DAYS)
     pruned = {}
     for key, entry in sent_ids.items():
@@ -163,7 +165,7 @@ def prune_sent_ids(sent_ids: dict) -> dict:
             dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
             if dt.tzinfo is None:
                 dt = dt.replace(tzinfo=timezone.utc)
-            if dt >= threshold:
+            if dt >= threshold or (entry.get("last_seen") or "") >= threshold.date().isoformat():
                 pruned[key] = entry
         except (ValueError, AttributeError):
             pruned[key] = entry  # パース失敗は残す
@@ -1053,6 +1055,8 @@ def main() -> None:
             entry["fetched_date"] = fetched_date
             entry["notified"]     = []
             sent_ids[key]         = entry
+        if item.source == "tokyometro":
+            sent_ids[key]["last_seen"] = fetched_date   # 一覧に残っている間は記録を消さない（prune_sent_ids）
 
     # ── 公告PDFを docs/files/ に保存してリンクを埋め込む ──
     for item in all_items:

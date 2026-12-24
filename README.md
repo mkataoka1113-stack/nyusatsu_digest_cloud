@@ -14,6 +14,6 @@
 
 ## 守ること
 
-- `sent_ids.json`（送信済みの記録）の削除は、検知日（`fetched_date`）から30日で判定する。公告日では判定しない。ダミーの記録を書き込まない
+- `sent_ids.json`（送信済みの記録）の削除は、検知日（`fetched_date`）から30日で判定する。東京都（都庁本体）だけは、最後に一覧で見た日（`last_seen`）から30日とする（何か月も一覧に残り、届き直すため）。公告日では判定しない。ダミーの記録を書き込まない
 - 宛先と設定（`clients.json`・`config.json`）はリポジトリに入れない。本番では GitHub の Secrets から渡す（宛先は `CLIENTS_JSON` を書き出し、Gmail は `GMAIL_FROM`・`GMAIL_TO`・`GMAIL_APP_PASSWORD` を環境変数で）
 - 部品の版は `requirements.txt` で固定している
