@@ -24,7 +24,7 @@ Playwrightで取得する。
 """
 import re
 
-from . import BidItem
+from . import BidItem, report_error
 
 TOP_URL      = "https://www.to-kousya.or.jp/keiyaku/nyusatu/index.html"
 CATEGORY_ID  = "015"   # 解体（スパイクで確認）
@@ -183,6 +183,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
     except Exception as e:
         import traceback
         print(f"[jkk] スクレイピングエラー: {e}")
+        report_error(f"{type(e).__name__}: {e}")
         traceback.print_exc()
         return []
 

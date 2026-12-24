@@ -28,7 +28,7 @@ import hashlib
 import re
 from datetime import datetime, timedelta, timezone
 
-from . import BidItem, PREF_NAME_TO_CODE
+from . import BidItem, PREF_NAME_TO_CODE, report_error
 
 TOP_URL = "https://www.i-ppi.jp/IPPI/SearchServices/Web/Index.htm"
 KIKAN_DAIBUNRUI_KUNI = "0"     # 発注機関 大分類: 国の機関
@@ -185,6 +185,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
     except Exception as e:
         import traceback
         print(f"[ippi] スクレイピングエラー: {e}")
+        report_error(f"{type(e).__name__}: {e}")
         traceback.print_exc()
         return []
 

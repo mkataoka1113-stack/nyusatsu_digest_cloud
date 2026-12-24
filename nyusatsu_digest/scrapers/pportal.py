@@ -28,7 +28,7 @@ from datetime import datetime, timedelta, timezone
 
 JST = timezone(timedelta(hours=9))  # Actions上はUTCのため、検索範囲の日付は日本時間で決める
 
-from . import BidItem, PREF_NAME_TO_CODE
+from . import BidItem, PREF_NAME_TO_CODE, report_error
 
 SEARCH_URL  = "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0100?OAA0115"
 SEARCH_KEYWORDS: list[str] = ["解体", "除却"]
@@ -146,6 +146,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
                     results_url = page.url   # 一覧へ戻る際はgo_back()ではなくこのURLへ再goto（安定）
                 except Exception as e:
                     print(f"  [pportal] 検索失敗: {e}")
+                    report_error(f"検索に失敗: {e}")
                     continue
 
                 links = page.locator("a.koukoku")
@@ -243,6 +244,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
     except Exception as e:
         import traceback
         print(f"[pportal] スクレイピングエラー: {e}")
+        report_error(f"{type(e).__name__}: {e}")
         traceback.print_exc()
         return items
 

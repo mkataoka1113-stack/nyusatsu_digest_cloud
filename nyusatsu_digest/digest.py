@@ -43,8 +43,9 @@ REPO_SIZE_WARN_MB = 700
 # 取得件数が0件の日がこの日数だけ続いたら、取得エラー通知に入れる（サイトの作りが変わって
 # 黙って0件を返すのに気づくため。2026-12-11 定期点検 N-2）。数える日は、その情報源が
 # エラーなく動いた日（日本時間）。遡り期間（LOOKBACK_DAYS）があるので、ふだんは毎日1件以上ある。
-# 日数は2026-11〜12の実績（新着の間隔）から決めた。JKK・防衛省は30日以上0件が普通なので見ない
-ZERO_ALERT_DAYS = {"kkj": 3, "pportal": 5, "tokyo_metro": 5, "chiba": 7, "etokyo": 7}
+# 日数は2026-11〜12の実績（新着の間隔）から決めた。etokyo は公告が月1件ほどなので21日（2026-12-24に7日から延ばした）。
+# JKK・防衛省は30日以上0件が普通なので見ない
+ZERO_ALERT_DAYS = {"kkj": 3, "pportal": 5, "tokyo_metro": 5, "chiba": 7, "etokyo": 21}
 ZERO_REALERT_EVERY = 7       # 0件が続いている間は、この日数ごとにもう一度知らせる
 SOURCE_COUNTS_KEEP_DAYS = 30
 
@@ -128,6 +129,19 @@ def zero_streak_alerts(counts: dict, labels: dict[str, str]) -> list[tuple[str, 
                 f"取りこぼしている可能性があります。サイトを開いて新着があるかを確かめてください。",
             ))
     return alerts
+
+
+def reuse_known_keys(items: list, sent_ids: dict) -> None:
+    """東京都（都庁本体）は、詳細へのリンクの有無でキーが変わる。件名・発注機関・公告日が同じ案件が
+    記録済みなら、そのキーを使い、同じ案件を新着として送り直さない（2026-12-24）"""
+    known = {(e.get("project_name"), e.get("org_name"), e.get("cft_issue_date")): k
+             for k, e in sent_ids.items() if e.get("source") == "tokyometro"}
+    for item in items:
+        if item.source != "tokyometro" or item.key in sent_ids:
+            continue
+        old = known.get((item.project_name, item.org_name, item.cft_issue_date))
+        if old and ("_nolink_" in old or "_nolink_" in item.key):
+            item.key = old
 
 
 def prune_sent_ids(sent_ids: dict) -> dict:
@@ -961,6 +975,7 @@ def main() -> None:
     all_items: list = []
     scraper_errors: list[tuple[str, str]] = []
 
+    from scrapers import FETCH_ERRORS
     SCRAPERS = [
         ("kkj",         "kkj.go.jp（官公需情報ポータル）",        "scrapers.kkj"),
         ("pportal",     "調達ポータル（政府電子調達）",            "scrapers.pportal"),
@@ -972,11 +987,16 @@ def main() -> None:
     ]
     fetched_counts: dict[str, int] = {}
     for name, label, module_path in SCRAPERS:
+        FETCH_ERRORS.clear()
         try:
             module = __import__(module_path, fromlist=["fetch"])
             items = module.fetch(LOOKBACK_DAYS, known_keys=known_keys)
             all_items.extend(items)
-            fetched_counts[name] = len(items)
+            if FETCH_ERRORS:
+                # 取れた分は使い、失敗はその日のうちに知らせる。件数の記録には入れない
+                scraper_errors.append((label, "取得に失敗しました：" + " ／ ".join(dict.fromkeys(FETCH_ERRORS))))
+            else:
+                fetched_counts[name] = len(items)
         except Exception as e:
             print(f"[{name}] エラー: {e}")
             scraper_errors.append((label, str(e)))
@@ -990,6 +1010,8 @@ def main() -> None:
         print("情報源ごとの件数: " + "、".join(f"{n} {c}件" for n, c in fetched_counts.items()))
     except Exception as e:
         print(f"[source_counts] 件数の記録でエラー（配信は継続します）: {e}")
+
+    reuse_known_keys(all_items, sent_ids)
 
     # 公告日以前を指す・時系列が矛盾している締切系フィールドを無効化
     for item in all_items:

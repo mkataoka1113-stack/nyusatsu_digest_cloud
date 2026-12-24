@@ -30,7 +30,7 @@ import time
 import zipfile
 from datetime import datetime
 
-from . import BidItem
+from . import BidItem, report_error
 
 ENTRY_URL   = "https://www.chiba-ep-bis.supercals.jp/ebidPPIPublish/EjPPIj"
 CHOUTATSU_KOUJI = "00"        # 調達区分: 工事
@@ -242,6 +242,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
             lst = _wait_for_list_frame(page)
             if lst is None:
                 print("  [chiba] 検索結果一覧が読み込まれませんでした")
+                report_error("検索結果一覧が読み込まれませんでした")
                 browser.close()
                 return []
             count = lst.locator('a[onclick*="openYotei"]').count()
@@ -317,6 +318,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
     except Exception as e:
         import traceback
         print(f"[chiba] スクレイピングエラー: {e}")
+        report_error(f"{type(e).__name__}: {e}")
         traceback.print_exc()
         return []
 

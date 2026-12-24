@@ -21,6 +21,17 @@ PREF_NAME_TO_CODE: dict[str, str] = {
     "宮崎県": "45", "鹿児島県": "46", "沖縄県": "47",
 }
 
+# 取得そのものの失敗の控え。各スクレイパーは失敗しても空の結果を返して先へ進むので、
+# ここに残しておき、digest.py がその日の取得エラー通知に入れる（2026-12-24）
+FETCH_ERRORS: list[str] = []
+
+
+def report_error(message) -> None:
+    """取得の失敗を控える。Playwright のエラーは長いので、1行目だけを残す"""
+    lines = str(message).strip().splitlines()
+    text = lines[0][:200] if lines else ""
+    FETCH_ERRORS.append(text or "原因の文面なし（実行ログを確認してください）")
+
 
 @dataclass
 class BidItem:

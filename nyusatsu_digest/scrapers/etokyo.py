@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 
 JST = timezone(timedelta(hours=9))  # Actions上はUTCのため、検索範囲の日付は日本時間で決める
 
-from . import BidItem
+from . import BidItem, report_error
 
 FRAMESET_URL  = "https://www.e-tokyo.lg.jp/choutatu_ppij/ppij/pub"
 SYSTEM_URL    = "https://www.e-tokyo.lg.jp/choutatu_ppij/cmn/tmg/cmn/jsp/indexQ.jsp"
@@ -267,6 +267,7 @@ def fetch(lookback_days: int = LOOKBACK_DAYS, headless: bool = True,
             main_frame = _wait_for_frame_form(page, "FrmMain", 'select[name="year"]', timeout_sec=20)
             if not main_frame:
                 print("[etokyo] P002フォームが FrmMain に読み込まれませんでした")
+                report_error("検索画面が読み込まれませんでした")
                 browser.close()
                 return []
             print(f"  FrmMain フォーム確認 OK (url={main_frame.url[:80]})")
@@ -278,8 +279,9 @@ def fetch(lookback_days: int = LOOKBACK_DAYS, headless: bool = True,
                     .forEach(cb => cb.checked = true);
             }""")
 
-            # 年度
-            main_frame.select_option('select[name="year"]', str(today.year))
+            # 年度は「未選択」にし、公表期間だけで絞る。西暦を入れると、選択肢が年度のままの
+            # 1〜3月に選べず、取得が止まる（2026-12-24）
+            main_frame.select_option('select[name="year"]', "")
 
             # 業種コード（スパイクで確認済みの4フィールド）
             main_frame.evaluate(f"""() => {{
@@ -321,6 +323,7 @@ def fetch(lookback_days: int = LOOKBACK_DAYS, headless: bool = True,
             main_frame = next((f for f in page.frames if f.name == "FrmMain"), None)
             if not main_frame:
                 print("[etokyo] 結果フレームが見つかりません")
+                report_error("検索結果の画面が見つかりません")
                 browser.close()
                 return []
             try:
@@ -328,6 +331,11 @@ def fetch(lookback_days: int = LOOKBACK_DAYS, headless: bool = True,
             except Exception:
                 pass
             time.sleep(0.5)
+
+            # 0件のときも結果の画面には「表示順」が出る。出ていなければ検索できていない
+            if "表示順" not in main_frame.inner_text("body"):
+                print("  [etokyo] 検索結果の画面を確認できませんでした")
+                report_error("検索結果の画面を確認できませんでした")
 
             count_el = main_frame.query_selector("td.list-count-disp")
             count_txt = count_el.inner_text().strip() if count_el else "(件数不明)"
@@ -369,6 +377,7 @@ def fetch(lookback_days: int = LOOKBACK_DAYS, headless: bool = True,
     except Exception as e:
         import traceback
         print(f"[etokyo] スクレイピングエラー: {e}")
+        report_error(f"{type(e).__name__}: {e}")
         traceback.print_exc()
         return []
 

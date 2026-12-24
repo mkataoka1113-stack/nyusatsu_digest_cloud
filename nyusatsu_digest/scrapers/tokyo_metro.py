@@ -25,7 +25,7 @@ import re
 import time
 from datetime import datetime
 
-from . import BidItem
+from . import BidItem, report_error
 
 PBI_URL     = "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp"
 GYOSHU_CODE = "3101"   # 解体工事（スパイクで確認。3100は平成29・30年度廃止の旧コード）
@@ -65,19 +65,26 @@ def _parse_results_table(page) -> list[dict]:
         if len(cells) < 11:
             continue
         try:
-            link = cells[2].query_selector("a")
-            if not link:
-                continue
-            project_name = link.inner_text().strip()
-            href = link.get_attribute("href") or ""
-            m = re.search(r"SelectSubmitNo\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*,\s*(\d+)\s*\)", href)
-            if not m:
-                continue
-            cont_no = m.group(1)
-            select_expr = href.replace("javascript:", "").strip()
-
             cft_issue_date = _parse_wareki_date(cells[0].inner_text().strip())
             contract_no    = cells[1].inner_text().strip()
+
+            link = cells[2].query_selector("a")
+            href = (link.get_attribute("href") or "") if link else ""
+            m = re.search(r"SelectSubmitNo\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*,\s*(\d+)\s*\)", href)
+            if m:
+                project_name = link.inner_text().strip()
+                cont_no      = m.group(1)
+                select_expr  = href.replace("javascript:", "").strip()
+            else:
+                # 詳細へのリンクがない案件は、一覧の情報だけで載せる。受付が終わった案件は、
+                # 後からリンクが外れたものなので載せない（載せると古い案件が新着で届き直す。2026-12-24）
+                # セルには件名のほかに「【電子】」「※訂正…」の印が入る。件名だけにする
+                project_name = re.sub(r"^【電子】\s*|\s*※.*$", "", cells[2].inner_text().strip(), flags=re.S).strip()
+                if not project_name or "受付終了" in cells[9].inner_text():
+                    print(f"  [tokyo_metro] リンクなし・受付終了のため載せない: {project_name[:30]}")
+                    continue
+                cont_no      = f"nolink_{cft_issue_date}_{contract_no}"
+                select_expr  = ""
             procedure_type = cells[5].inner_text().strip()
             app_period     = cells[8].inner_text().strip()
             org_name       = cells[10].inner_text().strip()
@@ -115,6 +122,7 @@ def _select_gyoshu_kaitai(ctx, page) -> bool:
         return True
     except Exception as e:
         print(f"  [tokyo_metro] 業種選択エラー: {e}")
+        report_error(f"業種の選択に失敗: {e}")
         return False
 
 
@@ -188,7 +196,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
                 page_no += 1
 
             # 未通知案件のみ詳細（発注予定表）を開いて本文を取得
-            targets = [r for r in raw_items if r["key"] not in known_keys][:MAX_DETAILS]
+            targets = [r for r in raw_items if r["select_expr"] and r["key"] not in known_keys][:MAX_DETAILS]
             if targets:
                 print(f"  → 詳細取得対象: {len(targets)} 件")
             for r in targets:
@@ -206,6 +214,7 @@ def fetch(lookback_days: int = 8, headless: bool = True,
     except Exception as e:
         import traceback
         print(f"[tokyo_metro] スクレイピングエラー: {e}")
+        report_error(f"{type(e).__name__}: {e}")
         traceback.print_exc()
         return []
 

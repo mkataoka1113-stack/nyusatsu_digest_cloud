@@ -10,7 +10,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-from . import BidItem, PREF_NAME_TO_CODE
+from . import BidItem, PREF_NAME_TO_CODE, report_error
 
 API_URL       = "http://www.kkj.go.jp/api/"
 LOOKBACK_DAYS = 8
@@ -112,6 +112,7 @@ def _call_api(project_name: str, since_date: str) -> list[dict]:
     error = root.find("Error")
     if error is not None:
         print(f"  [kkj] APIエラー: {error.text}")
+        report_error(f"APIエラー: {error.text}")
         return []
     raw = []
     for sr in root.findall(".//SearchResult"):
@@ -142,6 +143,7 @@ def fetch(lookback_days: int = LOOKBACK_DAYS, known_keys: set | None = None) -> 
             raw_list = _call_api(kw, since)
         except Exception as e:
             print(f"  [kkj] 取得エラー: {e}")
+            report_error(f"キーワード「{kw}」の取得に失敗: {e}")
             time.sleep(1)
             continue
         print(f"  → {len(raw_list)} 件取得")
