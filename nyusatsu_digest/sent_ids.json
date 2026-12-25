@@ -1,231 +1,4 @@
 {
-  "etokyo_2026:13:101:00432": {
-    "source": "etokyo",
-    "key": "etokyo_2026:13:101:00432",
-    "project_name": "旧区立箱根千代田荘解体工事",
-    "org_name": "千代田区",
-    "pref_name": "東京都",
-    "city_name": "千代田区",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25T10:00:00",
-    "procedure_type": "一般競争入札",
-    "doc_uri": "https://www.e-tokyo.lg.jp/choutatu_ppij/cmn/tmg/cmn/jsp/indexQ.jsp",
-    "attachments": [
-      {
-        "name": "公告文（PDF）",
-        "uri": "https://mkataoka1113-stack.github.io/nyusatsu_digest_cloud/files/etokyo_2026_13_101_00432_1.pdf"
-      }
-    ],
-    "location": "東京都千代田区神奈川県足柄下郡箱根町強羅字向山1320-275",
-    "bid_deadline": "2027-01-21T10:00:00",
-    "opening_date": "2027-01-21T10:00:00",
-    "application_deadline": "2026-12-10T17:00:00",
-    "fetched_date": "2026-11-25",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-25T06:27:46+00:00",
-      "planned_price": null,
-      "region_requirement": "本区との契約の相手方となる本店又は支店等が東京23区内にあり、かつ同本店又は支店等は、東京電子自治体共同運営電子調達サービスにおいて千代田区の入札参加資格を有していること。",
-      "koki": "契約締結日の翌日から令和10年3月31日(金)まで",
-      "application_deadline": "2026-12-10T17:00:00",
-      "bid_deadline": "2027-01-21T10:00:00",
-      "opening_date": "2027-01-21T10:00:00",
-      "summary": "旧区立箱根千代田荘の解体工事です。地上部解体（躯体は上屋・基礎全て撤去、内装、造り付け什器等は全て撤去、ただし管理棟は4FL以下の躯体は残置）、解体後の埋戻し、設備機器等の撤去、石綿含有材の除去、道路面の仮囲い及び出入口ゲートの新設が含まれます。"
-    }
-  },
-  "chiba_98fe0dc9edee9b24": {
-    "source": "chiba",
-    "key": "chiba_98fe0dc9edee9b24",
-    "project_name": "九十九里中学校既存プール・部室他解体工事",
-    "org_name": "九十九里町  町長部局  財政課",
-    "pref_name": "千葉県",
-    "city_name": "九十九里町",
-    "pref_code": "12",
-    "gyoshu_codes": [
-      "0010290"
-    ],
-    "cft_issue_date": "2026-11-25",
-    "procedure_type": "事後審査）千葉県 ・ 価格競争 （方法：電子入札 ）",
-    "doc_uri": "https://www.chiba-ep-bis.supercals.jp/ebidPPIPublish/EjPPIj",
-    "attachments": [
-      {
-        "name": "公告50（PDF）",
-        "uri": "https://mkataoka1113-stack.github.io/nyusatsu_digest_cloud/files/chiba_98fe0dc9edee9b24_1.pdf"
-      }
-    ],
-    "location": "九十九里町片貝１８９９番４",
-    "bid_deadline": "2026-12-17T16:00:00",
-    "opening_date": "2026-12-18T10:00:00",
-    "application_deadline": "2026-12-03T17:00:00",
-    "fetched_date": "2026-11-25",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-25T06:27:46+00:00",
-      "planned_price": "168,410,000円（消費税及び地方消費税を含む。）",
-      "region_requirement": "千葉県内に本店又は建設業法に基づく許可を受けた支店等を置く者",
-      "koki": "契約締結日の翌日から令和9年12月18日",
-      "application_deadline": "2026-12-03T17:00:00",
-      "bid_deadline": "2026-12-17T16:00:00",
-      "opening_date": "2026-12-18T10:00:00",
-      "summary": "九十九里中学校の統合小学校・中学校校舎建設工事に伴い、既存のプール及び部室等を解体する工事です。工事場所は九十九里町片貝１８９９番４です。"
-    }
-  },
-  "pportal_645746": {
-    "source": "pportal",
-    "key": "pportal_645746",
-    "project_name": "【第四管区海上保安本部_経理工25】国有財産（船舶・四日市地区）解体処分",
-    "org_name": "国土交通省",
-    "pref_name": "愛知県",
-    "city_name": "",
-    "pref_code": "23",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=E%2FGeVgQ4BFfpbiLpoi43pe2U04zknFwGyGaKvbvkQAU%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
-    "fetched_date": "2026-11-25",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-25T06:27:46+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": null,
-      "application_deadline": null,
-      "bid_deadline": null,
-      "opening_date": null,
-      "summary": "本調達案件は、第四管区海上保安本部による国有財産（船舶・四日市地区）の解体処分に関する一般競争入札の入札公告です。各種様式は第四管区海上保安本部のホームページで参照可能です。"
-    }
-  },
-  "Z292NS9ub2tlbl9raWtvLzIwMjYvMjAyNjExMjRfMDc4MjAK": {
-    "source": "kkj",
-    "key": "Z292NS9ub2tlbl9raWtvLzIwMjYvMjAyNjExMjRfMDc4MjAK",
-    "project_name": "スマート農業研究本館整備移動上屋解体工事",
-    "org_name": "国立研究開発法人農業・食品産業技術総合研究機構",
-    "pref_name": "",
-    "city_name": "",
-    "pref_code": "",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-24T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.naro.go.jp/supply/files/08k032.pdf",
-    "attachments": [],
-    "location": "茨城県つくば市観音台１－３１－１",
-    "bid_deadline": "2026-12-22T17:00:00",
-    "opening_date": "2026-12-23T15:00:00",
-    "application_deadline": "2026-12-10T00:00:00",
-    "fetched_date": "2026-11-25",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-25T06:27:46+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": "令和９年３月２９日まで",
-      "application_deadline": "2026-12-10T00:00:00",
-      "bid_deadline": "2026-12-22T17:00:00",
-      "opening_date": "2026-12-23T15:00:00",
-      "summary": "本工事は、茨城県つくば市観音台１－３１－１に位置するスマート農業研究本館整備に伴う移動上屋の解体工事です。全天候装置化圃場付属移動上屋の解体・撤去及び関連電気設備の撤去が含まれます。"
-    }
-  },
-  "Z292L2Jvc2FpLzIwMjYvMjAyNjExMjRfMDMzMjgK": {
-    "source": "kkj",
-    "key": "Z292L2Jvc2FpLzIwMjYvMjAyNjExMjRfMDMzMjgK",
-    "project_name": "S-net八戸陸上局倉庫の解体に係る設計及び積算業務",
-    "org_name": "独立行政法人防災科学技術研究所",
-    "pref_name": "茨城県",
-    "city_name": "つくば市",
-    "pref_code": "08",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-24T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.bosai.go.jp/kokai/nyuusatsu/261124.261204_03.pdf",
-    "attachments": [],
-    "location": "２．競争参加資格",
-    "bid_deadline": "2026-12-25T13:30:00",
-    "opening_date": "2026-12-25T13:30:00",
-    "application_deadline": "2026-12-11T17:00:00",
-    "fetched_date": "2026-11-25",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-25T06:27:46+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": "令和9年3月26日",
-      "application_deadline": "2026-12-11T17:00:00",
-      "bid_deadline": "2026-12-25T13:30:00",
-      "opening_date": "2026-12-25T13:30:00",
-      "summary": "日本海溝海底地震津波観測網（S-net）の八戸陸上局の倉庫解体を行うための設計図書作成、工事費概算書作成を行う業務です。"
-    }
-  },
-  "Y2hpYmEvY2hpYmFfY2l0eS8yMDI2LzIwMjYxMTI0XzAzNDc0Cg==": {
-    "source": "kkj",
-    "key": "Y2hpYmEvY2hpYmFfY2l0eS8yMDI2LzIwMjYxMTI0XzAzNDc0Cg==",
-    "project_name": "令和8年8月千葉豪雨による被災家屋解体業務委託（その2）",
-    "org_name": "千葉県千葉市",
-    "pref_name": "千葉県",
-    "city_name": "千葉市",
-    "pref_code": "12",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-24T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.chiba.jp/somu/somu/somu/kojibunsyo/documents/08kk0863.pdf",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "2026-12-09T12:00:00",
-    "opening_date": "令和８年１２月９日",
-    "application_deadline": "2026-11-30T17:00:00",
-    "fetched_date": "2026-11-25",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-25T06:27:46+00:00",
-      "planned_price": "落札決定後に公表",
-      "region_requirement": "千葉市内に本店を有するもの",
-      "koki": "契約締結日の翌日から６０日間",
-      "application_deadline": "2026-11-30T17:00:00",
-      "bid_deadline": "2026-12-09T12:00:00",
-      "opening_date": "2026-12-09T13:00:00",
-      "summary": "本業務は、令和8年8月千葉豪雨により被災した家屋の解体業務委託です。業務場所は千葉市中央区仁戸名町358番19で、木造2階建家屋162㎡、CB造平家建物置3.7㎡、その他RC造擁壁、犬走り等の解体が含まれます。"
-    }
-  },
   "tokyometro_3539791939294414": {
     "source": "tokyometro",
     "key": "tokyometro_3539791939294414",
@@ -260,7 +33,8 @@
       "bid_deadline": null,
       "opening_date": "2026-12-07T09:15:00",
       "summary": "東京都武蔵野市御殿山一丁目17番59号にて、東京都西部公園緑地事務所の庁舎棟（鉄筋コンクリート造2階建て、延床面積660㎡）と事務所（木造2階建て、延床面積188.6㎡）を含む合計6棟（延床面積933.9㎡）の解体工事が行われます。外構及び電気機械設備の撤去も含まれます。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "dG9jaGlnaS9uYXN1c2hpb2JhcmFfY2l0eS8yMDI2LzIwMjYxMTI1XzAxMDUyCg==": {
     "source": "kkj",
@@ -645,7 +419,8 @@
       "bid_deadline": null,
       "opening_date": "2026-10-21T09:15:00",
       "summary": "本工事は、東京都荒川区荒川七丁目７番２号に位置する東京消防庁旧三河島家族待機宿舎（８）の解体工事です。敷地面積は466.73平方メートルで、鉄筋コンクリート造地上4階建ての宿舎本体、鉄骨造平屋倉庫の付属棟、電気設備、機械設備の解体を含みます。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "dG9reW8vbmNucF9nby8yMDI2LzIwMjYxMTI3XzAyMDM2Cg==": {
     "source": "kkj",
@@ -790,7 +565,8 @@
       "bid_deadline": null,
       "opening_date": "2027-02-08T09:15:00",
       "summary": "都立中野工科高等学校の実習棟（鉄筋コンクリート造地上3階建て、延床面積4,938.29㎡）およびその他付属棟（計27.25㎡）の解体工事です。これに伴う電気設備および機械設備の撤去も含まれます。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "chiba_7a31dc5c201a210a": {
     "source": "chiba",
@@ -1134,7 +910,8 @@
       "bid_deadline": null,
       "opening_date": "2026-10-01T09:15:00",
       "summary": "都立武蔵丘高等学校の解体工事を実施するもので、校舎棟（RC造地上4階建て・延床面積11,050.98㎡）、体育館（SRC造地上2階建て・延床面積2,405.45㎡）、格技棟（S造地上1階建て・延床面積915.20㎡）およびその他工事一式を行う。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "pportal_647361": {
     "source": "pportal",
@@ -1909,7 +1686,8 @@
       "bid_deadline": null,
       "opening_date": "2026-10-22T09:30:00",
       "summary": "東京都練馬区向山三丁目地内において、練馬城址公園既存建物解体工事を実施する。工事内容は解体工事一式であり、建設リサイクル法の対象工事となっている。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "tokyometro_3539791939298014": {
     "source": "tokyometro",
@@ -1945,7 +1723,8 @@
       "bid_deadline": null,
       "opening_date": "2027-01-18T09:15:00",
       "summary": "東京都小山児童学園の管理棟、児童棟（桜）ほか合計7棟の解体工事および外構・電気機械設備撤去を行う。構造は管理棟が鉄筋コンクリート造地上2階建て、児童棟が地上3階建てである。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "tokyometro_3539021069797413": {
     "source": "tokyometro",
@@ -1981,7 +1760,8 @@
       "bid_deadline": null,
       "opening_date": "2026-12-10T09:30:00",
       "summary": "東京都大田区城南島四丁目地内において、城南島海浜公園炊事場解体工事として鉄筋コンクリート造平屋建ての炊事場建物2棟の解体およびそれに伴う電気設備、給排水設備の工事を行う。建設リサイクル法の対象工事である。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "chiba_04dfb38c2633babf": {
     "source": "chiba",
@@ -2199,7 +1979,8 @@
       "bid_deadline": null,
       "opening_date": "2027-02-22T09:15:00",
       "summary": "東京都瑞江葬儀所の解体工事を実施するものであり、葬儀所、残灰庫、屋外トイレなどの建築工事、電気設備工事、機械設備工事を一式で行う。本案件は、建設リサイクル法対象、低入札価格調査制度対象、週休2日促進工事などとして試行・実施される。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "tokyometro_3539791939290815": {
     "source": "tokyometro",
@@ -2235,7 +2016,8 @@
       "bid_deadline": null,
       "opening_date": "2027-02-08T09:15:00",
       "summary": "都立南多摩看護専門学校の寄宿舎（鉄筋コンクリート造地上4階建て、延床面積1,709.192平方メートル）の解体工事を行う。外構及び電気機械設備の撤去一式が含まれる。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "tokyometro_3539791939291116": {
     "source": "tokyometro",
@@ -2271,7 +2053,8 @@
       "bid_deadline": null,
       "opening_date": "2027-02-22T09:15:00",
       "summary": "東京消防庁深川消防署旧庁舎の解体工事を行うもので、鉄筋コンクリート造の旧庁舎、駐輪場、少量危険物貯蔵取扱所の本体解体工事のほか、電気設備、機械設備、外構その他の解体工事を一式で実施する。敷地面積は3,989.00平方メートルである。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "tokyometro_3539001229892510": {
     "source": "tokyometro",
@@ -2307,7 +2090,8 @@
       "bid_deadline": null,
       "opening_date": "2027-02-04T09:40:00",
       "summary": "六町地区整備事務所(平成27年度新築物件)の上屋解体(基礎含む)を行う工事である。建築工事としての解体工事一式及び外構工事一式に加え、建物解体工事に伴う電気設備・機械設備の撤去を行う。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "tokyometro_3539791939290113": {
     "source": "tokyometro",
@@ -2343,7 +2127,8 @@
       "bid_deadline": null,
       "opening_date": "2026-12-07T09:15:00",
       "summary": "都立東大和高等学校の校舎棟、格技棟、渡り廊下、自転車置場、その他付属棟の解体工事を行う。上記に伴う電気設備及び機械設備撤去一式を実施する。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "pportal_649572": {
     "source": "pportal",
@@ -2514,7 +2299,8 @@
       "bid_deadline": null,
       "opening_date": "2026-10-29T09:30:00",
       "summary": "恩賜上野動物園輸送施設整備に伴う準備工事を実施する。準備工事一式を行うものであり、建設リサイクル法対象工事となっている。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTIK": {
     "source": "kkj",
@@ -2604,7 +2390,8 @@
       "bid_deadline": null,
       "opening_date": "2026-12-17T10:30:00",
       "summary": "東京都江東区夢の島マリーナにて、ストラドルキャリアの解体撤去工事一式を実施する。建設リサイクル法の対象工事である。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "tokyometro_3539791939298413": {
     "source": "tokyometro",
@@ -2640,7 +2427,8 @@
       "bid_deadline": null,
       "opening_date": "2026-12-07T09:15:00",
       "summary": "東京都八王子福祉園の解体工事を行う案件である。生活棟（鉄筋コンクリート造地上1階建て、延床面積862.72㎡ほか4棟）や職員宿舎（鉄筋コンクリート造地上4階建て、延床面積1,548.84㎡ほか5棟）などの解体およびその他工事一式を実施する。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "pportal_649500": {
     "source": "pportal",
@@ -2876,7 +2664,8 @@
       "bid_deadline": null,
       "opening_date": "2026-10-15T09:15:00",
       "summary": "鉄筋コンクリート造地下1階地上4階建て（延床面積3,365.9㎡）の旧東京都労働資料センター(8)解体工事一式を行う。基礎、杭、土壌汚染対策、外構、石綿、機械設備、電気設備等を含む。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "a2Fnb3NoaW1hL3dhZG9tYXJpX3Rvd24vMjAyNi8yMDI2MTIxOF8wMDg3Ngo=": {
     "source": "kkj",
@@ -2973,7 +2762,8 @@
       "bid_deadline": null,
       "opening_date": "2026-09-17T09:00:00",
       "summary": "東京辰巳アイスアリーナの屋外デッキを撤去する工事です。履行場所は東京都江東区辰巳二丁目8番10号で、契約確定日の翌日から2027年1月8日までに完了します。"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "tokyometro_3539592029294710": {
     "source": "tokyometro",
@@ -3002,7 +2792,8 @@
       "status": "no_text",
       "provider": "",
       "enriched_at": "2026-12-21T02:02:06+00:00"
-    }
+    },
+    "last_seen": "2026-12-25"
   },
   "pportal_649912": {
     "source": "pportal",
@@ -3572,6 +3363,153 @@
       "opening_date": "2027-03-01T14:00:00",
       "summary": "本件は、JMTRの解体・撤去、放射性同位元素の管理、照射装置の維持管理に係る技術支援に関する労働者派遣契約である。履行場所は材料試験炉居室実験室建家であり、契約方式は単価による一般競争入札で行われる。",
       "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-03-01T14:00:00 の可能性があるため、公告原本で開札日を確認してください。"
+    }
+  },
+  "etokyo_2026:13:118:00509": {
+    "source": "etokyo",
+    "key": "etokyo_2026:13:118:00509",
+    "project_name": "諏訪台ひろば館解体工事",
+    "org_name": "荒川区",
+    "pref_name": "東京都",
+    "city_name": "荒川区",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-24T20:00:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://www.e-tokyo.lg.jp/choutatu_ppij/cmn/tmg/cmn/jsp/indexQ.jsp",
+    "attachments": [],
+    "location": "東京都荒川区西日暮里三丁目３番１２号",
+    "bid_deadline": "2027-02-05T17:00:00",
+    "opening_date": "2027-02-08T09:00:00",
+    "application_deadline": "2027-01-12T10:00:00",
+    "fetched_date": "2026-12-25",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-25T03:01:15+00:00",
+      "planned_price": "70,477,000円",
+      "region_requirement": "荒川区内にある本社または支店、営業所を所在地として登録する業者であること",
+      "koki": "契約確定の翌日から2027年8月27日まで",
+      "application_deadline": "2027-01-12T10:00:00",
+      "bid_deadline": "2027-02-05T17:00:00",
+      "opening_date": "2027-02-08T09:00:00",
+      "summary": "諏訪台ひろば館及び外構（塀、門扉）の解体工事を行う。場内敷き均し後、防草シートを敷設し、周囲にB型バリケードを設置する。"
+    }
+  },
+  "tokyometro_3539491779294313": {
+    "source": "tokyometro",
+    "key": "tokyometro_3539491779294313",
+    "project_name": "警視庁体育センター倉庫棟ほか撤去工事",
+    "org_name": "警視庁総務部用度課",
+    "pref_name": "東京都",
+    "city_name": "",
+    "pref_code": "13",
+    "gyoshu_codes": [
+      "3101"
+    ],
+    "cft_issue_date": "2026-07-21",
+    "procedure_type": "希望制指名競争入札",
+    "doc_uri": "https://www.e-procurement.metro.tokyo.lg.jp/indexPbi.jsp",
+    "attachments": [],
+    "location": "東京都東大和市桜が丘三丁目４４番４号",
+    "bid_deadline": "",
+    "opening_date": "2026-08-31T09:00:00",
+    "application_deadline": "2026-07-24",
+    "fetched_date": "2026-12-25",
+    "notified": [
+      "kataoka"
+    ],
+    "last_seen": "2026-12-25",
+    "enrich": {
+      "status": "ok",
+      "provider": "groq",
+      "enriched_at": "2026-12-25T03:01:15+00:00",
+      "planned_price": "25,919,300円（消費税率10％）",
+      "region_requirement": null,
+      "koki": "契約確定の日の翌日から2026年12月18日まで",
+      "application_deadline": "2026-07-24T16:00:00",
+      "bid_deadline": null,
+      "opening_date": "2026-08-31T09:00:00",
+      "summary": "警視庁体育センター倉庫棟ほか（食堂棟、更衣室棟、電気設備、機械設備、グラウンド設備）の撤去一式と外構整備を行い、新設工事を実施する案件です。工事は東京都東大和市桜が丘三丁目44番4号で行われます。"
+    }
+  },
+  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyNF8wNjE5MAo=": {
+    "source": "kkj",
+    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyNF8wNjE5MAo=",
+    "project_name": "解体に関する労働者派遣契約",
+    "org_name": "国立研究開発法人日本原子力研究開発機構本部",
+    "pref_name": "茨城県",
+    "city_name": "東海村",
+    "pref_code": "08",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-24T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00255.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "令和9年3月2日",
+    "opening_date": "令和9年3月2日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-25",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-25T03:01:15+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "令和9年4月1日 ～ 令和12年3月31日",
+      "application_deadline": null,
+      "bid_deadline": "2027-03-02T11:00:00",
+      "opening_date": "2027-03-02T11:00:00",
+      "summary": "NSRR照射カプセル組立、解体に関する労働者派遣契約の一般競争入札です。契約期間は令和9年4月1日から令和12年3月31日までです。",
+      "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-03-02T11:00:00 の可能性があるため、公告原本で開札日を確認してください。"
+    }
+  },
+  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyNF8wNjE4Nwo=": {
+    "source": "kkj",
+    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyNF8wNjE4Nwo=",
+    "project_name": "【電子入札】【電子契約】パルスコラム試験設備の廃止措置作業の保安管理及び解体手順検討等業務に関する労働者派遣契約",
+    "org_name": "国立研究開発法人日本原子力研究開発機構本部",
+    "pref_name": "茨城県",
+    "city_name": "東海村",
+    "pref_code": "08",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-24T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00552.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "令和9年3月2日",
+    "opening_date": "令和9年3月2日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-25",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-25T03:01:15+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "令和9年4月1日 ～ 令和10年3月31日",
+      "application_deadline": null,
+      "bid_deadline": "2027-03-02T11:00:00",
+      "opening_date": "2027-03-02T11:00:00",
+      "summary": "パルスコラム試験設備の廃止措置作業の保安管理及び解体手順検討等業務に関する労働者派遣契約の一般競争入札である。契約期間は令和9年4月1日から令和10年3月31日までであり、プルトニウム燃料第1開発室および第2応用試験棟において実施される。",
+      "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-03-02T11:00:00 の可能性があるため、公告原本で開札日を確認してください。"
     }
   }
 }
