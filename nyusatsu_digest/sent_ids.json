@@ -36,251 +36,6 @@
     },
     "last_seen": "2026-12-25"
   },
-  "dG9jaGlnaS9uYXN1c2hpb2JhcmFfY2l0eS8yMDI2LzIwMjYxMTI1XzAxMDUyCg==": {
-    "source": "kkj",
-    "key": "dG9jaGlnaS9uYXN1c2hpb2JhcmFfY2l0eS8yMDI2LzIwMjYxMTI1XzAxMDUyCg==",
-    "project_name": "126104 黒磯支団第2分団第3部（寺子）消防詰所解体工事 (PDFファイル: 400.6KB)",
-    "org_name": "栃木県那須塩原市",
-    "pref_name": "栃木県",
-    "city_name": "那須塩原市",
-    "pref_code": "09",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.nasushiobara.tochigi.jp/material/files/group/10/126104_koukoku.pdf",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "2026-12-07T17:00:00",
-    "opening_date": "2026-12-08T13:31:00",
-    "application_deadline": "2026-12-01T17:00:00",
-    "fetched_date": "2026-11-26",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-26T06:20:04+00:00",
-      "planned_price": "金4,570,000円（消費税を含まない額）",
-      "region_requirement": "那須塩原市内に建設業法(昭和２４年法律第１００号)第３条第１項に基づき設置された本店があること",
-      "koki": "令和8年12月24日 から 令和9年3月8日 まで",
-      "application_deadline": "2026-12-01T17:00:00",
-      "bid_deadline": "2026-12-07T17:00:00",
-      "opening_date": "2026-12-08T13:31:00",
-      "summary": "本工事は、那須塩原市寺子1277-5ほかで行われる黒磯支団第２分団第３部（寺子）消防詰所解体工事です。鉄骨造2階建て延べ面積64.14㎡の消防詰所・火の見やぐらと、木造平屋建て延べ面積19.87㎡の倉庫の解体工事一式が含まれます。"
-    }
-  },
-  "dG9jaGlnaS9uYXN1c2hpb2JhcmFfY2l0eS8yMDI2LzIwMjYxMTI1XzAxMDUxCg==": {
-    "source": "kkj",
-    "key": "dG9jaGlnaS9uYXN1c2hpb2JhcmFfY2l0eS8yMDI2LzIwMjYxMTI1XzAxMDUxCg==",
-    "project_name": "126103 黒磯支団第3分団第7部（島方）消防詰所解体工事 (PDFファイル: 392.8KB)",
-    "org_name": "栃木県那須塩原市",
-    "pref_name": "栃木県",
-    "city_name": "那須塩原市",
-    "pref_code": "09",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.nasushiobara.tochigi.jp/material/files/group/10/126103_koukoku.pdf",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "2026-12-07T17:00:00",
-    "opening_date": "2026-12-08T13:30:00",
-    "application_deadline": "2026-12-01T17:00:00",
-    "fetched_date": "2026-11-26",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-26T06:20:04+00:00",
-      "planned_price": "金4,750,000円（消費税を含まない額）",
-      "region_requirement": "那須塩原市内に建設業法(昭和２４年法律第１００号)第３条第１項に基づき設置された本店があること。",
-      "koki": "令和8年12月24日 から 令和9年3月8日 まで",
-      "application_deadline": "2026-12-01T17:00:00",
-      "bid_deadline": "2026-12-07T17:00:00",
-      "opening_date": "2026-12-08T13:30:00",
-      "summary": "本工事は、黒磯支団第３分団第７部（島方）消防詰所の解体工事及び外構工事一式です。鉄骨造地上2階建て、延べ面積64.14㎡の消防詰所を解体します。事後審査型条件付一般競争入札（電子入札方式）で実施されます。"
-    }
-  },
-  "aHlvZ28va2F0b19jaXR5LzIwMjYvMjAyNjExMjVfMDIxNjAK": {
-    "source": "kkj",
-    "key": "aHlvZ28va2F0b19jaXR5LzIwMjYvMjAyNjExMjVfMDIxNjAK",
-    "project_name": "令和８年度 市営住宅春日団地３４-９号ほか木造住宅解体工事",
-    "org_name": "兵庫県加東市",
-    "pref_name": "兵庫県",
-    "city_name": "加東市",
-    "pref_code": "28",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.kato.lg.jp/section/nyuusatu/order/20261125order/./20261217/./20261217_06_2026109500_nyusatsu.pdf",
-    "attachments": [
-      {
-        "name": "設計書等",
-        "uri": "https://www.city.kato.lg.jp/section/nyuusatu/order/20261125order/./20261217/./20261217_06_2026109500_shiryou_005.pdf"
-      }
-    ],
-    "location": "加東市上滝野1056番地11",
-    "bid_deadline": "2026-12-16T15:00:00",
-    "opening_date": "2026-12-17T10:00:00",
-    "application_deadline": "2026-12-04T17:15:00",
-    "fetched_date": "2026-11-26",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-26T06:20:04+00:00",
-      "planned_price": null,
-      "region_requirement": "公告日現在で加東市内に本店を有する者",
-      "koki": "契約締結日の翌日 から 令和 9年 1月23日 まで",
-      "application_deadline": "2026-12-04T17:15:00",
-      "bid_deadline": "2026-12-16T15:00:00",
-      "opening_date": "2026-12-17T10:00:00",
-      "summary": "本工事は、加東市上滝野1056番地11（市営住宅春日団地34-9号）ほか1箇所における木造住宅の解体工事です。木造平家建（延床面積 34-9号：85.58ｍ2、35-4号：61.49ｍ2）の解体を行います。本工事は週休2日制度の対象工事です。"
-    }
-  },
-  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTEyNV8wNTkyMAo=": {
-    "source": "kkj",
-    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTEyNV8wNTkyMAo=",
-    "project_name": "【電子入札】【電子契約】ナトリウム機器構造第１試験室他給排気設備の解体撤去",
-    "org_name": "国立研究開発法人日本原子力研究開発機構大洗",
-    "pref_name": "茨城県",
-    "city_name": "東海村",
-    "pref_code": "08",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25T00:00:00+09:00",
-    "procedure_type": "一般競争入札",
-    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01729.pdf",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "令和9年1月13日",
-    "opening_date": "令和9年3月31日",
-    "application_deadline": "",
-    "fetched_date": "2026-11-26",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-26T06:20:04+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": "令和9年3月31日",
-      "application_deadline": null,
-      "bid_deadline": "2027-01-13T14:00:00",
-      "opening_date": "2027-01-13T14:00:00",
-      "summary": "本件は、ナトリウム機器構造第１試験室他給排気設備の解体撤去に関する一般競争入札です。入札は電子入札システムを通じて行われ、総価で行われます。"
-    }
-  },
-  "ZnVrdXNoaW1hL3BvbGljZV9mdWt1c2hpbWEvMjAyNi8yMDI2MTEyNV8wMTI3Ngo=": {
-    "source": "kkj",
-    "key": "ZnVrdXNoaW1hL3BvbGljZV9mdWt1c2hpbWEvMjAyNi8yMDI2MTEyNV8wMTI3Ngo=",
-    "project_name": "第２６−８００６０−００８１号 須賀川警察署 署長公舎解体工事",
-    "org_name": "国家公安委員会（警察庁）福島県警察",
-    "pref_name": "福島県",
-    "city_name": "福島市",
-    "pref_code": "07",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.police.pref.fukushima.jp/new/nyuusatu/R8nyuusatu/26-0081koukoku.pdf",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "2026-12-11T15:00:00",
-    "opening_date": "2026-12-15T10:00:00",
-    "application_deadline": "2026-12-09T00:00:00",
-    "fetched_date": "2026-11-26",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-26T06:20:04+00:00",
-      "planned_price": "契約締結後に公表する。",
-      "region_requirement": "県中建設事務所管内、県南建設事務所管内、南会津建設事務所管内、いわき建設事務所管内に本店又は支店・営業所を有する者であること。",
-      "koki": "90日間",
-      "application_deadline": "2026-12-09T00:00:00",
-      "bid_deadline": "2026-12-11T15:00:00",
-      "opening_date": "2026-12-15T10:00:00",
-      "summary": "須賀川警察署署長公舎の解体工事です。木造平屋建ての署長公舎（94.22㎡）とプレファブ造平屋建ての物置（4.5㎡）の建物及び外構解体を行います。本工事は電子入札対象であり、総合評価方式が適用されます。"
-    }
-  },
-  "YW9tb3JpL2t1cm9pc2hpX2NpdHkvMjAyNi8yMDI2MTEyNV8wMDI2MQo=": {
-    "source": "kkj",
-    "key": "YW9tb3JpL2t1cm9pc2hpX2NpdHkvMjAyNi8yMDI2MTEyNV8wMDI2MQo=",
-    "project_name": "旧中郷小学校解体工事",
-    "org_name": "青森県黒石市",
-    "pref_name": "青森県",
-    "city_name": "黒石市",
-    "pref_code": "02",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.kuroishi.aomori.jp/shisei/nyusatsu/files/01_kyunakagosyo_kaitai.pdf",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "2025-06-06T00:00:00",
-    "opening_date": "2025-06-09T09:00:00",
-    "application_deadline": "2025-05-08T00:00:00",
-    "fetched_date": "2026-11-26",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-26T06:20:04+00:00",
-      "planned_price": "146,410,000円",
-      "region_requirement": "黒石市、平川市、南津軽郡に本店を有していること",
-      "koki": "令和8年3月13日まで",
-      "application_deadline": "2025-05-08T00:00:00",
-      "bid_deadline": "2025-06-06T00:00:00",
-      "opening_date": "2025-06-09T09:00:00",
-      "summary": "本工事は、旧中郷小学校の解体工事です。校舎南棟（鉄筋コンクリート造3階建て、2,952.0㎡）と体育館（鉄骨造2階建て、964.0㎡）の建物解体、外構物解体、その他付帯工事が含まれます。"
-    }
-  },
-  "YW9tb3JpL2t1cm9pc2hpX2NpdHkvMjAyNi8yMDI2MTEyNV8wMDIxOAo=": {
-    "source": "kkj",
-    "key": "YW9tb3JpL2t1cm9pc2hpX2NpdHkvMjAyNi8yMDI2MTEyNV8wMDIxOAo=",
-    "project_name": "黒石地区清掃施設組合環境管理センター解体工事",
-    "org_name": "青森県黒石市",
-    "pref_name": "青森県",
-    "city_name": "黒石市",
-    "pref_code": "02",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-25T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.kuroishi.aomori.jp/shisei/nyusatsu/files/01_kuroishichiku_seisousisetu_kankyokanri_kaitai_yoko.pdf",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "2026-06-05T00:00:00",
-    "opening_date": "2026-06-08T09:00:00",
-    "application_deadline": "2026-05-13T12:00:00",
-    "fetched_date": "2026-11-26",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-26T06:20:04+00:00",
-      "planned_price": "855,140,000円",
-      "region_requirement": "弘前市、黒石市、平川市、南津軽郡又は中津軽郡に本店を有していること",
-      "koki": "令和8年4月28日から令和10年1月29日まで",
-      "application_deadline": "2026-05-13T12:00:00",
-      "bid_deadline": "2026-06-05T00:00:00",
-      "opening_date": "2026-06-08T09:00:00",
-      "summary": "本工事は、黒石市大字竹鼻字北野田地内にある環境管理センターを解体するものです。ごみ処理棟、管理棟、渡り廊下、粗大ごみ処理棟などの解体が含まれます。本工事は令和8年度から令和9年度までの2か年継続事業です。"
-    }
-  },
   "a29jaGkva29jaGlfY2l0eS8yMDI2LzIwMjYxMTI2XzAwMjc2Cg==": {
     "source": "kkj",
     "key": "a29jaGkva29jaGlfY2l0eS8yMDI2LzIwMjYxMTI2XzAwMjc2Cg==",
@@ -3510,6 +3265,153 @@
       "opening_date": "2027-03-02T11:00:00",
       "summary": "パルスコラム試験設備の廃止措置作業の保安管理及び解体手順検討等業務に関する労働者派遣契約の一般競争入札である。契約期間は令和9年4月1日から令和10年3月31日までであり、プルトニウム燃料第1開発室および第2応用試験棟において実施される。",
       "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-03-02T11:00:00 の可能性があるため、公告原本で開札日を確認してください。"
+    }
+  },
+  "c2VhcmNoL2tlaXlha3VfaGlyb3NoaW1hX2NpdHkvMjAyNi8yMDI2MTIyNV8wNTE2Nwo=": {
+    "source": "kkj",
+    "key": "c2VhcmNoL2tlaXlha3VfaGlyb3NoaW1hX2NpdHkvMjAyNi8yMDI2MTIyNV8wNTE2Nwo=",
+    "project_name": "可部六丁目特定空家解体工事",
+    "org_name": "広島県広島市",
+    "pref_name": "広島県",
+    "city_name": "広島市",
+    "pref_code": "34",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-25T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202610067000101.pdf",
+    "attachments": [
+      {
+        "name": "05 労務費ダンピング調査の試行実施について",
+        "uri": "https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202610067000105.docx"
+      }
+    ],
+    "location": "",
+    "bid_deadline": "2027-01-12T16:00:00",
+    "opening_date": "令和９年１月１３日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-26",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-26T02:55:31+00:00",
+      "planned_price": "落札決定後に公表",
+      "region_requirement": "広島市内に本店を有していること",
+      "koki": "契約締結の日から令和９年３月２４日まで",
+      "application_deadline": null,
+      "bid_deadline": "2027-01-12T16:00:00",
+      "opening_date": "2027-01-13T10:10:00",
+      "summary": "可部六丁目特定空家解体工事として、木造2階建て延べ面積約60平方メートルの建物解体工事、電気・機械設備の撤去工事、近隣家屋1棟の家屋調査、外壁等のアスベスト分析調査業務を実施する。本工事は電子入札システムを利用した一般競争入札（入札後資格確認型）で行われる。"
+    }
+  },
+  "Z292NS9ub2tlbl9raWtvLzIwMjYvMjAyNjEyMjVfMDc4NzIK": {
+    "source": "kkj",
+    "key": "Z292NS9ub2tlbl9raWtvLzIwMjYvMjAyNjEyMjVfMDc4NzIK",
+    "project_name": "【再度公告】種苗管理センター八岳農場土壌処理・建築物解体工事設計業務",
+    "org_name": "国立研究開発法人農業・食品産業技術総合研究機構",
+    "pref_name": "",
+    "city_name": "",
+    "pref_code": "",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-25T00:00:00+09:00",
+    "procedure_type": "",
+    "doc_uri": "https://www.naro.go.jp/supply/files/f7f4a40796d9768abc4c5bf00c12d95e.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "令和9年1月25日",
+    "opening_date": "令和9年2月15日",
+    "application_deadline": "令和9年1月25日",
+    "fetched_date": "2026-12-26",
+    "notified": [],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-26T02:55:31+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "令和９年９月１０日まで",
+      "application_deadline": "2027-01-25T16:00:00",
+      "bid_deadline": "2027-02-12T16:00:00",
+      "opening_date": "2027-02-15T14:00:00",
+      "summary": "種苗管理センター八岳農場における敷地の土壌処理及び建築物の解体工事に係る設計・積算業務を実施する。競争参加資格は建築士事務所または建設コンサルタントのAまたはB等級等に格付されていることなどの要件を満たす者とする。"
+    }
+  },
+  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyNV8wNjI4Ngo=": {
+    "source": "kkj",
+    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyNV8wNjI4Ngo=",
+    "project_name": "【電子入札】【電子契約】敦賀地区における建築改修設計及び廃止措置に係る施設解体設計に関する労働者派遣契約",
+    "org_name": "国立研究開発法人日本原子力研究開発機構敦賀",
+    "pref_name": "茨城県",
+    "city_name": "東海村",
+    "pref_code": "08",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-25T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0904C00125.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "令和9年3月3日",
+    "opening_date": "令和9年3月3日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-26",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-26T02:55:31+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "令和9年4月1日 ～ 令和10年3月31日",
+      "application_deadline": null,
+      "bid_deadline": "2027-03-03T11:00:00",
+      "opening_date": "2027-03-03T11:00:00",
+      "summary": "敦賀地区における建築改修設計及び廃止措置に係る施設解体設計に関する労働者派遣契約の一般競争入札です。数量は1式で、契約期間は令和9年4月1日から令和10年3月31日までです。入札及び開札は電子入札システムを通じて行われます。",
+      "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-03-03T11:00:00 の可能性があるため、公告原本で開札日を確認してください。"
+    }
+  },
+  "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyNV8wNjI4MAo=": {
+    "source": "kkj",
+    "key": "Z292L2phZWFfZ28vMjAyNi8yMDI2MTIyNV8wNjI4MAo=",
+    "project_name": "【電子入札】【電子契約】JMTRの解体・撤去に係る技術支援に関する労働者派遣契約",
+    "org_name": "国立研究開発法人日本原子力研究開発機構大洗",
+    "pref_name": "茨城県",
+    "city_name": "東海村",
+    "pref_code": "08",
+    "gyoshu_codes": [
+      "3100"
+    ],
+    "cft_issue_date": "2026-12-25T00:00:00+09:00",
+    "procedure_type": "一般競争入札",
+    "doc_uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0903C00008.pdf",
+    "attachments": [],
+    "location": "",
+    "bid_deadline": "令和9年3月3日",
+    "opening_date": "令和9年3月3日",
+    "application_deadline": "",
+    "fetched_date": "2026-12-26",
+    "notified": [
+      "kataoka"
+    ],
+    "enrich": {
+      "status": "ok",
+      "provider": "gemini",
+      "enriched_at": "2026-12-26T02:55:31+00:00",
+      "planned_price": null,
+      "region_requirement": null,
+      "koki": "令和9年4月1日 ～ 令和10年3月31日",
+      "application_deadline": null,
+      "bid_deadline": "2027-03-03T13:15:00",
+      "opening_date": "2027-03-03T13:15:00",
+      "summary": "本件はJMTRの解体・撤去に係る技術支援に関する労働者派遣契約であり、数量は1式である。入札方法は単価で行い、電子入札システムを通じて実施される。",
+      "opening_date_note": "入札締切と開札日が同一値になっています。AI抽出では2027-03-03T13:15:00 の可能性があるため、公告原本で開札日を確認してください。"
     }
   }
 }
