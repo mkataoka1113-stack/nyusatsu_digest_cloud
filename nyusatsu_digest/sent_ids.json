@@ -34,7 +34,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "東京都武蔵野市御殿山一丁目17番59号にて、東京都西部公園緑地事務所の庁舎棟（鉄筋コンクリート造2階建て、延床面積660㎡）と事務所（木造2階建て、延床面積188.6㎡）を含む合計6棟（延床面積933.9㎡）の解体工事が行われます。外構及び電気機械設備の撤去も含まれます。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539591720233510": {
     "source": "tokyometro",
@@ -71,116 +71,7 @@
       "opening_date": "2026-10-21T09:15:00",
       "summary": "本工事は、東京都荒川区荒川七丁目７番２号に位置する東京消防庁旧三河島家族待機宿舎（８）の解体工事です。敷地面積は466.73平方メートルで、鉄筋コンクリート造地上4階建ての宿舎本体、鉄骨造平屋倉庫の付属棟、電気設備、機械設備の解体を含みます。"
     },
-    "last_seen": "2026-12-25"
-  },
-  "dG9reW8vbmNucF9nby8yMDI2LzIwMjYxMTI3XzAyMDM2Cg==": {
-    "source": "kkj",
-    "key": "dG9reW8vbmNucF9nby8yMDI2LzIwMjYxMTI3XzAyMDM2Cg==",
-    "project_name": "【現地調査必須】研究所本館（神経薬理・遺伝子疾患）実験設備等解体撤去・除染・産業廃棄物処分業務",
-    "org_name": "国立研究開発法人国立精神・神経医療研究センター",
-    "pref_name": "東京都",
-    "city_name": "小平市",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-27T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.ncnp.go.jp/press_search/images/bid/bid_dQrv8EFVfp00hIiX_1.pdf",
-    "attachments": [],
-    "location": "国立研究開発法人国立精神・神経医療研究センター",
-    "bid_deadline": "2026-12-10T09:00:00",
-    "opening_date": "令和８年１２月１０日",
-    "application_deadline": "",
-    "fetched_date": "2026-11-28",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-28T05:49:21+00:00",
-      "planned_price": null,
-      "region_requirement": "関東・甲信越地域の競争参加資格を有すること",
-      "koki": "契約締結の日から令和９年３月３１日",
-      "application_deadline": null,
-      "bid_deadline": "2026-12-10T09:00:00",
-      "opening_date": "2026-12-10T14:00:00",
-      "summary": "本業務は、国立精神・神経医療研究センター研究所本館における実験設備等の解体撤去、除染、および産業廃棄物処分を行うものです。契約の相手方は最低価格落札方式で決定されます。履行期間は契約締結の日から2027年3月31日までです。"
-    }
-  },
-  "c2VhcmNoL2tlaXlha3VfaGlyb3NoaW1hX2NpdHkvMjAyNi8yMDI2MTEyN18wNTAxNQo=": {
-    "source": "kkj",
-    "key": "c2VhcmNoL2tlaXlha3VfaGlyb3NoaW1hX2NpdHkvMjAyNi8yMDI2MTEyN18wNTAxNQo=",
-    "project_name": "可部六丁目特定空家解体工事",
-    "org_name": "広島県広島市",
-    "pref_name": "広島県",
-    "city_name": "広島市",
-    "pref_code": "34",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-27T00:00:00+09:00",
-    "procedure_type": "一般競争入札",
-    "doc_uri": "https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202610060100101.pdf",
-    "attachments": [
-      {
-        "name": "05 労務費ダンピング調査の試行実施について",
-        "uri": "https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202610060100105.docx"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-12-11T16:00:00",
-    "opening_date": "令和８年１２月１４日",
-    "application_deadline": "",
-    "fetched_date": "2026-11-28",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-28T05:49:21+00:00",
-      "planned_price": "落札決定後に公表",
-      "region_requirement": "広島市内に本店を有していること。",
-      "koki": "契約締結の日から令和９年３月１５日まで",
-      "application_deadline": null,
-      "bid_deadline": "2026-12-11T16:00:00",
-      "opening_date": "2026-12-14T09:40:00",
-      "summary": "本工事は、安佐北区可部六丁目における特定空家の解体工事です。空家解体（木造2階建て延べ面積約60平方メートル）のほか、電気設備・機械設備の撤去、家屋調査、アスベスト分析調査業務が含まれます。"
-    }
-  },
-  "Z2lmdS9naWZ1X2NpdHkvMjAyNi8yMDI2MTEyN18wMDYxNwo=": {
-    "source": "kkj",
-    "key": "Z2lmdS9naWZ1X2NpdHkvMjAyNi8yMDI2MTEyN18wMDYxNwo=",
-    "project_name": "11月27日 解体 1866 草潤中学校プール解体工事",
-    "org_name": "岐阜県岐阜市",
-    "pref_name": "岐阜県",
-    "city_name": "岐阜市",
-    "pref_code": "21",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-11-27T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/042/514/r08_167k.pdf",
-    "attachments": [],
-    "location": "",
-    "bid_deadline": "2026-12-11T16:00:00",
-    "opening_date": "2026-12-14T09:00:00",
-    "application_deadline": "2026-12-03T00:00:00",
-    "fetched_date": "2026-11-28",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-11-28T05:49:21+00:00",
-      "planned_price": "34,485,000円（消費税及び地方消費税を含む。）",
-      "region_requirement": "岐阜市内に本店を有すること。ただし、本店が岐阜市競争入札参加資格審査の申請において、所在地として登録されていること。",
-      "koki": "契約確定の翌日から2027年6月30日まで",
-      "application_deadline": "2026-12-03T00:00:00",
-      "bid_deadline": "2026-12-11T16:00:00",
-      "opening_date": "2026-12-14T09:00:00",
-      "summary": "本件は草潤中学校プール解体工事に関する一般競争入札です。工事場所は岐阜市金宝町4丁目1番地で、工期は2027年6月30日までです。解体工事一式が概要となっています。"
-    }
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539791939292815": {
     "source": "tokyometro",
@@ -217,7 +108,7 @@
       "opening_date": "2027-02-08T09:15:00",
       "summary": "都立中野工科高等学校の実習棟（鉄筋コンクリート造地上3階建て、延床面積4,938.29㎡）およびその他付属棟（計27.25㎡）の解体工事です。これに伴う電気設備および機械設備の撤去も含まれます。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "chiba_7a31dc5c201a210a": {
     "source": "chiba",
@@ -562,7 +453,7 @@
       "opening_date": "2026-10-01T09:15:00",
       "summary": "都立武蔵丘高等学校の解体工事を実施するもので、校舎棟（RC造地上4階建て・延床面積11,050.98㎡）、体育館（SRC造地上2階建て・延床面積2,405.45㎡）、格技棟（S造地上1階建て・延床面積915.20㎡）およびその他工事一式を行う。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "pportal_647361": {
     "source": "pportal",
@@ -1338,7 +1229,7 @@
       "opening_date": "2026-10-22T09:30:00",
       "summary": "東京都練馬区向山三丁目地内において、練馬城址公園既存建物解体工事を実施する。工事内容は解体工事一式であり、建設リサイクル法の対象工事となっている。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539791939298014": {
     "source": "tokyometro",
@@ -1375,7 +1266,7 @@
       "opening_date": "2027-01-18T09:15:00",
       "summary": "東京都小山児童学園の管理棟、児童棟（桜）ほか合計7棟の解体工事および外構・電気機械設備撤去を行う。構造は管理棟が鉄筋コンクリート造地上2階建て、児童棟が地上3階建てである。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539021069797413": {
     "source": "tokyometro",
@@ -1412,7 +1303,7 @@
       "opening_date": "2026-12-10T09:30:00",
       "summary": "東京都大田区城南島四丁目地内において、城南島海浜公園炊事場解体工事として鉄筋コンクリート造平屋建ての炊事場建物2棟の解体およびそれに伴う電気設備、給排水設備の工事を行う。建設リサイクル法の対象工事である。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "chiba_04dfb38c2633babf": {
     "source": "chiba",
@@ -1631,7 +1522,7 @@
       "opening_date": "2027-02-22T09:15:00",
       "summary": "東京都瑞江葬儀所の解体工事を実施するものであり、葬儀所、残灰庫、屋外トイレなどの建築工事、電気設備工事、機械設備工事を一式で行う。本案件は、建設リサイクル法対象、低入札価格調査制度対象、週休2日促進工事などとして試行・実施される。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539791939290815": {
     "source": "tokyometro",
@@ -1668,7 +1559,7 @@
       "opening_date": "2027-02-08T09:15:00",
       "summary": "都立南多摩看護専門学校の寄宿舎（鉄筋コンクリート造地上4階建て、延床面積1,709.192平方メートル）の解体工事を行う。外構及び電気機械設備の撤去一式が含まれる。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539791939291116": {
     "source": "tokyometro",
@@ -1705,7 +1596,7 @@
       "opening_date": "2027-02-22T09:15:00",
       "summary": "東京消防庁深川消防署旧庁舎の解体工事を行うもので、鉄筋コンクリート造の旧庁舎、駐輪場、少量危険物貯蔵取扱所の本体解体工事のほか、電気設備、機械設備、外構その他の解体工事を一式で実施する。敷地面積は3,989.00平方メートルである。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539001229892510": {
     "source": "tokyometro",
@@ -1742,7 +1633,7 @@
       "opening_date": "2027-02-04T09:40:00",
       "summary": "六町地区整備事務所(平成27年度新築物件)の上屋解体(基礎含む)を行う工事である。建築工事としての解体工事一式及び外構工事一式に加え、建物解体工事に伴う電気設備・機械設備の撤去を行う。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539791939290113": {
     "source": "tokyometro",
@@ -1779,7 +1670,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "都立東大和高等学校の校舎棟、格技棟、渡り廊下、自転車置場、その他付属棟の解体工事を行う。上記に伴う電気設備及び機械設備撤去一式を実施する。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "pportal_649572": {
     "source": "pportal",
@@ -1951,7 +1842,7 @@
       "opening_date": "2026-10-29T09:30:00",
       "summary": "恩賜上野動物園輸送施設整備に伴う準備工事を実施する。準備工事一式を行うものであり、建設リサイクル法対象工事となっている。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTIK": {
     "source": "kkj",
@@ -2042,7 +1933,7 @@
       "opening_date": "2026-12-17T10:30:00",
       "summary": "東京都江東区夢の島マリーナにて、ストラドルキャリアの解体撤去工事一式を実施する。建設リサイクル法の対象工事である。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539791939298413": {
     "source": "tokyometro",
@@ -2079,7 +1970,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "東京都八王子福祉園の解体工事を行う案件である。生活棟（鉄筋コンクリート造地上1階建て、延床面積862.72㎡ほか4棟）や職員宿舎（鉄筋コンクリート造地上4階建て、延床面積1,548.84㎡ほか5棟）などの解体およびその他工事一式を実施する。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "pportal_649500": {
     "source": "pportal",
@@ -2316,7 +2207,7 @@
       "opening_date": "2026-10-15T09:15:00",
       "summary": "鉄筋コンクリート造地下1階地上4階建て（延床面積3,365.9㎡）の旧東京都労働資料センター(8)解体工事一式を行う。基礎、杭、土壌汚染対策、外構、石綿、機械設備、電気設備等を含む。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "a2Fnb3NoaW1hL3dhZG9tYXJpX3Rvd24vMjAyNi8yMDI2MTIxOF8wMDg3Ngo=": {
     "source": "kkj",
@@ -2414,7 +2305,7 @@
       "opening_date": "2026-09-17T09:00:00",
       "summary": "東京辰巳アイスアリーナの屋外デッキを撤去する工事です。履行場所は東京都江東区辰巳二丁目8番10号で、契約確定日の翌日から2027年1月8日までに完了します。"
     },
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   "tokyometro_3539592029294710": {
     "source": "tokyometro",
@@ -3075,7 +2966,7 @@
     "notified": [
       "kataoka"
     ],
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-28",
     "enrich": {
       "status": "ok",
       "provider": "groq",
