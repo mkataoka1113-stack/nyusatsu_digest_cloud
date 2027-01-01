@@ -34,7 +34,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "東京都武蔵野市御殿山一丁目17番59号にて、東京都西部公園緑地事務所の庁舎棟（鉄筋コンクリート造2階建て、延床面積660㎡）と事務所（木造2階建て、延床面積188.6㎡）を含む合計6棟（延床面積933.9㎡）の解体工事が行われます。外構及び電気機械設備の撤去も含まれます。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539591720233510": {
     "source": "tokyometro",
@@ -71,7 +71,7 @@
       "opening_date": "2026-10-21T09:15:00",
       "summary": "本工事は、東京都荒川区荒川七丁目７番２号に位置する東京消防庁旧三河島家族待機宿舎（８）の解体工事です。敷地面積は466.73平方メートルで、鉄筋コンクリート造地上4階建ての宿舎本体、鉄骨造平屋倉庫の付属棟、電気設備、機械設備の解体を含みます。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539791939292815": {
     "source": "tokyometro",
@@ -108,7 +108,7 @@
       "opening_date": "2027-02-08T09:15:00",
       "summary": "都立中野工科高等学校の実習棟（鉄筋コンクリート造地上3階建て、延床面積4,938.29㎡）およびその他付属棟（計27.25㎡）の解体工事です。これに伴う電気設備および機械設備の撤去も含まれます。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539791939297311": {
     "source": "tokyometro",
@@ -145,87 +145,7 @@
       "opening_date": "2026-10-01T09:15:00",
       "summary": "都立武蔵丘高等学校の解体工事を実施するもので、校舎棟（RC造地上4階建て・延床面積11,050.98㎡）、体育館（SRC造地上2階建て・延床面積2,405.45㎡）、格技棟（S造地上1階建て・延床面積915.20㎡）およびその他工事一式を行う。"
     },
-    "last_seen": "2026-12-31"
-  },
-  "pportal_647361": {
-    "source": "pportal",
-    "key": "pportal_647361",
-    "project_name": "【東京航空局】東京国際空港東西地下連絡通路D階段外1件解体実施設計（再公告）",
-    "org_name": "国土交通省",
-    "pref_name": "東京都",
-    "city_name": "",
-    "pref_code": "13",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-12-02",
-    "procedure_type": "",
-    "doc_uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0104?",
-    "attachments": [
-      {
-        "name": "調達資料１ダウンロードURL",
-        "uri": "https://www.geps.go.jp/biz-contract/UKB06/OKB06_M01_B01?PRM=%2FT3Gm%2F%2FMM4K2hSPmhDTepbqmixm1ORtNttaT4FkEuQg%3D"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "",
-    "opening_date": "",
-    "application_deadline": "",
-    "fetched_date": "2026-12-02",
-    "notified": [
-      "kataoka"
-    ],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-12-02T19:35:38+00:00",
-      "planned_price": null,
-      "region_requirement": null,
-      "koki": null,
-      "application_deadline": null,
-      "bid_deadline": null,
-      "opening_date": null,
-      "summary": "国土交通省東京航空局による東京国際空港東西地下連絡通路D階段外1件解体実施設計（再公告）に関する一般競争入札の入札公告です。調達種別は簡易工事であり、詳細な公告内容は指定されたURLにて掲載されています。"
-    }
-  },
-  "aGlyb3NoaW1hL21paGFyYV9jaXR5LzIwMjYvMjAyNjEyMDFfMDM5NjEK": {
-    "source": "kkj",
-    "key": "aGlyb3NoaW1hL21paGFyYV9jaXR5LzIwMjYvMjAyNjEyMDFfMDM5NjEK",
-    "project_name": "市営中野住宅南棟解体工事",
-    "org_name": "広島県三原市",
-    "pref_name": "広島県",
-    "city_name": "三原市",
-    "pref_code": "34",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-12-01T00:00:00+09:00",
-    "procedure_type": "条件付き一般競争入札",
-    "doc_uri": "https://www.city.mihara.hiroshima.jp/uploaded/attachment/168325.pdf",
-    "attachments": [
-      {
-        "name": "仕様書等",
-        "uri": "https://www.city.mihara.hiroshima.jp/uploaded/attachment/168375.pdf"
-      }
-    ],
-    "location": "三原市久井町山中野工事内容 市営中野住宅南棟における、解体工事を行う",
-    "bid_deadline": "2026-12-16T16:00:00",
-    "opening_date": "2026-12-17T10:10:00",
-    "application_deadline": "2026-12-08T17:00:00",
-    "fetched_date": "2026-12-02",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-12-02T19:35:38+00:00",
-      "planned_price": "29,812,000円（消費税及び地方消費税相当額を除く。）",
-      "region_requirement": "三原市内に本店を有する者（ただし、久井地域に本店を有する者に限る。）",
-      "koki": "契約日の翌日から令和9年3月29日まで",
-      "application_deadline": "2026-12-08T17:00:00",
-      "bid_deadline": "2026-12-16T16:00:00",
-      "opening_date": "2026-12-17T10:10:00",
-      "summary": "市営中野住宅南棟における解体工事を実施する。コンクリートブロック造平屋建ての建築物解体工事、付属棟解体工事、外構解体工事を行う。"
-    }
+    "last_seen": "2027-01-01"
   },
   "aGlyb3NoaW1hL2t1cmVzaGkvMjAyNi8yMDI2MTIwM18wMzIzNgo=": {
     "source": "kkj",
@@ -921,7 +841,7 @@
       "opening_date": "2026-10-22T09:30:00",
       "summary": "東京都練馬区向山三丁目地内において、練馬城址公園既存建物解体工事を実施する。工事内容は解体工事一式であり、建設リサイクル法の対象工事となっている。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539791939298014": {
     "source": "tokyometro",
@@ -958,7 +878,7 @@
       "opening_date": "2027-01-18T09:15:00",
       "summary": "東京都小山児童学園の管理棟、児童棟（桜）ほか合計7棟の解体工事および外構・電気機械設備撤去を行う。構造は管理棟が鉄筋コンクリート造地上2階建て、児童棟が地上3階建てである。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539021069797413": {
     "source": "tokyometro",
@@ -995,7 +915,7 @@
       "opening_date": "2026-12-10T09:30:00",
       "summary": "東京都大田区城南島四丁目地内において、城南島海浜公園炊事場解体工事として鉄筋コンクリート造平屋建ての炊事場建物2棟の解体およびそれに伴う電気設備、給排水設備の工事を行う。建設リサイクル法の対象工事である。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "chiba_04dfb38c2633babf": {
     "source": "chiba",
@@ -1214,7 +1134,7 @@
       "opening_date": "2027-02-22T09:15:00",
       "summary": "東京都瑞江葬儀所の解体工事を実施するものであり、葬儀所、残灰庫、屋外トイレなどの建築工事、電気設備工事、機械設備工事を一式で行う。本案件は、建設リサイクル法対象、低入札価格調査制度対象、週休2日促進工事などとして試行・実施される。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539791939290815": {
     "source": "tokyometro",
@@ -1251,7 +1171,7 @@
       "opening_date": "2027-02-08T09:15:00",
       "summary": "都立南多摩看護専門学校の寄宿舎（鉄筋コンクリート造地上4階建て、延床面積1,709.192平方メートル）の解体工事を行う。外構及び電気機械設備の撤去一式が含まれる。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539791939291116": {
     "source": "tokyometro",
@@ -1288,7 +1208,7 @@
       "opening_date": "2027-02-22T09:15:00",
       "summary": "東京消防庁深川消防署旧庁舎の解体工事を行うもので、鉄筋コンクリート造の旧庁舎、駐輪場、少量危険物貯蔵取扱所の本体解体工事のほか、電気設備、機械設備、外構その他の解体工事を一式で実施する。敷地面積は3,989.00平方メートルである。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539001229892510": {
     "source": "tokyometro",
@@ -1325,7 +1245,7 @@
       "opening_date": "2027-02-04T09:40:00",
       "summary": "六町地区整備事務所(平成27年度新築物件)の上屋解体(基礎含む)を行う工事である。建築工事としての解体工事一式及び外構工事一式に加え、建物解体工事に伴う電気設備・機械設備の撤去を行う。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539791939290113": {
     "source": "tokyometro",
@@ -1362,7 +1282,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "都立東大和高等学校の校舎棟、格技棟、渡り廊下、自転車置場、その他付属棟の解体工事を行う。上記に伴う電気設備及び機械設備撤去一式を実施する。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "pportal_649572": {
     "source": "pportal",
@@ -1534,7 +1454,7 @@
       "opening_date": "2026-10-29T09:30:00",
       "summary": "恩賜上野動物園輸送施設整備に伴う準備工事を実施する。準備工事一式を行うものであり、建設リサイクル法対象工事となっている。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTIK": {
     "source": "kkj",
@@ -1625,7 +1545,7 @@
       "opening_date": "2026-12-17T10:30:00",
       "summary": "東京都江東区夢の島マリーナにて、ストラドルキャリアの解体撤去工事一式を実施する。建設リサイクル法の対象工事である。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539791939298413": {
     "source": "tokyometro",
@@ -1662,7 +1582,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "東京都八王子福祉園の解体工事を行う案件である。生活棟（鉄筋コンクリート造地上1階建て、延床面積862.72㎡ほか4棟）や職員宿舎（鉄筋コンクリート造地上4階建て、延床面積1,548.84㎡ほか5棟）などの解体およびその他工事一式を実施する。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "pportal_649500": {
     "source": "pportal",
@@ -1899,7 +1819,7 @@
       "opening_date": "2026-10-15T09:15:00",
       "summary": "鉄筋コンクリート造地下1階地上4階建て（延床面積3,365.9㎡）の旧東京都労働資料センター(8)解体工事一式を行う。基礎、杭、土壌汚染対策、外構、石綿、機械設備、電気設備等を含む。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "a2Fnb3NoaW1hL3dhZG9tYXJpX3Rvd24vMjAyNi8yMDI2MTIxOF8wMDg3Ngo=": {
     "source": "kkj",
@@ -1997,7 +1917,7 @@
       "opening_date": "2026-09-17T09:00:00",
       "summary": "東京辰巳アイスアリーナの屋外デッキを撤去する工事です。履行場所は東京都江東区辰巳二丁目8番10号で、契約確定日の翌日から2027年1月8日までに完了します。"
     },
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   "tokyometro_3539592029294710": {
     "source": "tokyometro",
@@ -2658,7 +2578,7 @@
     "notified": [
       "kataoka"
     ],
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "enrich": {
       "status": "ok",
       "provider": "groq",
