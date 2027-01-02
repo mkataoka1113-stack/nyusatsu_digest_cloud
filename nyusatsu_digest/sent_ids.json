@@ -34,7 +34,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "東京都武蔵野市御殿山一丁目17番59号にて、東京都西部公園緑地事務所の庁舎棟（鉄筋コンクリート造2階建て、延床面積660㎡）と事務所（木造2階建て、延床面積188.6㎡）を含む合計6棟（延床面積933.9㎡）の解体工事が行われます。外構及び電気機械設備の撤去も含まれます。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539591720233510": {
     "source": "tokyometro",
@@ -71,7 +71,7 @@
       "opening_date": "2026-10-21T09:15:00",
       "summary": "本工事は、東京都荒川区荒川七丁目７番２号に位置する東京消防庁旧三河島家族待機宿舎（８）の解体工事です。敷地面積は466.73平方メートルで、鉄筋コンクリート造地上4階建ての宿舎本体、鉄骨造平屋倉庫の付属棟、電気設備、機械設備の解体を含みます。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539791939292815": {
     "source": "tokyometro",
@@ -108,7 +108,7 @@
       "opening_date": "2027-02-08T09:15:00",
       "summary": "都立中野工科高等学校の実習棟（鉄筋コンクリート造地上3階建て、延床面積4,938.29㎡）およびその他付属棟（計27.25㎡）の解体工事です。これに伴う電気設備および機械設備の撤去も含まれます。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539791939297311": {
     "source": "tokyometro",
@@ -145,148 +145,7 @@
       "opening_date": "2026-10-01T09:15:00",
       "summary": "都立武蔵丘高等学校の解体工事を実施するもので、校舎棟（RC造地上4階建て・延床面積11,050.98㎡）、体育館（SRC造地上2階建て・延床面積2,405.45㎡）、格技棟（S造地上1階建て・延床面積915.20㎡）およびその他工事一式を行う。"
     },
-    "last_seen": "2027-01-01"
-  },
-  "aGlyb3NoaW1hL2t1cmVzaGkvMjAyNi8yMDI2MTIwM18wMzIzNgo=": {
-    "source": "kkj",
-    "key": "aGlyb3NoaW1hL2t1cmVzaGkvMjAyNi8yMDI2MTIwM18wMzIzNgo=",
-    "project_name": "旧東消防署川尻出張所解体撤去工事",
-    "org_name": "広島県呉市",
-    "pref_name": "広島県",
-    "city_name": "呉市",
-    "pref_code": "34",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-12-03T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.kure.lg.jp/~koji/files/000000000000042269.PDF",
-    "attachments": [],
-    "location": "呉市川尻町西１丁目１番１号建設工事の種類 解体工事建築解体撤去工事  一式，電気設備解体撤去工事  一式，機械設備解体撤",
-    "bid_deadline": "2027-01-06T16:00:00",
-    "opening_date": "2027-01-07T10:40:00",
-    "application_deadline": "",
-    "fetched_date": "2026-12-03",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-12-03T23:10:12+00:00",
-      "planned_price": "58,385,000円（消費税抜き）",
-      "region_requirement": "主たる営業所または建設業法第3条第1項に規定する営業所を呉市内に有すること",
-      "koki": "令和9年3月31日まで",
-      "application_deadline": null,
-      "bid_deadline": "2027-01-06T16:00:00",
-      "opening_date": "2027-01-07T10:40:00",
-      "summary": "旧東消防署川尻出張所の解体撤去工事を行う一般競争入札案件です。建築解体撤去、電気設備解体撤去、機械設備解体撤去の一式工事が含まれます。"
-    }
-  },
-  "bmFnYXNha2kvZ290b19jaXR5LzIwMjYvMjAyNjEyMDJfMDAxMjAK": {
-    "source": "kkj",
-    "key": "bmFnYXNha2kvZ290b19jaXR5LzIwMjYvMjAyNjEyMDJfMDAxMjAK",
-    "project_name": "第1丸木住宅解体工事",
-    "org_name": "長崎県五島市",
-    "pref_name": "長崎県",
-    "city_name": "五島市",
-    "pref_code": "42",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-12-02T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.goto.nagasaki.jp/s011/030/020/020/010/20261202-01daiitimarukijuutakukaitaikouji.pdf",
-    "attachments": [],
-    "location": "五島市福江町１１９０番地１０",
-    "bid_deadline": "2027-01-05T10:00:00",
-    "opening_date": "2027-01-05T10:00:00",
-    "application_deadline": "2026-12-17T00:00:00",
-    "fetched_date": "2026-12-03",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-12-03T23:10:12+00:00",
-      "planned_price": null,
-      "region_requirement": "五島市内に本店又は支店を有する者",
-      "koki": "３６０日間",
-      "application_deadline": "2026-12-17T00:00:00",
-      "bid_deadline": "2027-01-05T10:00:00",
-      "opening_date": "2027-01-05T10:00:00",
-      "summary": "第１丸木住宅８棟（コンクリートブロック造２階建て、全体延床面積１，８４１．６１㎡）の解体工事及び駐車場整備工事を実施する。工期は３６０日間である。"
-    }
-  },
-  "aXNoaWthd2EvcGFfaHJyX21saXRfa2FuYXphd2EvMjAyNi8yMDI2MTIwMl8wMDM2MAo=": {
-    "source": "kkj",
-    "key": "aXNoaWthd2EvcGFfaHJyX21saXRfa2FuYXphd2EvMjAyNi8yMDI2MTIwMl8wMDM2MAo=",
-    "project_name": "輪島分室解体工事",
-    "org_name": "国土交通省北陸地方整備局金沢港湾・空港整備事務所",
-    "pref_name": "石川県",
-    "city_name": "金沢市",
-    "pref_code": "17",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-12-02T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.kanazawa.pa.hrr.mlit.go.jp/file/c409e33b.pdf",
-    "attachments": [],
-    "location": "石川県輪島市河井町１部２０５",
-    "bid_deadline": "令和８年１２月２２日",
-    "opening_date": "令和９年１月１４日",
-    "application_deadline": "2026-12-11T12:00:00",
-    "fetched_date": "2026-12-03",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-12-03T23:10:12+00:00",
-      "planned_price": null,
-      "region_requirement": "石川県内に建設業法に基づく本店、支店又は営業所が所在すること",
-      "koki": "令和 ９年 ３月３１日まで",
-      "application_deadline": "2026-12-11T12:00:00",
-      "bid_deadline": "2027-01-08T12:00:00",
-      "opening_date": "2027-01-14T10:00:00",
-      "summary": "本工事は、輪島分室の解体・撤去を行うものである。価格以外の要素と価格を総合的に評価して落札者を決定する総合評価落札方式（施工体制確認型）の対象工事である。"
-    }
-  },
-  "YW9tb3JpL2dvc2hvZ2F3YXJhX2NpdHkvMjAyNi8yMDI2MTIwMl8wMDU3Nwo=": {
-    "source": "kkj",
-    "key": "YW9tb3JpL2dvc2hvZ2F3YXJhX2NpdHkvMjAyNi8yMDI2MTIwMl8wMDU3Nwo=",
-    "project_name": "特定空家等解体等委託業務",
-    "org_name": "青森県五所川原市",
-    "pref_name": "青森県",
-    "city_name": "五所川原市",
-    "pref_code": "02",
-    "gyoshu_codes": [
-      "3100"
-    ],
-    "cft_issue_date": "2026-12-02T00:00:00+09:00",
-    "procedure_type": "",
-    "doc_uri": "https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8hi.k110.pdf",
-    "attachments": [
-      {
-        "name": "縦覧資料",
-        "uri": "https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8hi.j110.zip"
-      }
-    ],
-    "location": "",
-    "bid_deadline": "2026-12-16T10:00:00",
-    "opening_date": "令和８年12月16日",
-    "application_deadline": "2026-12-09T16:00:00",
-    "fetched_date": "2026-12-03",
-    "notified": [],
-    "enrich": {
-      "status": "ok",
-      "provider": "gemini",
-      "enriched_at": "2026-12-03T23:10:12+00:00",
-      "planned_price": "公表しない。",
-      "region_requirement": "五所川原市内に本店を有すること",
-      "koki": "令和9年2月28日まで",
-      "application_deadline": "2026-12-09T16:00:00",
-      "bid_deadline": "2026-12-16T10:00:00",
-      "opening_date": "2026-12-16T10:00:00",
-      "summary": "特定空家等対策の推進に関する特別措置法に基づき、特定空家等と判断した建築物又はこれに附属する工作物の除却を行うものである。近隣住民の生命、身体、財産を保護することを目的として解体撤去等一式を実施する。"
-    }
+    "last_seen": "2027-01-02"
   },
   "chiba_7ac5a8e2b6244433": {
     "source": "chiba",
@@ -841,7 +700,7 @@
       "opening_date": "2026-10-22T09:30:00",
       "summary": "東京都練馬区向山三丁目地内において、練馬城址公園既存建物解体工事を実施する。工事内容は解体工事一式であり、建設リサイクル法の対象工事となっている。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539791939298014": {
     "source": "tokyometro",
@@ -878,7 +737,7 @@
       "opening_date": "2027-01-18T09:15:00",
       "summary": "東京都小山児童学園の管理棟、児童棟（桜）ほか合計7棟の解体工事および外構・電気機械設備撤去を行う。構造は管理棟が鉄筋コンクリート造地上2階建て、児童棟が地上3階建てである。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539021069797413": {
     "source": "tokyometro",
@@ -915,7 +774,7 @@
       "opening_date": "2026-12-10T09:30:00",
       "summary": "東京都大田区城南島四丁目地内において、城南島海浜公園炊事場解体工事として鉄筋コンクリート造平屋建ての炊事場建物2棟の解体およびそれに伴う電気設備、給排水設備の工事を行う。建設リサイクル法の対象工事である。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "chiba_04dfb38c2633babf": {
     "source": "chiba",
@@ -1134,7 +993,7 @@
       "opening_date": "2027-02-22T09:15:00",
       "summary": "東京都瑞江葬儀所の解体工事を実施するものであり、葬儀所、残灰庫、屋外トイレなどの建築工事、電気設備工事、機械設備工事を一式で行う。本案件は、建設リサイクル法対象、低入札価格調査制度対象、週休2日促進工事などとして試行・実施される。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539791939290815": {
     "source": "tokyometro",
@@ -1171,7 +1030,7 @@
       "opening_date": "2027-02-08T09:15:00",
       "summary": "都立南多摩看護専門学校の寄宿舎（鉄筋コンクリート造地上4階建て、延床面積1,709.192平方メートル）の解体工事を行う。外構及び電気機械設備の撤去一式が含まれる。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539791939291116": {
     "source": "tokyometro",
@@ -1208,7 +1067,7 @@
       "opening_date": "2027-02-22T09:15:00",
       "summary": "東京消防庁深川消防署旧庁舎の解体工事を行うもので、鉄筋コンクリート造の旧庁舎、駐輪場、少量危険物貯蔵取扱所の本体解体工事のほか、電気設備、機械設備、外構その他の解体工事を一式で実施する。敷地面積は3,989.00平方メートルである。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539001229892510": {
     "source": "tokyometro",
@@ -1245,7 +1104,7 @@
       "opening_date": "2027-02-04T09:40:00",
       "summary": "六町地区整備事務所(平成27年度新築物件)の上屋解体(基礎含む)を行う工事である。建築工事としての解体工事一式及び外構工事一式に加え、建物解体工事に伴う電気設備・機械設備の撤去を行う。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539791939290113": {
     "source": "tokyometro",
@@ -1282,7 +1141,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "都立東大和高等学校の校舎棟、格技棟、渡り廊下、自転車置場、その他付属棟の解体工事を行う。上記に伴う電気設備及び機械設備撤去一式を実施する。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "pportal_649572": {
     "source": "pportal",
@@ -1454,7 +1313,7 @@
       "opening_date": "2026-10-29T09:30:00",
       "summary": "恩賜上野動物園輸送施設整備に伴う準備工事を実施する。準備工事一式を行うものであり、建設リサイクル法対象工事となっている。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "aXNoaWthd2Evd2FqaW1hc2hpLzIwMjYvMjAyNjEyMTVfMDA5NTIK": {
     "source": "kkj",
@@ -1545,7 +1404,7 @@
       "opening_date": "2026-12-17T10:30:00",
       "summary": "東京都江東区夢の島マリーナにて、ストラドルキャリアの解体撤去工事一式を実施する。建設リサイクル法の対象工事である。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539791939298413": {
     "source": "tokyometro",
@@ -1582,7 +1441,7 @@
       "opening_date": "2026-12-07T09:15:00",
       "summary": "東京都八王子福祉園の解体工事を行う案件である。生活棟（鉄筋コンクリート造地上1階建て、延床面積862.72㎡ほか4棟）や職員宿舎（鉄筋コンクリート造地上4階建て、延床面積1,548.84㎡ほか5棟）などの解体およびその他工事一式を実施する。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "pportal_649500": {
     "source": "pportal",
@@ -1819,7 +1678,7 @@
       "opening_date": "2026-10-15T09:15:00",
       "summary": "鉄筋コンクリート造地下1階地上4階建て（延床面積3,365.9㎡）の旧東京都労働資料センター(8)解体工事一式を行う。基礎、杭、土壌汚染対策、外構、石綿、機械設備、電気設備等を含む。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "a2Fnb3NoaW1hL3dhZG9tYXJpX3Rvd24vMjAyNi8yMDI2MTIxOF8wMDg3Ngo=": {
     "source": "kkj",
@@ -1917,7 +1776,7 @@
       "opening_date": "2026-09-17T09:00:00",
       "summary": "東京辰巳アイスアリーナの屋外デッキを撤去する工事です。履行場所は東京都江東区辰巳二丁目8番10号で、契約確定日の翌日から2027年1月8日までに完了します。"
     },
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
   },
   "tokyometro_3539592029294710": {
     "source": "tokyometro",
@@ -2578,7 +2437,7 @@
     "notified": [
       "kataoka"
     ],
-    "last_seen": "2027-01-01",
+    "last_seen": "2027-01-02",
     "enrich": {
       "status": "ok",
       "provider": "groq",
